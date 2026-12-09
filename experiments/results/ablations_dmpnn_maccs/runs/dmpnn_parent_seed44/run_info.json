@@ -1,0 +1,84 @@
+{
+  "model": "dmpnn__x_maccs",
+  "ablation": "dmpnn_parent",
+  "parts": [
+    "dmpnn_parent"
+  ],
+  "description": "D. D-MPNN reads the desalted parent molecule (largest covalent graph)",
+  "build_settings": {
+    "parent_smiles": true
+  },
+  "weight_paired_with_full": true,
+  "reference": "full",
+  "seed_run": "dmpnn_parent_seed44",
+  "seed": 44,
+  "device": "cuda",
+  "smoke": false,
+  "secondary": "maccs",
+  "pooling": "cls",
+  "secondary_shuffle_sha1": "",
+  "parameters_total": 10080251,
+  "parameters_trainable": 1366011,
+  "parameters_full_trainable": 1366011,
+  "parameters_cut": 0,
+  "epochs_trained": 3,
+  "best_epoch": 0,
+  "max_epochs": 40,
+  "threshold_from_val": 0.74,
+  "tnr_floor": 0.97,
+  "val_pr_auc": 0.7350965380599374,
+  "val_mcc": 0.6570572163225287,
+  "head_layout": {
+    "ablation_head": false
+  },
+  "api_tower_layout": {
+    "mix_in": 208,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": true
+  },
+  "exc_tower_layout": {
+    "mix_in": 208,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": true
+  },
+  "parent_report": {
+    "molecules": 867,
+    "changed": 266,
+    "examples": [
+      [
+        "C(COCC1C(C(C(C(O1)OCCO)OCCO)OCCO)OCCO)O.C(C1C(C(C(C(O1)O)O)O)O)O",
+        "OCCOCC1OC(OCCO)C(OCCO)C(OCCO)C1OCCO"
+      ],
+      [
+        "CC(=O)[O-].[K+]",
+        "CC(=O)O"
+      ],
+      [
+        "CC(C)(C)C(C(=O)NC(CC1=CC=CC=C1)C(CN(CC2=CC=C(C=C2)C3=CC=CC=N3)NC(=O)C(C(C)(C)C)NC(=O)OC)O)NC(=O)OC.OS(=O)(=O)O",
+        "COC(=O)NC(C(=O)NC(Cc1ccccc1)C(O)CN(Cc1ccc(-c2ccccn2)cc1)NC(=O)C(NC(=O)OC)C(C)(C)C)C(C)(C)C"
+      ],
+      [
+        "CCO.CC(C)CN(CC(C(CC1=CC=CC=C1)NC(=O)OC2COC3C2CCO3)O)S(=O)(=O)C4=CC=C(C=C4)N",
+        "CC(C)CN(CC(O)C(Cc1ccccc1)NC(=O)OC1COC2OCCC12)S(=O)(=O)c1ccc(N)cc1"
+      ],
+      [
+        "CC(C)COC1=CC=C(C=C1)CNC(=O)N(CC2=CC=C(C=C2)F)C3CCN(CC3)C.CC(C)COC1=CC=C(C=C1)CNC(=O)N(CC2=CC=C(C=C2)F)C3CCN(CC3)C.C(C(C(=O)O)O)(C(=O)O)O",
+        "CC(C)COc1ccc(CNC(=O)N(Cc2ccc(F)cc2)C2CCN(C)CC2)cc1"
+      ]
+    ]
+  },
+  "data": {
+    "train": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/train.csv",
+    "val": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/val.csv",
+    "heldout": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/heldout/held_out_test_set.csv",
+    "rows": {
+      "train": 2770,
+      "val": 774,
+      "heldout": 22
+    }
+  },
+  "minutes": 1.59,
+  "finished": "2026-12-09T17:00:12"
+}

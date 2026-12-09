@@ -1,0 +1,84 @@
+{
+  "model": "dmpnn__x_maccs",
+  "ablation": "dmpnn_parent",
+  "parts": [
+    "dmpnn_parent"
+  ],
+  "description": "D. D-MPNN reads the desalted parent molecule (largest covalent graph)",
+  "build_settings": {
+    "parent_smiles": true
+  },
+  "weight_paired_with_full": true,
+  "reference": "full",
+  "seed_run": "dmpnn_parent_seed42",
+  "seed": 42,
+  "device": "cuda",
+  "smoke": false,
+  "secondary": "maccs",
+  "pooling": "cls",
+  "secondary_shuffle_sha1": "",
+  "parameters_total": 10080251,
+  "parameters_trainable": 1366011,
+  "parameters_full_trainable": 1366011,
+  "parameters_cut": 0,
+  "epochs_trained": 3,
+  "best_epoch": 0,
+  "max_epochs": 40,
+  "threshold_from_val": 0.836,
+  "tnr_floor": 0.97,
+  "val_pr_auc": 0.7466199010487652,
+  "val_mcc": 0.6899054206542905,
+  "head_layout": {
+    "ablation_head": false
+  },
+  "api_tower_layout": {
+    "mix_in": 208,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": true
+  },
+  "exc_tower_layout": {
+    "mix_in": 208,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": true
+  },
+  "parent_report": {
+    "molecules": 867,
+    "changed": 266,
+    "examples": [
+      [
+        "CCCCCCCCCCCCCCCCCC(=O)[O-].CCCCCCCCCCCCCCCCCC(=O)[O-].[Ca+2]",
+        "CCCCCCCCCCCCCCCCCC(=O)O"
+      ],
+      [
+        "COCCOCCOCCOCCOCCOCCOCCOC1CCC2(C3CC4=C5C2(C1OC5=C(C=C4)O)CCN3CC=C)O.C(=O)(C(=O)O)O",
+        "C=CCN1CCC23c4c5ccc(O)c4OC2C(OCCOCCOCCOCCOCCOCCOCCOC)CCC3(O)C1C5"
+      ],
+      [
+        "C1=CC=C2C(=C1)C(=O)[N-]S2(=O)=O.[Na+]",
+        "O=C1NS(=O)(=O)c2ccccc21"
+      ],
+      [
+        "CC(C)C1=NC(=NC(=C1C=CC(CC(CC(=O)[O-])O)O)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C.CC(C)C1=NC(=NC(=C1C=CC(CC(CC(=O)[O-])O)O)C2=CC=C(C=C2)F)N(C)S(=O)(=O)C.[Ca+2]",
+        "CC(C)c1nc(N(C)S(C)(=O)=O)nc(-c2ccc(F)cc2)c1C=CC(O)CC(O)CC(=O)O"
+      ],
+      [
+        "CN(C)C(=N)NC(=N)N.Cl",
+        "CN(C)C(=N)NC(=N)N"
+      ]
+    ]
+  },
+  "data": {
+    "train": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/train.csv",
+    "val": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/val.csv",
+    "heldout": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/heldout/held_out_test_set.csv",
+    "rows": {
+      "train": 2770,
+      "val": 774,
+      "heldout": 22
+    }
+  },
+  "minutes": 1.81,
+  "finished": "2026-12-09T16:58:33"
+}

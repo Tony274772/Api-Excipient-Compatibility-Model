@@ -1,0 +1,111 @@
+{
+  "model": "dmpnn__x_maccs",
+  "ablation": "design_a",
+  "parts": [
+    "no_bilinear",
+    "no_desc",
+    "no_salt",
+    "no_flags_metal"
+  ],
+  "description": "A. bilinear term U,V and its gate removed + B. 12 RDKit descriptors removed from both towers + B. 8-value salt context removed from both towers + B. 10 metal / inorganic flags removed on both sides",
+  "build_settings": {},
+  "weight_paired_with_full": true,
+  "reference": "full",
+  "seed_run": "design_a_seed45",
+  "seed": 45,
+  "device": "cuda",
+  "smoke": false,
+  "secondary": "maccs",
+  "pooling": "cls",
+  "secondary_shuffle_sha1": "",
+  "parameters_total": 10065915,
+  "parameters_trainable": 1351675,
+  "parameters_full_trainable": 1366011,
+  "parameters_cut": 14336,
+  "epochs_trained": 3,
+  "best_epoch": 0,
+  "max_epochs": 40,
+  "threshold_from_val": 0.881,
+  "tnr_floor": 0.97,
+  "val_pr_auc": 0.7234083546419471,
+  "val_mcc": 0.6902168676455205,
+  "head_layout": {
+    "ablation_head": true,
+    "prior_cols": [
+      "p_exact",
+      "p_delta",
+      "p_family",
+      "log_n",
+      "unseen"
+    ],
+    "use_prior_trust": true,
+    "use_gate": false,
+    "use_bilinear": false,
+    "mech_cols": [
+      "maillard",
+      "ester_amide_hydrolysis",
+      "metal_ion_oxidation",
+      "acid_base_salt_displacement",
+      "schiff_base"
+    ],
+    "api_flags": 8,
+    "exc_flags": 8
+  },
+  "api_tower_layout": {
+    "mix_in": 176,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": false,
+    "segments": [
+      [
+        "struct",
+        128
+      ],
+      [
+        "secondary",
+        32
+      ],
+      [
+        "flags",
+        16
+      ]
+    ],
+    "flags": 8,
+    "use_desc": false
+  },
+  "exc_tower_layout": {
+    "mix_in": 176,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": false,
+    "segments": [
+      [
+        "struct",
+        128
+      ],
+      [
+        "secondary",
+        32
+      ],
+      [
+        "flags",
+        16
+      ]
+    ],
+    "flags": 8,
+    "use_desc": false
+  },
+  "parent_report": null,
+  "data": {
+    "train": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/train.csv",
+    "val": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/val.csv",
+    "heldout": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/heldout/held_out_test_set.csv",
+    "rows": {
+      "train": 2770,
+      "val": 774,
+      "heldout": 22
+    }
+  },
+  "minutes": 1.44,
+  "finished": "2026-12-09T17:06:30"
+}
