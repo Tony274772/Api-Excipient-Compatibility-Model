@@ -525,8 +525,21 @@ REFERENCE = {
     "prior1+no_family": "prior1",       # identical weights, only the prior lookup differs
 }
 
-# Candidate designs, filled in after the ablation results.
-DESIGNS = {}
+# Candidate designs (plan rule 4), filled in after the ablation results: only parts that came out
+# REMOVABLE on their own (val PR-AUC drop <= 0.010 and MCC drop <= 0.020 vs `full`). The excipient
+# prior (w + 5 values) and MACCS are kept in both: every prior variant and no_secondary / shuf_maccs
+# lost > 0.010 PR-AUC. no_bilinear also deletes the gate, so no_gate is implied.
+DESIGNS = {
+    # conservative: head simplification + shared features with no measurable effect (~14k params)
+    "design_a": ["no_bilinear", "no_desc", "no_salt", "no_flags_metal"],
+    # aggressive: D-MPNN + MACCS + prior only (no cross-attention, flags or mechanism flags)
+    "design_b": ["no_bilinear", "no_desc", "no_salt", "no_flags", "no_mech", "no_cross_attn"],
+}
+DESCRIPTIONS.update({
+    "design_a": "E. design_a: no_bilinear + no_desc + no_salt + no_flags_metal",
+    "design_b": "E. design_b: no_bilinear + no_desc + no_salt + no_flags + no_mech + no_cross_attn",
+})
+PLAN += list(DESIGNS)
 
 
 def parse_ablation(name):

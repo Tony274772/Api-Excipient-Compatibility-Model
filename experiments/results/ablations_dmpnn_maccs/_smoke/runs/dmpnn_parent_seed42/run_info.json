@@ -1,0 +1,84 @@
+{
+  "model": "dmpnn__x_maccs",
+  "ablation": "dmpnn_parent",
+  "parts": [
+    "dmpnn_parent"
+  ],
+  "description": "D. D-MPNN reads the desalted parent molecule (largest covalent graph)",
+  "build_settings": {
+    "parent_smiles": true
+  },
+  "weight_paired_with_full": true,
+  "reference": "full",
+  "seed_run": "dmpnn_parent_seed42",
+  "seed": 42,
+  "device": "cpu",
+  "smoke": true,
+  "secondary": "maccs",
+  "pooling": "cls",
+  "secondary_shuffle_sha1": "",
+  "parameters_total": 10080251,
+  "parameters_trainable": 1366011,
+  "parameters_full_trainable": 1366011,
+  "parameters_cut": 0,
+  "epochs_trained": 3,
+  "best_epoch": 0,
+  "max_epochs": 1,
+  "threshold_from_val": 0.773,
+  "tnr_floor": 0.97,
+  "val_pr_auc": 0.6190892747135958,
+  "val_mcc": 0.5650602007404663,
+  "head_layout": {
+    "ablation_head": false
+  },
+  "api_tower_layout": {
+    "mix_in": 208,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": true
+  },
+  "exc_tower_layout": {
+    "mix_in": 208,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": true
+  },
+  "parent_report": {
+    "molecules": 867,
+    "changed": 266,
+    "examples": [
+      [
+        "CC1=CC=C(C=C1)S(=O)(=O)O.CNC(=O)C1=NC=CC(=C1)OC2=CC=C(C=C2)NC(=O)NC3=CC(=C(C=C3)Cl)C(F)(F)F",
+        "CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1"
+      ],
+      [
+        "C1C(C(OC1N2C=NC3=C(N=CN=C32)N)COP(=O)(O)OP(=O)([O-])OP(=O)(O)[O-])O.[Na+].[Na+]",
+        "Nc1ncnc2c1ncn2C1CC(O)C(COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O1"
+      ],
+      [
+        "CCN(CC1=CC(=CC=C1)S(=O)(=O)[O-])C2=CC=C(C=C2)C(=C3C=CC(=[N+](CC)CC4=CC(=CC=C4)S(=O)(=O)[O-])C=C3)C5=CC=CC=C5S(=O)(=O)[O-].[Na+].[Na+]",
+        "CCN(Cc1cccc(S(=O)(=O)O)c1)c1ccc(C(=C2C=CC(=[N+](CC)Cc3cccc(S(=O)(=O)O)c3)C=C2)c2ccccc2S(=O)(=O)[O-])cc1"
+      ],
+      [
+        "C(=O)([O-])[O-].[Mg+2]",
+        "O=C(O)O"
+      ],
+      [
+        "CC1CC2C3CCC4=CC(=O)C=CC4(C3(C(CC2(C1(C(=O)COP(=O)([O-])[O-])O)C)O)F)C.[Na+].[Na+]",
+        "CC1CC2C3CCC4=CC(=O)C=CC4(C)C3(F)C(O)CC2(C)C1(O)C(=O)COP(=O)(O)O"
+      ]
+    ]
+  },
+  "data": {
+    "train": "C:\\Users\\pardhu\\Desktop\\versions_of_api-exc\\project\\final_project\\data\\splits\\api_cluster\\train.csv",
+    "val": "C:\\Users\\pardhu\\Desktop\\versions_of_api-exc\\project\\final_project\\data\\splits\\api_cluster\\val.csv",
+    "heldout": "C:\\Users\\pardhu\\Desktop\\versions_of_api-exc\\project\\final_project\\data\\heldout\\held_out_test_set.csv",
+    "rows": {
+      "train": 2770,
+      "val": 774,
+      "heldout": 22
+    }
+  },
+  "minutes": 4.71,
+  "finished": "2026-12-09T16:37:24"
+}

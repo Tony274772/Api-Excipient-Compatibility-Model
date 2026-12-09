@@ -63,13 +63,25 @@ class ParentSmilesEncoder(nn.Module):
     def __init__(self, encoder: nn.Module):
         super().__init__()
         self.encoder = encoder
-        for attr in ("d_model", "dim", "hidden_dim", "output_dim"):
-            if hasattr(encoder, attr):
-                setattr(self, attr, getattr(encoder, attr))
+
+    def __getattr__(self, name):
+        # nn.Module keeps submodules in _modules, so try that first; anything else
+        # (is_sequence_capable, output_dim, ...) is read from the wrapped encoder.
+        try:
+            return super().__getattr__(name)
+        except AttributeError:
+            return getattr(self._modules["encoder"], name)
+
+    @staticmethod
+    def _translate(smiles_batch):
+        return [parent_smiles(s) for s in smiles_batch]
+
+    def encode(self, smiles_batch):
+        """The model's entry point (PGBCompatibilityModel calls encoder.encode)."""
+        return self.encoder.encode(self._translate(smiles_batch))
 
     def forward(self, smiles_list):
-        translated = [parent_smiles(s) for s in smiles_list]
-        return self.encoder(translated)
+        return self.encoder(self._translate(smiles_list))
 
 
 def parent_change_report(all_smiles) -> dict:
