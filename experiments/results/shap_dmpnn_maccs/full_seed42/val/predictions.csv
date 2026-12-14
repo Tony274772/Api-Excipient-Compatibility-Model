@@ -1,0 +1,775 @@
+api_name,exc_name,label,probability,prediction,logit,shap_sum,additivity_residual,top_features
+,,1.0,0.96485823,1,3.312593,5.130804683681108,0.05921116065559495,p_exact=+2.044; api::MolLogP=+0.287; api::NumAromaticRings=+0.246; api::RingCount=+0.228; api::FractionCSP3=-0.196
+,,1.0,0.94080377,1,2.765877,4.99097414120801,0.46609659299023676,p_exact=+1.343; api::MolLogP=+0.316; api::NumAromaticRings=+0.267; api::RingCount=+0.262; api::FractionCSP3=-0.210
+,,1.0,0.8667709,1,1.8727043,3.638317004452904,0.006612197171409928,p_exact=+0.645; api::MolLogP=+0.270; api::NumAromaticRings=+0.231; api::RingCount=+0.217; api::FractionCSP3=-0.196
+,,1.0,0.623486,0,0.504371,2.0934457348194178,0.16992579237555905,p_exact=+0.646; api::NumAromaticRings=+0.267; api::FractionCSP3=-0.243; api::MolLogP=+0.240; api::RingCount=+0.234
+,,1.0,0.52777594,0,0.11121839,2.100934536814099,0.23071560418546744,api::RingCount=+0.249; api::HeavyAtomCount=+0.196; api::NumAromaticRings=+0.172; dmpnn_api_048=+0.143; api::MolLogP=+0.139
+,,1.0,0.8507394,1,1.7404125,3.6474156071029578,0.1480025936447058,p_exact=+1.233; api::HeavyAtomCount=+0.181; api::RingCount=+0.172; api::NumAromaticRings=+0.158; dmpnn_api_048=+0.144
+,,1.0,0.859018,1,1.8071578,3.7425336048959563,0.17637531021822195,p_exact=+1.031; api::HeavyAtomCount=+0.175; api::RingCount=+0.174; api::MolLogP=+0.141; dmpnn_api_048=+0.133
+,,1.0,0.7670084,0,1.1914954,3.0822612315901035,0.13176527326185639,p_exact=+0.419; api::RingCount=+0.174; api::HeavyAtomCount=+0.173; api::NumAromaticRings=+0.149; api::MolLogP=+0.142
+,,1.0,0.8837487,1,2.0284183,3.7937269716137902,0.006308129298116416,p_exact=+0.708; api::RingCount=+0.147; api::HeavyAtomCount=+0.131; unseen=+0.130; api::NumAromaticRings=+0.112
+,,0.0,0.22484116,0,-1.2376738,0.5884209209018741,0.06709414058266017,p_exact=-0.897; api::RingCount=+0.185; api::HeavyAtomCount=+0.181; api::NumAromaticRings=+0.147; api::MolLogP=+0.134
+,,0.0,0.7803569,0,1.2677474,3.039655212881219,0.012907270910393898,p_exact=+0.978; api::RingCount=+0.219; api::HeavyAtomCount=+0.172; api::NumAromaticRings=+0.157; api::MolLogP=+0.144
+,,0.0,0.4756128,0,-0.09762627,1.4494100174773241,0.211964253438661,api::RingCount=+0.190; p_exact=-0.181; api::HeavyAtomCount=+0.166; api::NumAromaticRings=+0.152; dmpnn_api_048=+0.129
+,,0.0,0.42496756,0,-0.30241376,1.4975545313017748,0.04096775313786494,api::RingCount=+0.213; p_exact=-0.196; api::HeavyAtomCount=+0.185; api::NumAromaticRings=+0.156; api::MolLogP=+0.155
+,,0.0,0.66756815,0,0.6972067,2.7019300383762337,0.24572282259025346,p_exact=+0.735; api::RingCount=+0.215; api::HeavyAtomCount=+0.200; api::NumAromaticRings=+0.190; api::MolLogP=+0.173
+,,0.0,0.62766814,0,0.52222604,2.2141952732070544,0.06703130216754882,p_exact=+0.456; api::RingCount=+0.199; api::HeavyAtomCount=+0.194; api::NumAromaticRings=+0.176; dmpnn_api_048=+0.149
+,,0.0,0.71959585,0,0.94245774,2.7573649447746136,0.05590666945646783,p_exact=+0.799; api::RingCount=+0.232; api::NumAromaticRings=+0.198; api::HeavyAtomCount=+0.179; dmpnn_api_048=+0.142
+,,0.0,0.601908,0,0.4134217,2.207360530720114,0.034938300476431206,p_exact=+0.625; api::HeavyAtomCount=+0.196; api::RingCount=+0.179; api::NumAromaticRings=+0.172; api::has_counterion=+0.140
+,,0.0,0.49863124,0,-0.0054749846,2.18476383920723,0.4312382840734106,api::RingCount=+0.236; api::HeavyAtomCount=+0.212; api::NumAromaticRings=+0.189; api::MolLogP=+0.172; dmpnn_api_048=+0.150
+,,0.0,0.64674765,0,0.60477334,2.3916835477249636,0.027909665335895006,p_exact=+0.645; api::HeavyAtomCount=+0.206; api::RingCount=+0.200; api::NumAromaticRings=+0.178; dmpnn_api_048=+0.158
+,,0.0,0.43162617,0,-0.27521938,1.2129852592645625,0.2707958996595403,p_exact=-0.447; api::RingCount=+0.197; api::NumAromaticRings=+0.161; api::HeavyAtomCount=+0.149; api::MolLogP=+0.147
+,,0.0,0.43170747,0,-0.2748881,1.6660533077568058,0.18194086621704142,p_exact=-0.533; api::RingCount=+0.205; api::HeavyAtomCount=+0.165; api::NumAromaticRings=+0.141; api::MolLogP=+0.116
+,,0.0,0.42924023,0,-0.28495175,1.5515157007179874,0.07746690740209994,p_exact=-0.458; api::HeavyAtomCount=+0.133; api::RingCount=+0.123; api::NumAromaticRings=+0.105; api::has_counterion=+0.097
+,,1.0,0.17883208,0,-1.5242803,0.47181757128387913,0.23709734118133996,p_exact=+0.654; api::qed=+0.186; api::has_counterion=+0.131; api::HeavyAtomCount=+0.124; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.086
+,,0.0,0.15358715,0,-1.7067392,0.17877179574784358,0.12651044320878113,api::qed=+0.150; api::HeavyAtomCount=+0.113; api::has_counterion=+0.105; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.095; api::RingCount=+0.060
+,,0.0,0.11599809,0,-2.0308855,-0.22368560237082294,0.048199315842067714,api::qed=+0.132; api::HeavyAtomCount=+0.120; log_n=-0.099; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.096; api::has_counterion=+0.091
+,,0.0,0.14498842,0,-1.7744613,0.044208902223630914,0.059669631822629965,api::qed=+0.160; api::HeavyAtomCount=+0.128; api::has_counterion=+0.108; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.089; api::TPSA=+0.081
+,,0.0,0.090381324,0,-2.3089879,-0.4840026986900054,0.06598461744158657,p_exact=+0.195; api::qed=+0.192; api::HeavyAtomCount=+0.139; api::has_counterion=+0.126; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.099
+,,0.0,0.046801995,0,-3.0138967,-1.382220741037644,0.12732457709721423,p_exact=-0.958; api::qed=+0.125; api::HeavyAtomCount=+0.106; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.086; api::has_counterion=+0.083
+,,0.0,0.114838995,0,-2.0422385,-0.2768120616830353,0.006425872429513646,p_exact=+0.121; api::qed=+0.112; api::HeavyAtomCount=+0.109; exc::FractionCSP3=+0.106; api::has_counterion=+0.094
+,,0.0,0.18066315,0,-1.5118611,0.469635737329115,0.22249628344117545,p_exact=+0.734; api::qed=+0.155; api::HeavyAtomCount=+0.121; api::has_counterion=+0.113; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.091
+,,0.0,0.14756016,0,-1.7538667,-0.058130851720273824,0.06326471898406782,api::qed=+0.188; api::HeavyAtomCount=+0.137; api::has_counterion=+0.123; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.098; api::TPSA=+0.093
+,,0.0,0.096626535,0,-2.2352827,-0.37679545058450153,0.09948666916647486,p_exact=+0.240; api::qed=+0.172; api::has_counterion=+0.136; api::HeavyAtomCount=+0.118; exc::FractionCSP3=-0.092
+,,0.0,0.060419418,0,-2.744123,-1.0237968984056711,0.03867445616018772,p_exact=-0.230; api::qed=+0.144; api::HeavyAtomCount=+0.120; api::has_counterion=+0.104; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.089
+,,0.0,0.089158,0,-2.3239594,-0.22099390591148138,0.34396490489479303,p_exact=+0.567; api::qed=+0.111; api::HeavyAtomCount=+0.093; api::has_counterion=+0.089; log_n=-0.085
+,,0.0,0.10268499,0,-2.167741,-0.42952934159194706,0.0207888211146523,p_exact=-0.309; api::qed=+0.140; api::has_counterion=+0.112; api::HeavyAtomCount=+0.102; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.092
+,,0.0,0.22150886,0,-1.2568951,0.26282644841390457,0.23927902605814122,p_exact=-0.523; exc::FractionCSP3=+0.089; api::qed=+0.082; api::has_counterion=+0.072; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.066
+,,0.0,0.95960295,1,3.167763,4.905493295424801,0.02127023912109749,p_exact=+1.553; api::RingCount=+0.237; api::NumAromaticRings=+0.177; api::HeavyAtomCount=+0.138; dmpnn_api_048=+0.137
+,,0.0,0.82886726,1,1.5776203,3.429906045194421,0.09328523754671592,p_exact=+0.473; api::RingCount=+0.178; api::NumAromaticRings=+0.173; dmpnn_api_048=+0.146; api::HeavyAtomCount=+0.136
+,,0.0,0.8037153,0,1.4096792,3.313528807174946,0.14484909297206494,p_exact=+0.885; api::RingCount=+0.237; api::NumAromaticRings=+0.187; dmpnn_api_048=+0.155; api::MolLogP=+0.153
+,,0.0,0.5395053,0,0.15835136,2.066272067364927,0.1489201658337076,p_exact=-0.492; api::RingCount=+0.196; api::NumAromaticRings=+0.169; api::MolLogP=+0.134; dmpnn_api_048=+0.124
+,,0.0,0.5038827,0,0.015531242,1.769567659786449,0.0049641218869824755,p_exact=-0.360; api::RingCount=+0.168; api::NumAromaticRings=+0.134; dmpnn_api_048=+0.100; api::HeavyAtomCount=+0.096
+,,0.0,0.7752157,0,1.2379999,3.056877249794495,0.05987679393817169,p_exact=+0.384; api::RingCount=+0.224; api::NumAromaticRings=+0.183; api::MolLogP=+0.143; api::HeavyAtomCount=+0.143
+,,1.0,0.525823,0,0.10338408,2.117863369174105,0.2554787518454611,p_exact=-0.327; api::RingCount=+0.233; api::HeavyAtomCount=+0.204; api::NumAromaticRings=+0.179; api::MolLogP=+0.170
+,,1.0,0.91402024,1,2.3637412,3.923044764099207,0.199696935119543,p_exact=+1.463; api::HeavyAtomCount=+0.188; api::RingCount=+0.181; api::NumAromaticRings=+0.162; api::MolLogP=+0.122
+,,1.0,0.96449673,1,3.3019826,4.985685609836692,0.07529757116306346,p_exact=+1.637; api::RingCount=+0.200; api::HeavyAtomCount=+0.199; api::MolLogP=+0.168; api::NumAromaticRings=+0.160
+,,1.0,0.7236748,0,0.9627635,2.9327627317347713,0.21099870366241413,p_exact=+0.612; api::HeavyAtomCount=+0.229; api::NumAromaticRings=+0.221; api::RingCount=+0.208; api::MolLogP=+0.194
+,,1.0,0.8185377,1,1.5064716,3.187410943608269,0.07806123008252674,p_exact=+1.103; api::RingCount=+0.205; api::NumAromaticRings=+0.163; api::HeavyAtomCount=+0.138; api::has_counterion=+0.118
+,,0.0,0.6020234,0,0.41390342,2.3608289118279533,0.18792495684519572,api::RingCount=+0.225; api::NumAromaticRings=+0.195; api::HeavyAtomCount=+0.158; api::qed=+0.150; api::has_counterion=+0.145
+,,0.0,0.60202354,0,0.41390365,2.1577504174922213,0.015153775909115375,api::RingCount=+0.202; api::NumAromaticRings=+0.169; api::HeavyAtomCount=+0.158; api::qed=+0.142; api::has_counterion=+0.131
+,,0.0,0.71155983,0,0.9029719,3.104265878972082,0.44229341584113113,p_exact=+0.698; api::RingCount=+0.223; api::NumAromaticRings=+0.194; api::HeavyAtomCount=+0.174; api::qed=+0.165
+,,0.0,0.51029295,0,0.04117769,1.8856559853429806,0.08547775553417325,p_exact=-0.456; api::RingCount=+0.168; api::HeavyAtomCount=+0.144; api::NumAromaticRings=+0.138; api::has_counterion=+0.124
+,,0.0,0.7517745,0,1.108099,2.6484405937380773,0.21865892980623425,p_exact=+0.399; api::RingCount=+0.201; api::NumAromaticRings=+0.160; api::HeavyAtomCount=+0.140; api::has_counterion=+0.116
+,,1.0,0.41083515,0,-0.3605141,1.554518806127126,0.1560323707137654,p_exact=+0.531; api::NumAromaticRings=+0.180; api::maccs_022 [*1~*~*~1]=-0.168; api::FractionCSP3=-0.162; api::TPSA=+0.156
+,,0.0,0.519423,0,0.07773113,1.992300974778558,0.15556930249157075,p_exact=+1.254; api::maccs_022 [*1~*~*~1]=-0.148; api::NumAromaticRings=+0.146; api::FractionCSP3=-0.111; api::has_counterion=+0.110
+,,0.0,0.1657189,0,-1.6162775,0.368983399292476,0.22626031579638228,p_exact=+0.222; api::maccs_022 [*1~*~*~1]=-0.159; api::NumAromaticRings=+0.152; api::has_counterion=+0.143; api::TPSA=+0.136
+,,0.0,0.16642934,0,-1.6111476,0.3029144179703858,0.1550615203263428,p_exact=-0.154; api::maccs_022 [*1~*~*~1]=-0.153; api::NumAromaticRings=+0.143; api::FractionCSP3=-0.123; api::has_counterion=+0.118
+,,0.0,0.39372778,0,-0.43166947,1.3237499253350082,0.0035811407965835595,p_exact=+0.936; api::NumAromaticRings=+0.159; api::maccs_022 [*1~*~*~1]=-0.154; api::FractionCSP3=-0.123; api::TPSA=+0.121
+,,0.0,0.2563923,0,-1.064805,0.7338673881171554,0.03967187916024617,p_exact=+0.641; api::maccs_022 [*1~*~*~1]=-0.154; api::NumAromaticRings=+0.153; api::TPSA=+0.133; api::has_counterion=+0.131
+,,0.0,0.218952,0,-1.2717841,0.5295102571314416,0.0422937845057092,p_exact=+0.466; api::NumAromaticRings=+0.159; api::maccs_022 [*1~*~*~1]=-0.154; api::TPSA=+0.142; api::has_counterion=+0.132
+,,0.0,0.15636723,0,-1.6855102,0.029171264569044397,0.04431911667180044,p_exact=+0.542; api::maccs_022 [*1~*~*~1]=-0.145; api::TPSA=+0.123; api::NumAromaticRings=+0.123; api::FractionCSP3=-0.105
+,,0.0,0.18454072,0,-1.4858813,0.31105295754671214,0.037933746349812836,p_exact=-0.381; api::maccs_022 [*1~*~*~1]=-0.141; api::NumAromaticRings=+0.139; api::TPSA=+0.120; api::has_counterion=+0.116
+,,0.0,0.14025174,0,-1.8132007,0.3131871905862458,0.3673873630105622,p_exact=-1.034; api::maccs_022 [*1~*~*~1]=-0.111; exc::FractionCSP3=+0.099; api::NumAromaticRings=+0.092; dmpnn_exc_048=+0.092
+,,0.0,0.18741184,0,-1.4669158,0.26982060809141084,0.022264085817280677,api::qed=+0.168; api::TPSA=+0.122; api::has_counterion=+0.114; api::FractionCSP3=+0.073; api::HeavyAtomCount=+0.071
+,,0.0,0.2131922,0,-1.30579,0.553965703654554,0.10075511138465654,p_exact=+0.443; api::qed=+0.157; api::has_counterion=+0.133; api::TPSA=+0.112; api::FractionCSP3=+0.070
+,,0.0,0.3132443,0,-0.7849952,0.9870410374756232,0.013035695945777026,p_exact=+0.625; api::qed=+0.196; api::has_counterion=+0.138; api::TPSA=+0.124; api::HeavyAtomCount=+0.077
+,,0.0,0.18991655,0,-1.4505525,0.6459132178333231,0.33746514158515417,p_exact=-0.471; exc::inorganic_heavy_atoms=+0.126; api::qed=+0.111; api::has_counterion=+0.101; api::TPSA=+0.089
+,,0.0,0.26315346,0,-1.0296423,0.7688064276795014,0.03944823142095644,p_exact=-0.375; api::has_counterion=+0.094; api::qed=+0.094; exc::FractionCSP3=+0.080; api::TPSA=+0.068
+,,0.0,0.47771803,0,-0.08918685,1.452877405956282,0.21693628661345077,api::MolLogP=+0.249; p_exact=-0.248; api::RingCount=+0.208; api::HeavyAtomCount=+0.180; api::NumAromaticRings=+0.176
+,,0.0,0.6620157,0,0.6722898,2.6036538820797785,0.17236355357712352,p_exact=+0.540; api::RingCount=+0.243; api::MolLogP=+0.239; api::HeavyAtomCount=+0.228; api::NumAromaticRings=+0.188
+,,0.0,0.49107915,0,-0.035687387,1.7489436700362426,0.025630517246173046,p_exact=-0.380; api::MolLogP=+0.213; api::RingCount=+0.204; api::HeavyAtomCount=+0.186; api::NumAromaticRings=+0.178
+,,0.0,0.49868384,0,-0.0052645802,1.8767437854337288,0.12300782590385206,p_exact=-0.430; api::MolLogP=+0.166; api::RingCount=+0.144; api::HeavyAtomCount=+0.142; api::NumAromaticRings=+0.102
+,,0.0,0.31301364,0,-0.78606755,1.1431384469221357,0.1702054525564436,p_exact=-1.145; api::MolLogP=+0.181; api::HeavyAtomCount=+0.152; api::RingCount=+0.151; api::NumAromaticRings=+0.126
+,,0.0,0.499109,0,-0.0035639405,1.7891751264007023,0.033738527146094155,api::NumAromaticRings=+0.211; api::qed=+0.201; api::has_counterion=+0.125; p_exact=+0.096; api::MolLogP=-0.096
+,,0.0,0.5079751,0,0.031903088,1.940341693431793,0.14943806555932593,api::qed=+0.272; api::NumAromaticRings=+0.221; api::has_counterion=+0.171; api::TPSA=+0.115; dmpnn_api_082=+0.103
+,,0.0,0.37173337,0,-0.5247877,1.4571853807598438,0.22297256499827767,api::qed=+0.244; api::NumAromaticRings=+0.207; p_exact=-0.165; api::has_counterion=+0.150; api::TPSA=+0.111
+,,0.0,0.37940603,0,-0.49207002,1.0944251058775711,0.17250541465694424,p_exact=-0.389; api::qed=+0.208; api::NumAromaticRings=+0.190; api::has_counterion=+0.127; api::MolLogP=-0.109
+,,0.0,0.4257212,0,-0.2993303,1.542961068758306,0.08329082311087554,p_exact=-0.539; api::qed=+0.191; api::NumAromaticRings=+0.158; api::has_counterion=+0.140; exc::inorganic_heavy_atoms=+0.081
+,,1.0,0.15031353,0,-1.7321441,0.25097935156547957,0.22412292914116305,p_exact=+0.734; api::qed=+0.153; api::has_counterion=+0.113; api::NumAromaticRings=-0.088; api::MolLogP=-0.077
+,,1.0,0.16609108,0,-1.6135879,0.1219558527373168,0.023456830749621682,p_exact=+0.594; api::qed=+0.223; api::has_counterion=+0.133; api::NumAromaticRings=-0.108; api::MolLogP=-0.092
+,,1.0,0.5050233,0,0.020093739,1.7493096304774687,0.029784648334939767,p_exact=+1.239; api::qed=+0.133; api::has_counterion=+0.117; api::MolLogP=-0.079; exc::FractionCSP3=+0.066
+,,1.0,0.11355926,0,-2.0548894,-0.2739182924675496,0.021970608289286098,p_exact=+0.497; api::qed=+0.200; api::has_counterion=+0.131; api::NumAromaticRings=-0.090; api::MolLogP=-0.088
+,,1.0,0.7593502,0,1.1491201,3.343493672433826,0.43537304026219514,p_exact=+1.990; api::qed=+0.138; dmpnn_exc_048=+0.120; api::has_counterion=+0.112; exc::FractionCSP3=+0.087
+,,0.0,0.122044094,0,-1.9732139,-0.22003043058361338,0.00581705930675791,api::qed=+0.146; api::has_counterion=+0.112; api::MolLogP=-0.097; api::NumAromaticRings=-0.097; dmpnn_api_014=-0.064
+,,0.0,0.0401677,0,-3.1736953,-1.6013806677552007,0.18668588168342337,p_exact=-0.991; api::qed=+0.139; api::has_counterion=+0.092; api::NumAromaticRings=-0.084; dmpnn_api_014=-0.082
+,,0.0,0.21795952,0,-1.2775972,0.6405038965641252,0.15910054573404708,p_exact=-0.448; exc::FractionCSP3=+0.110; api::qed=+0.105; api::has_counterion=+0.082; api::MolLogP=-0.077
+,,1.0,0.9154473,1,2.3820376,4.340441650451357,0.19940347105377398,p_exact=+1.356; exc::formal_charge_total=+0.608; exc::num_inorganic_fragments=+0.148; exc::num_fragments=+0.137; api::has_counterion=+0.117
+,,0.0,0.7757751,0,1.2412131,3.158676949313752,0.15846332626687687,p_exact=+1.145; api::RingCount=+0.203; api::NumAromaticRings=+0.163; dmpnn_api_048=+0.125; api::has_counterion=+0.124
+,,0.0,0.7451807,0,1.0730722,2.9953348510988578,0.1632621162660941,p_exact=+0.924; api::NumAromaticRings=+0.213; api::RingCount=+0.212; dmpnn_api_048=+0.152; api::has_counterion=+0.145
+,,0.0,0.6694575,0,0.70573217,2.455287617360381,0.009445089186402633,p_exact=+0.712; api::NumAromaticRings=+0.203; api::RingCount=+0.188; api::qed=+0.124; api::has_counterion=+0.116
+,,0.0,0.42432383,0,-0.3050484,1.5736718286795566,0.11971969502400848,p_exact=-0.304; api::RingCount=+0.212; api::NumAromaticRings=+0.192; api::qed=+0.140; dmpnn_api_048=+0.135
+,,0.0,0.45050818,0,-0.19861776,1.6901354358330367,0.12975265242010336,p_exact=-0.474; api::RingCount=+0.180; api::NumAromaticRings=+0.144; api::has_counterion=+0.111; api::HeavyAtomCount=+0.105
+,,1.0,0.46812108,0,-0.12768906,1.5037852157220264,0.12752626050859495,p_exact=+0.679; api::qed=+0.201; api::HeavyAtomCount=+0.154; api::has_counterion=+0.131; api::TPSA=+0.088
+,,0.0,0.34862322,0,-0.6250966,1.1403983286036161,0.0064944079531339405,api::MolLogP=+0.198; api::NumAromaticRings=+0.157; api::HeavyAtomCount=+0.143; api::has_counterion=+0.133; api::RingCount=+0.126
+,,0.0,0.62010837,0,0.49000818,2.51703517642755,0.26802646127480934,p_exact=+1.140; api::MolLogP=+0.193; api::NumAromaticRings=+0.171; api::HeavyAtomCount=+0.134; api::RingCount=+0.115
+,,0.0,0.37942263,0,-0.49199957,1.1512660715819911,0.11573490164264877,p_exact=+0.456; api::MolLogP=+0.180; api::NumAromaticRings=+0.148; api::HeavyAtomCount=+0.142; exc::qed=-0.134
+,,0.0,0.45008376,0,-0.20033234,1.6431981478208255,0.08452995161950105,p_exact=+0.594; api::NumAromaticRings=+0.194; api::MolLogP=+0.173; api::has_counterion=+0.155; api::HeavyAtomCount=+0.137
+,,0.0,0.23080495,0,-1.2037716,0.5007211638438533,0.0545077847492863,p_exact=-0.230; api::MolLogP=+0.175; api::NumAromaticRings=+0.159; api::HeavyAtomCount=+0.142; api::has_counterion=+0.124
+,,0.0,0.30603707,0,-0.8187122,1.327101360234959,0.3868129953477215,p_exact=-0.471; api::MolLogP=+0.163; api::NumAromaticRings=+0.133; api::HeavyAtomCount=+0.131; api::has_counterion=+0.105
+,,1.0,0.97707593,1,3.7523763,5.484302186357142,0.02707467140042663,p_exact=+1.630; api::HeavyAtomCount=+0.141; api::TPSA=+0.134; api::NumAromaticRings=+0.130; api::has_counterion=+0.122
+,,1.0,0.55394626,0,0.21662831,1.9299679242169514,0.04566092862728688,p_exact=+0.805; api::qed=+0.251; api::has_counterion=+0.146; api::FractionCSP3=+0.119; api::TPSA=+0.110
+,,1.0,0.5816281,0,0.32946044,2.323893820281122,0.2354328384352664,p_exact=+0.540; api::qed=+0.290; api::has_counterion=+0.162; api::TPSA=+0.140; api::FractionCSP3=+0.116
+,,1.0,0.72881895,0,0.9886388,2.862929892109962,0.11529053406629153,p_exact=+1.505; api::qed=+0.294; api::has_counterion=+0.172; api::TPSA=+0.125; api::FractionCSP3=+0.116
+,,1.0,0.8772547,1,1.966686,3.9076601863490947,0.18197363620871387,p_exact=+1.782; api::qed=+0.205; api::has_counterion=+0.129; api::FractionCSP3=+0.113; api::TPSA=+0.104
+,,0.0,0.36357743,0,-0.55987054,1.3764245478797812,0.17729454919585175,api::qed=+0.236; api::has_counterion=+0.136; api::FractionCSP3=+0.110; api::TPSA=+0.091; api::HeavyAtomCount=+0.086
+,,0.0,0.31470138,0,-0.7782306,1.0580121195684937,0.07724218729844368,api::qed=+0.214; api::has_counterion=+0.116; api::FractionCSP3=+0.113; api::TPSA=+0.106; api::HeavyAtomCount=+0.092
+,,0.0,0.37805462,0,-0.49781364,1.3638878568554138,0.10270095910074462,api::qed=+0.257; api::has_counterion=+0.144; api::TPSA=+0.121; api::FractionCSP3=+0.117; api::HeavyAtomCount=+0.100
+,,0.0,0.41060957,0,-0.36144608,1.5508449377225524,0.1532904805348998,p_exact=+0.382; api::qed=+0.261; api::has_counterion=+0.137; api::TPSA=+0.123; api::FractionCSP3=+0.119
+,,0.0,0.4304158,0,-0.28015476,1.3212326856495993,0.1576130894778116,api::qed=+0.236; p_exact=+0.143; api::has_counterion=+0.131; api::TPSA=+0.121; api::FractionCSP3=+0.107
+,,0.0,0.38325992,0,-0.4757343,1.3528998922659659,0.06963364594714871,api::qed=+0.266; api::has_counterion=+0.164; p_exact=+0.121; api::FractionCSP3=+0.121; api::TPSA=+0.114
+,,0.0,0.24316218,0,-1.1354203,0.8524327986211866,0.2288525812597364,api::qed=+0.237; api::has_counterion=+0.140; api::FractionCSP3=+0.103; api::TPSA=+0.098; api::HeavyAtomCount=+0.097
+,,0.0,0.2514161,0,-1.091074,0.6119740411228523,0.05595250878864677,p_exact=-0.794; api::qed=+0.228; api::has_counterion=+0.127; api::TPSA=+0.108; api::FractionCSP3=+0.103
+,,0.0,0.32444945,0,-0.73339826,1.19885337308517,0.17325109199157263,p_exact=-0.475; api::qed=+0.197; api::has_counterion=+0.132; exc::inorganic_heavy_atoms=+0.093; api::TPSA=+0.092
+,,0.0,0.19972572,0,-1.3880095,0.33848996410238197,0.03250102749002526,p_exact=-0.716; api::qed=+0.196; api::has_counterion=+0.118; api::TPSA=+0.094; api::FractionCSP3=+0.088
+,,0.0,0.19173804,0,-1.4387562,0.6604543348691231,0.34021002258274624,p_exact=-1.169; api::qed=+0.158; api::has_counterion=+0.108; api::TPSA=+0.082; dmpnn_exc_048=+0.080
+,,1.0,0.8567349,1,1.7884319,3.5591465371163573,0.011714114478417859,p_exact=+1.238; api::RingCount=+0.247; api::NumAromaticRings=+0.206; api::MolLogP=+0.195; api::HeavyAtomCount=+0.171
+,,0.0,0.062090166,0,-2.7150662,-1.109374444562643,0.15330878980800433,api::NumAromaticRings=-0.096; api::MolLogP=-0.078; api::has_counterion=+0.074; exc::FractionCSP3=-0.068; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.066
+,,0.0,0.11206776,0,-2.0697918,-0.2689853185008392,0.041805935542739814,p_exact=+0.873; api::NumAromaticRings=-0.091; api::has_counterion=+0.089; exc::FractionCSP3=-0.077; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.067
+,,0.0,0.071757615,0,-2.559999,-0.6549454165863106,0.14605303273925108,p_exact=+0.581; log_n=-0.087; api::has_counterion=+0.074; api::NumAromaticRings=-0.069; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.064
+,,0.0,0.07931929,0,-2.451632,-0.49008709299916087,0.20254439007884217,p_exact=+0.433; log_n=-0.093; api::NumAromaticRings=-0.090; api::has_counterion=+0.086; dmpnn_exc_120=-0.077
+,,0.0,0.08255602,0,-2.4081144,-0.5127818211511586,0.13633207235775258,api::has_counterion=-0.113; api::NumAromaticRings=+0.085; api::HeavyAtomCount=+0.084; dmpnn_api_048=-0.080; api::qed=+0.080
+,,0.0,0.16439265,0,-1.625901,0.178728855730671,0.04562929976143271,p_exact=+1.020; api::has_counterion=-0.127; api::HeavyAtomCount=+0.091; api::TPSA=+0.080; api::NumAromaticRings=+0.072
+,,0.0,0.10700285,0,-2.121728,-0.29077254027789445,0.07195486336285262,p_exact=+0.603; exc::FractionCSP3=+0.170; exc::qed=-0.135; api::has_counterion=-0.103; unseen=+0.093
+,,0.0,0.028878449,0,-3.515356,-1.6465907283702803,0.10976479569283004,p_exact=-0.822; api::has_counterion=-0.097; api::HeavyAtomCount=+0.078; dmpnn_api_082=-0.074; api::TPSA=+0.065
+,,0.0,0.04550627,0,-3.043331,-1.3726774495369938,0.08834708149500159,p_exact=-0.617; api::has_counterion=-0.117; exc::FractionCSP3=+0.095; api::HeavyAtomCount=+0.080; api::TPSA=+0.071
+,,0.0,0.0734724,0,-2.534534,-0.7763198096772727,0.0007863719483909293,p_exact=+0.172; api::has_counterion=-0.095; api::HeavyAtomCount=+0.091; log_n=-0.088; dmpnn_api_082=-0.088
+,,0.0,0.09596875,0,-2.2428412,-0.25181053423163935,0.23203016973259416,p_exact=+0.734; api::has_counterion=-0.116; dmpnn_api_082=-0.086; api::HeavyAtomCount=+0.083; api::qed=+0.072
+,,0.0,0.24906527,0,-1.1036038,0.6107932282858185,0.04460347161957712,p_exact=+1.207; api::has_counterion=-0.109; api::HeavyAtomCount=+0.089; dmpnn_api_082=-0.085; dmpnn_api_048=-0.081
+,,0.0,0.045260716,0,-3.0489988,-1.136566952336656,0.1534313405863177,p_exact=-0.348; api::has_counterion=-0.100; api::HeavyAtomCount=+0.088; api::NumAromaticRings=+0.084; api::qed=+0.083
+,,0.0,0.08511502,0,-2.3747947,-0.6040424822149045,0.011751699608825827,p_exact=+0.625; api::has_counterion=-0.123; dmpnn_api_048=-0.098; dmpnn_api_082=-0.097; api::qed=+0.097
+,,0.0,0.0359483,0,-3.2890632,-1.1980402573917694,0.33202241808430477,p_exact=-0.143; dmpnn_api_082=-0.105; api::has_counterion=-0.095; api::HeavyAtomCount=+0.092; log_n=-0.089
+,,0.0,0.061957665,0,-2.7173438,-0.9211164304132864,0.03722683702750951,p_exact=-0.309; api::has_counterion=-0.093; dmpnn_api_048=-0.089; api::TPSA=+0.081; log_n=+0.080
+,,0.0,0.08737381,0,-2.3461308,-0.7473160329543641,0.1601857248031191,p_exact=+0.515; api::has_counterion=-0.119; dmpnn_api_082=-0.102; dmpnn_api_048=-0.094; dmpnn_api_070=-0.077
+,,0.0,0.11053619,0,-2.085276,-0.17306184384024223,0.15321350482308782,p_exact=-0.533; exc::inorganic_heavy_atoms=+0.165; api::has_counterion=-0.098; exc::num_inorganic_fragments=+0.082; api::HeavyAtomCount=+0.081
+,,0.0,0.17460561,0,-1.5533316,0.2928369306452808,0.08716800440626704,p_exact=-0.458; exc::FractionCSP3=+0.106; api::has_counterion=-0.080; dmpnn_exc_017=+0.076; dmpnn_exc_048=+0.065
+,,1.0,0.95306146,1,3.0108407,4.91773641972012,0.14789522556728762,p_exact=+1.774; api::MolLogP=+0.452; api::HeavyAtomCount=+0.251; api::maccs_015 [[#8]~[#6](~[#8])~[#8]]=-0.238; api::RingCount=+0.215
+,,0.0,0.69199115,0,0.8094446,2.7282087192999676,0.15976357321613577,p_exact=+0.620; api::MolLogP=+0.310; api::RingCount=+0.282; api::NumAromaticRings=+0.246; api::HeavyAtomCount=+0.155
+,,0.0,0.5215047,0,0.08607203,1.8499528629058686,0.0048802954429474354,api::RingCount=+0.301; p_exact=+0.296; api::MolLogP=+0.296; api::NumAromaticRings=+0.212; api::HeavyAtomCount=+0.141
+,,0.0,0.43110755,0,-0.27733392,1.608049904051047,0.12638327950499595,api::MolLogP=+0.306; api::RingCount=+0.295; api::NumAromaticRings=+0.246; api::HeavyAtomCount=+0.157; dmpnn_api_048=+0.119
+,,0.0,0.8821328,1,2.0127847,3.7981940984032594,0.026408839156433217,p_exact=+1.073; api::MolLogP=+0.309; api::RingCount=+0.284; api::NumAromaticRings=+0.239; api::HeavyAtomCount=+0.155
+,,0.0,0.24488263,0,-1.1260942,0.5162419260674951,0.11666439164338138,api::has_counterion=-0.144; api::qed=+0.137; api::TPSA=+0.130; api::NumAromaticRings=+0.123; api::HeavyAtomCount=+0.107
+,,0.0,0.4400955,0,-0.24077427,1.4825990462488496,0.03562721965843796,p_exact=+0.860; api::qed=+0.172; api::TPSA=+0.130; api::has_counterion=-0.129; api::NumAromaticRings=+0.128
+,,0.0,0.080283344,0,-2.4385035,-0.34825888742996747,0.33124407658980815,p_exact=-0.812; api::qed=+0.143; api::has_counterion=-0.135; api::NumAromaticRings=+0.114; api::TPSA=+0.104
+,,0.0,0.09943508,0,-2.2035172,-0.5380918711485916,0.0935752123656326,p_exact=-0.186; api::has_counterion=-0.128; api::qed=+0.127; api::TPSA=+0.120; api::HeavyAtomCount=+0.112
+,,0.0,0.11228361,0,-2.0676243,-0.17522143529249534,0.13340235544847134,api::qed=+0.125; api::NumAromaticRings=+0.122; api::TPSA=+0.119; api::has_counterion=-0.112; api::HeavyAtomCount=+0.104
+,,0.0,0.33559936,0,-0.6829672,1.1290250270814872,0.05299167327594523,p_exact=+0.665; api::qed=+0.212; api::has_counterion=-0.163; api::TPSA=+0.156; api::NumAromaticRings=+0.153
+,,0.0,0.19687407,0,-1.4059472,0.7380319409352843,0.38497860956016217,p_exact=+0.285; api::qed=+0.180; api::NumAromaticRings=+0.143; api::TPSA=+0.143; api::has_counterion=-0.142
+,,0.0,0.17451522,0,-1.5539589,0.2647632457356696,0.05972159877827221,p_exact=-0.309; api::qed=+0.145; api::TPSA=+0.128; api::NumAromaticRings=+0.126; api::has_counterion=-0.117
+,,1.0,0.9513415,1,2.973047,4.644740512478718,0.08730704535209277,p_exact=+2.165; api::MolLogP=+0.186; api::NumAromaticRings=+0.176; dmpnn_api_048=+0.116; dmpnn_api_080=+0.088
+,,0.0,0.7642013,0,1.175853,2.876220417114457,0.05863313665751546,p_exact=+1.458; api::has_counterion=+0.127; dmpnn_api_022=+0.090; dmpnn_api_082=+0.087; api::qed=+0.076
+,,0.0,0.3031868,0,-0.8321683,1.0180536757114962,0.09122141701017172,p_exact=+0.243; api::has_counterion=+0.147; dmpnn_api_022=+0.130; api::qed=+0.093; api::RingCount=-0.072
+,,0.0,0.24087122,0,-1.1479089,0.7943630277069429,0.18327141393741164,p_exact=-0.166; api::has_counterion=+0.123; dmpnn_api_022=+0.100; dmpnn_api_048=+0.091; dmpnn_api_082=+0.076
+,,0.0,0.17270696,0,-1.5665627,0.3729977016798414,0.1805598144880689,p_exact=-0.544; api::has_counterion=+0.114; dmpnn_api_022=+0.099; dmpnn_api_048=+0.077; dmpnn_api_082=+0.071
+,,0.0,0.35726842,0,-0.5872399,1.187348171273935,0.01558755258725908,p_exact=+0.357; api::has_counterion=+0.100; dmpnn_api_048=+0.083; dmpnn_api_022=+0.079; dmpnn_api_082=+0.065
+,,0.0,0.24029252,0,-1.1510766,0.6903800078050597,0.08245602327747181,p_exact=-0.411; api::has_counterion=+0.122; dmpnn_api_048=+0.105; dmpnn_api_022=+0.097; dmpnn_api_082=+0.073
+,,0.0,0.23331594,0,-1.1896813,0.674994171061998,0.1056749228625351,api::has_counterion=+0.131; dmpnn_api_022=+0.123; dmpnn_api_048=+0.079; api::qed=+0.079; log_n=-0.073
+,,0.0,0.45895806,0,-0.16453785,1.5566449143706365,0.03781777836694289,p_exact=+0.679; api::has_counterion=+0.117; dmpnn_api_022=+0.105; api::qed=+0.089; dmpnn_api_048=+0.073
+,,0.0,0.2254009,0,-1.2344651,0.5480687985281447,0.023533380971382023,p_exact=-0.381; api::has_counterion=+0.125; dmpnn_api_022=+0.101; dmpnn_api_048=+0.081; api::qed=+0.076
+,,0.0,0.21076104,0,-1.3203442,0.7134441273176078,0.2747877972089652,p_exact=-0.682; api::has_counterion=+0.107; dmpnn_api_022=+0.088; dmpnn_api_048=+0.083; dmpnn_api_082=+0.075
+,,0.0,0.2811501,0,-0.9387638,0.7399704672838523,0.08026627521263818,p_exact=-0.593; api::has_counterion=+0.098; exc::inorganic_heavy_atoms=+0.085; dmpnn_api_022=+0.069; api::qed=+0.063
+,,0.0,0.18039508,0,-1.5136731,0.45003874380168124,0.20471127111491372,p_exact=-0.592; api::has_counterion=+0.113; dmpnn_api_022=+0.071; exc::FractionCSP3=+0.070; dmpnn_api_048=+0.067
+,,0.0,0.17344394,0,-1.5614133,0.07479286407589458,0.12279438758731342,"p_exact=-1.310; api::has_counterion=+0.094; dmpnn_exc_048=+0.079; exc::FractionCSP3=+0.068; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.060"
+,,0.0,0.37401113,0,-0.515047,1.6426245250491003,0.39867099902905023,api::MolLogP=+0.427; api::RingCount=+0.245; api::NumAromaticRings=+0.208; api::NumHAcceptors=-0.120; api::TPSA=+0.119
+,,0.0,0.48335886,0,-0.06658906,1.6720661220343978,0.020345360299739212,p_exact=+0.654; api::MolLogP=+0.380; api::NumAromaticRings=+0.203; api::RingCount=+0.182; api::has_counterion=-0.125
+,,0.0,0.25834635,0,-1.0545812,0.4775540688075412,0.22686530565840113,p_exact=-0.823; api::MolLogP=+0.390; api::RingCount=+0.195; api::NumAromaticRings=+0.186; api::has_counterion=-0.132
+,,0.0,0.36823013,0,-0.53981704,1.3849790227671652,0.1657955181857138,p_exact=-0.448; api::MolLogP=+0.301; api::RingCount=+0.175; api::NumAromaticRings=+0.134; api::has_counterion=-0.104
+,,1.0,0.5500044,0,0.20068848,2.091985445289112,0.13229642417857734,p_exact=+1.131; api::qed=+0.215; api::has_counterion=+0.159; api::TPSA=+0.155; api::HeavyAtomCount=+0.093
+,,1.0,0.5127086,0,0.050845444,2.0330491135481785,0.22320312956609234,p_exact=+0.654; api::qed=+0.211; api::TPSA=+0.164; api::has_counterion=+0.156; dmpnn_api_082=+0.079
+,,0.0,0.3567362,0,-0.5895583,1.3385021074298344,0.169059871006342,api::qed=+0.196; p_exact=+0.150; api::has_counterion=+0.149; api::TPSA=+0.136; api::HeavyAtomCount=+0.079
+,,0.0,0.31369692,0,-0.78289217,1.0279597649216665,0.05185139271021022,api::qed=+0.165; api::TPSA=+0.141; api::has_counterion=+0.115; p_exact=+0.096; api::HeavyAtomCount=+0.077
+,,0.0,0.11938417,0,-1.9982748,-0.15342189384472482,0.0858523695372333,p_exact=-0.897; api::qed=+0.175; api::TPSA=+0.138; api::has_counterion=+0.125; api::HeavyAtomCount=+0.076
+,,0.0,0.3096613,0,-0.8017033,1.0480780050766487,0.09078073954701615,p_exact=+0.309; api::qed=+0.184; api::TPSA=+0.148; api::has_counterion=+0.128; api::HeavyAtomCount=+0.084
+,,0.0,0.34725207,0,-0.63114005,0.9896429013561906,0.13821758515122518,p_exact=+0.663; api::qed=+0.194; api::TPSA=+0.155; api::has_counterion=+0.123; unseen=+0.107
+,,0.0,0.39167714,0,-0.44026786,1.3549989195646204,0.0362662406743921,p_exact=+0.293; api::qed=+0.206; api::has_counterion=+0.154; api::TPSA=+0.145; exc::FractionCSP3=-0.090
+,,0.0,0.439788,0,-0.24202245,1.7423815476254507,0.22540346258440458,p_exact=+0.634; api::qed=+0.207; api::has_counterion=+0.157; api::TPSA=+0.154; api::HeavyAtomCount=+0.082
+,,0.0,0.28046978,0,-0.94213253,0.7396231003530103,0.07724490683006469,p_exact=-0.593; api::qed=+0.160; api::TPSA=+0.128; api::has_counterion=+0.115; exc::inorganic_heavy_atoms=+0.088
+,,0.0,0.36435127,0,-0.55652755,1.3730732352732355,0.17060025048243355,dmpnn_api_022=+0.143; api::has_counterion=+0.134; dmpnn_api_048=+0.121; api::MolLogP=-0.084; api::TPSA=+0.082
+,,0.0,0.6359847,0,0.5579787,2.352133710277506,0.03515448082728012,p_exact=+1.148; dmpnn_api_022=+0.137; api::has_counterion=+0.123; dmpnn_api_048=+0.113; api::MolLogP=-0.086
+,,0.0,0.44511032,0,-0.22044724,1.9002664252027386,0.36171312768305475,p_exact=+0.513; dmpnn_api_022=+0.154; api::has_counterion=+0.134; dmpnn_api_048=+0.133; dmpnn_api_110=+0.089
+,,0.0,0.37046337,0,-0.5302294,1.2438578627835766,0.015086712671424474,dmpnn_api_022=+0.142; api::has_counterion=+0.136; dmpnn_api_048=+0.119; api::MolLogP=-0.100; dmpnn_api_070=+0.079
+,,0.0,0.16202113,0,-1.6432662,-0.08532154677168302,0.201055885532059,p_exact=-0.991; api::has_counterion=+0.103; dmpnn_api_048=+0.098; dmpnn_api_022=+0.094; api::MolLogP=-0.088
+,,0.0,0.23550518,0,-1.1774822,0.736370700789004,0.15485240836194114,dmpnn_api_022=+0.139; api::has_counterion=+0.124; dmpnn_api_048=+0.123; dmpnn_api_110=+0.116; api::MolLogP=-0.111
+,,0.0,0.41767883,0,-0.33230942,1.5507444234196843,0.12405330851718799,p_exact=+0.168; dmpnn_api_022=+0.137; api::has_counterion=+0.135; dmpnn_api_048=+0.123; dmpnn_api_070=+0.084
+,,0.0,0.4607859,0,-0.1571793,1.8136167282805449,0.2117954845175749,p_exact=+0.641; api::has_counterion=+0.141; dmpnn_api_022=+0.127; dmpnn_api_048=+0.125; dmpnn_api_110=+0.121
+,,0.0,0.22178595,0,-1.2552891,0.7118410064078483,0.20812954438697417,p_exact=-0.600; api::has_counterion=+0.133; dmpnn_api_022=+0.132; dmpnn_api_048=+0.124; dmpnn_api_110=+0.100
+,,0.0,0.5769623,0,0.31031567,2.050268851692711,0.019047356669868343,p_exact=+0.712; dmpnn_api_022=+0.134; api::has_counterion=+0.114; dmpnn_api_048=+0.105; api::MolLogP=-0.091
+,,0.0,0.29501325,0,-0.8711588,0.9956567251253627,0.1078149640131496,p_exact=-0.216; dmpnn_api_048=+0.135; api::has_counterion=+0.131; dmpnn_api_022=+0.123; dmpnn_api_110=+0.108
+,,0.0,0.27899444,0,-0.9494551,0.9389887004999343,0.12944324313680566,p_exact=-0.327; dmpnn_api_022=+0.144; dmpnn_api_048=+0.126; api::has_counterion=+0.119; api::TPSA=+0.086
+,,0.0,0.30590132,0,-0.8193516,0.8518622574053246,0.08778666885276254,p_exact=-0.415; dmpnn_api_022=+0.105; dmpnn_api_048=+0.101; api::MolLogP=-0.100; api::has_counterion=+0.098
+,,0.0,0.25320518,0,-1.0815904,0.6720836003775013,0.005326525354920619,p_exact=-0.743; api::has_counterion=+0.121; dmpnn_api_022=+0.100; dmpnn_api_048=+0.094; api::MolLogP=-0.081
+,,0.0,0.10995063,0,-2.0912454,-0.14987840033143568,0.18236647271543927,api::has_counterion=+0.091; api::NumAromaticRings=-0.086; api::MolLogP=-0.070; dmpnn_api_082=+0.060; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.049
+,,0.0,0.042411663,0,-3.1169946,-1.3679972491100372,0.010003169520193644,p_exact=-0.951; api::has_counterion=+0.088; api::NumAromaticRings=-0.066; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.047; api::MolLogP=-0.046
+,,0.0,0.1858811,0,-1.4769993,0.38474384339611656,0.10274258645336753,p_exact=+0.594; api::has_counterion=+0.131; log_n=+0.083; dmpnn_api_082=+0.075; api::NumAromaticRings=-0.071
+,,0.0,0.073524944,0,-2.5337625,-0.8098940595694593,0.0351321443625503,p_exact=-0.407; api::has_counterion=+0.093; log_n=+0.079; api::NumAromaticRings=-0.074; api::MolLogP=-0.071
+,,0.0,0.22268103,0,-1.2501104,0.809427883540243,0.3005377315627039,p_exact=-0.385; exc::FractionCSP3=+0.104; dmpnn_exc_048=+0.081; api::has_counterion=+0.078; dmpnn_exc_017=+0.062
+,,0.0,0.27941975,0,-0.94734174,0.7750136711556459,0.03664512849263901,api::NumAromaticRings=+0.194; api::MolLogP=-0.176; api::has_counterion=+0.145; dmpnn_api_022=+0.106; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.096
+,,0.0,0.3532556,0,-0.6047593,0.9725332795292407,0.18170798433718383,p_exact=+0.404; api::NumAromaticRings=+0.216; api::MolLogP=-0.181; api::has_counterion=+0.138; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.107
+,,0.0,0.11123338,0,-2.0782042,-0.19564656917333945,0.12355704601525908,api::NumAromaticRings=+0.190; api::MolLogP=-0.180; p_exact=-0.141; api::has_counterion=+0.123; dmpnn_api_113=+0.100
+,,0.0,0.5067028,0,0.026812732,1.877019073523439,0.09120580152407998,p_exact=+0.971; api::NumAromaticRings=+0.222; api::MolLogP=-0.158; api::has_counterion=+0.150; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.108
+,,0.0,0.47895852,0,-0.08421546,1.860656515531072,0.18587143795920302,p_exact=+0.641; api::NumAromaticRings=+0.219; api::MolLogP=-0.177; api::has_counterion=+0.164; unseen=+0.112
+,,0.0,0.47132,0,-0.11484593,1.7930340252583123,0.14887941700864804,p_exact=+0.621; api::NumAromaticRings=+0.249; api::has_counterion=+0.174; api::MolLogP=-0.166; dmpnn_api_022=+0.142
+,,0.0,0.37449068,0,-0.51299936,1.3662989365609937,0.12029775257432984,p_exact=+0.505; api::NumAromaticRings=+0.229; api::MolLogP=-0.178; api::has_counterion=+0.135; dmpnn_api_022=+0.118
+,,0.0,0.20074338,0,-1.3816547,0.43300125180140603,0.055655451401625644,p_exact=-0.742; api::NumAromaticRings=+0.177; api::MolLogP=-0.141; api::has_counterion=+0.123; dmpnn_api_113=+0.099
+,,0.0,0.18784496,0,-1.4640744,0.49625352389654576,0.20132735736212193,p_exact=-1.117; api::NumAromaticRings=+0.138; api::MolLogP=-0.116; api::has_counterion=+0.100; exc::FractionCSP3=+0.095
+,,0.0,0.036524322,0,-3.272569,-1.597015889230324,0.08344748789365397,api::NumAromaticRings=-0.111; log_n=-0.106; p_exact=-0.091; api::MolLogP=-0.074; api::has_counterion=+0.062
+,,0.0,0.04804018,0,-2.986485,-1.3107207032143786,0.08323623856899287,api::NumAromaticRings=-0.121; api::has_counterion=+0.084; exc::FractionCSP3=-0.082; api::MolLogP=-0.065; dmpnn_api_048=-0.054
+,,0.0,0.023088776,0,-3.7450492,-1.8016505184265257,0.1843981799987673,p_exact=-0.218; api::NumAromaticRings=-0.111; log_n=-0.100; dmpnn_api_082=-0.080; api::has_counterion=+0.068
+,,0.0,0.09046401,0,-2.3079824,-0.5814966072638525,0.03251470228033204,p_exact=-0.593; exc::inorganic_heavy_atoms=+0.174; exc::num_inorganic_fragments=+0.090; api::NumAromaticRings=-0.084; api::has_counterion=+0.072
+,,1.0,0.6942065,0,0.8198593,2.554313567420358,0.024546298245077924,p_exact=+1.006; api::qed=+0.214; api::has_counterion=+0.138; api::FractionCSP3=+0.121; api::MolLogP=-0.113
+,,1.0,0.9241244,1,2.4997523,4.272873797395554,0.014120974519577167,p_exact=+1.127; api::MolLogP=+0.657; api::NumAromaticRings=+0.330; dmpnn_api_059=+0.236; api::FractionCSP3=-0.223
+,,1.0,0.8178699,1,1.5019822,3.639943898811743,0.3789611469654295,p_exact=+0.463; api::MolLogP=-0.164; api::has_counterion=+0.150; dmpnn_api_014=+0.117; dmpnn_api_111=+0.114
+,,1.0,0.566492,0,0.2675528,2.011873541928165,0.014679790877468513,p_exact=+0.654; api::has_counterion=+0.152; dmpnn_api_022=+0.129; dmpnn_api_001=+0.125; dmpnn_api_082=+0.086
+,,1.0,0.89460164,1,2.1386313,3.733389000947437,0.16424288267377873,p_exact=+1.388; dmpnn_exc_048=+0.090; exc::FractionCSP3=+0.081; api::has_counterion=+0.079; dmpnn_api_014=+0.079
+,,0.0,0.7382032,0,1.0366507,3.070381128513834,0.27472993108036237,api::MolLogP=+0.329; api::RingCount=+0.247; api::NumAromaticRings=+0.221; api::HeavyAtomCount=+0.180; dmpnn_api_080=+0.178
+,,0.0,0.8038673,0,1.4106424,3.250894494001882,0.08125156873943062,p_exact=+0.525; api::MolLogP=+0.315; api::RingCount=+0.225; api::NumAromaticRings=+0.224; api::HeavyAtomCount=+0.190
+,,0.0,0.745745,0,1.0760462,2.9774314109893942,0.14238464280091767,api::MolLogP=+0.318; api::RingCount=+0.207; api::NumAromaticRings=+0.192; dmpnn_api_080=+0.170; api::HeavyAtomCount=+0.170
+,,0.0,0.60827833,0,0.44008082,2.422496672385314,0.22341531109152113,p_exact=-0.479; api::MolLogP=+0.346; api::NumAromaticRings=+0.233; api::RingCount=+0.224; api::HeavyAtomCount=+0.179
+,,0.0,0.8269467,1,1.5641403,3.4046411464208424,0.08150028681696053,p_exact=+0.712; api::MolLogP=+0.330; api::NumAromaticRings=+0.240; api::RingCount=+0.222; api::HeavyAtomCount=+0.185
+,,0.0,0.7595684,0,1.1503146,3.064463118019763,0.1551480087668331,api::MolLogP=+0.353; api::NumAromaticRings=+0.233; api::RingCount=+0.224; api::HeavyAtomCount=+0.202; dmpnn_api_080=+0.178
+,,0.0,0.7444353,0,1.0691504,3.0947869320039567,0.26663594437883464,api::MolLogP=+0.345; api::NumAromaticRings=+0.229; api::RingCount=+0.224; api::HeavyAtomCount=+0.192; dmpnn_api_080=+0.180
+,,0.0,0.6002792,0,0.4066288,1.9037217425864874,0.2619075847107233,p_exact=-0.775; api::MolLogP=+0.242; api::NumAromaticRings=+0.178; api::RingCount=+0.170; api::HeavyAtomCount=+0.151
+,,0.0,0.5957408,0,0.38774937,2.2238541188916603,0.07710420519918593,p_exact=-0.585; api::MolLogP=+0.294; api::NumAromaticRings=+0.202; api::RingCount=+0.196; api::HeavyAtomCount=+0.158
+,,1.0,0.9391787,1,2.737065,4.828796615916691,0.3327309993090246,p_exact=+1.249; api::MolLogP=+0.453; api::NumAromaticRings=+0.444; dmpnn_api_059=+0.346; api::maccs_022 [*1~*~*~1]=-0.244
+,,0.0,0.18786933,0,-1.4639146,0.26047795475918945,0.03460795222323254,p_exact=+0.926; api::maccs_022 [*1~*~*~1]=-0.119; api::TPSA=+0.112; api::has_counterion=-0.111; api::FractionCSP3=-0.108
+,,0.0,0.095608294,0,-2.247003,-0.3739855408688597,0.11401699781217056,exc::FractionCSP3=+0.118; p_exact=+0.115; api::maccs_022 [*1~*~*~1]=-0.104; api::has_counterion=-0.088; log_n=-0.087
+,,0.0,0.06210573,0,-2.714799,-0.9716907242611484,0.015892336733682733,p_exact=+0.390; api::has_counterion=-0.111; dmpnn_api_082=-0.110; api::maccs_022 [*1~*~*~1]=-0.100; log_n=-0.091
+,,0.0,0.30867293,0,-0.8063308,1.3160085544967315,0.3633388147735259,p_exact=+1.048; api::maccs_022 [*1~*~*~1]=-0.108; api::has_counterion=-0.097; api::NumAromaticRings=+0.096; api::TPSA=+0.092
+,,0.0,0.07115565,0,-2.5690713,-0.8707502905592035,0.06067953746166932,p_exact=+0.535; api::has_counterion=-0.113; log_n=-0.095; exc::MolLogP=-0.090; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.090
+,,0.0,0.093435094,0,-2.2723956,-0.654317125410786,0.14092205438112293,api::has_counterion=-0.117; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.086; dmpnn_api_059=+0.063; api::RingCount=-0.059; p_exact=-0.055
+,,0.0,0.08760708,0,-2.343209,-0.4324326701649513,0.151775818299404,api::has_counterion=-0.114; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.087; api::MolLogP=-0.070; dmpnn_api_059=+0.065; exc::FractionCSP3=-0.056
+,,0.0,0.06174456,0,-2.7210164,-0.8742756924095737,0.08774017482370278,p_exact=-0.175; api::has_counterion=-0.100; exc::FractionCSP3=-0.087; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.075; log_n=+0.063
+,,0.0,0.06361084,0,-2.6892474,-0.7415132944631061,0.18873353552346606,p_exact=-0.380; api::has_counterion=-0.112; dmpnn_api_059=+0.083; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.081; log_n=-0.069
+,,0.0,0.101892956,0,-2.1763666,-0.30330748495522686,0.11405854287680439,p_exact=+0.551; api::has_counterion=-0.113; dmpnn_api_059=+0.087; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.086; log_n=-0.072
+,,0.0,0.032764852,0,-3.3850853,-1.509900767001167,0.11618403753374507,p_exact=-0.562; api::has_counterion=-0.124; dmpnn_api_059=+0.085; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.080; exc::qed=-0.067
+,,0.0,0.06432092,0,-2.6773875,-0.8620217199850135,0.05636521620273083,p_exact=-0.386; api::has_counterion=-0.105; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.077; log_n=+0.067; dmpnn_api_059=+0.067
+,,0.0,0.07333622,0,-2.5365362,-0.7026705631821553,0.07486511377402127,p_exact=-0.664; api::has_counterion=-0.102; exc::FractionCSP3=+0.095; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.078; dmpnn_api_059=+0.069
+,,0.0,0.08701662,0,-2.3506186,-0.8264094395499657,0.23479137848429188,"p_exact=-1.340; api::has_counterion=-0.107; exc::FractionCSP3=+0.102; dmpnn_exc_048=+0.094; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.079"
+,,0.0,0.45360902,0,-0.18609911,1.5035843074032498,0.06931712034256932,p_exact=+0.558; api::qed=+0.128; exc::FractionCSP3=+0.124; unseen=+0.113; api::has_counterion=+0.092
+,,0.0,0.21522705,0,-1.2937009,0.7007157173138907,0.23541611099064852,p_exact=+1.140; api::qed=+0.121; api::has_counterion=+0.081; api::FractionCSP3=+0.081; api::NumAromaticRings=-0.074
+,,0.0,0.079124324,0,-2.4543047,-0.7474560730893699,0.05215191773963834,api::qed=+0.181; api::FractionCSP3=+0.098; api::has_counterion=+0.096; api::NumAromaticRings=-0.096; dmpnn_api_048=-0.069
+,,0.0,0.029550593,0,-3.4916553,-1.5425223045568652,0.19013250539491722,p_exact=-0.798; api::qed=+0.117; api::has_counterion=+0.086; api::FractionCSP3=+0.055; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.055
+,,0.0,0.19143,0,-1.4407451,0.17712099060230113,0.1411344338972107,p_exact=+0.608; exc::FractionCSP3=+0.160; unseen=+0.095; exc::NumAromaticRings=-0.067; api::qed=+0.061
+,,0.0,0.112326115,0,-2.067198,0.04940655710012176,0.3576040554216551,p_exact=+0.698; api::qed=+0.177; api::has_counterion=+0.108; log_n=+0.097; dmpnn_api_082=+0.080
+,,0.0,0.057056226,0,-2.8049695,-1.1254560427110822,0.0794870333116684,p_exact=+0.268; api::qed=+0.169; api::has_counterion=+0.103; exc::FractionCSP3=-0.101; api::NumAromaticRings=-0.084
+,,0.0,0.0319311,0,-3.411723,-1.8070541908846358,0.15433183218102275,p_exact=-0.270; api::qed=+0.137; log_n=-0.080; api::FractionCSP3=+0.080; api::has_counterion=+0.079
+,,0.0,0.05442333,0,-2.8550022,-0.902466459693785,0.19353516536725035,p_exact=-0.379; api::qed=+0.153; log_n=+0.098; api::has_counterion=+0.087; api::FractionCSP3=+0.081
+,,0.0,0.108820915,0,-2.1028419,-0.23775856239091203,0.10608275192488392,p_exact=-0.551; exc::inorganic_heavy_atoms=+0.154; api::qed=+0.116; api::has_counterion=+0.081; exc::num_inorganic_fragments=+0.078
+,,0.0,0.18620335,0,-1.4748712,0.47233728707863853,0.18820790589882908,p_exact=-0.430; exc::FractionCSP3=+0.112; api::qed=+0.086; dmpnn_exc_048=+0.073; api::has_counterion=+0.070
+,,0.0,0.45758185,0,-0.17008144,1.8009520715118874,0.21203296836628804,api::MolLogP=+0.378; api::NumAromaticRings=+0.287; api::RingCount=+0.282; dmpnn_api_048=+0.159; api::HeavyAtomCount=+0.156
+,,0.0,0.33821973,0,-0.6712379,1.1603620088983044,0.0725993550706372,api::MolLogP=+0.379; api::NumAromaticRings=+0.277; api::RingCount=+0.277; api::HeavyAtomCount=+0.176; dmpnn_api_048=+0.138
+,,0.0,0.43025053,0,-0.28082925,1.6204720469489158,0.1423007579817832,api::MolLogP=+0.380; api::NumAromaticRings=+0.296; api::RingCount=+0.259; p_exact=+0.216; api::HeavyAtomCount=+0.177
+,,0.0,0.35614076,0,-0.5921541,1.3579408873966126,0.1910944332530884,api::MolLogP=+0.347; p_exact=-0.327; api::RingCount=+0.264; api::NumAromaticRings=+0.256; api::HeavyAtomCount=+0.150
+,,0.0,0.3943118,0,-0.42922336,1.214878398854506,0.11489878229402306,p_exact=-0.465; api::MolLogP=+0.213; api::NumAromaticRings=+0.172; api::RingCount=+0.162; api::HeavyAtomCount=+0.111
+,,0.0,0.20332341,0,-1.3656509,0.37766255525943665,0.015687092262536062,api::has_counterion=+0.128; api::NumAromaticRings=-0.095; api::MolLogP=-0.090; dmpnn_api_029=+0.079; api::RingCount=-0.062
+,,0.0,0.07603763,0,-2.497443,-0.45119409794401316,0.28724832301545966,p_exact=-0.812; api::has_counterion=+0.113; api::MolLogP=-0.084; api::NumAromaticRings=-0.084; dmpnn_api_001=+0.067
+,,0.0,0.20575176,0,-1.3507257,0.3624474735834174,0.045827415408892236,api::has_counterion=+0.133; p_exact=-0.124; dmpnn_api_029=+0.093; api::NumAromaticRings=-0.092; api::MolLogP=-0.081
+,,0.0,0.36214587,0,-0.56606245,1.3224289931092248,0.12949090373849725,p_exact=+0.594; api::has_counterion=+0.162; dmpnn_api_001=+0.107; api::MolLogP=-0.085; api::NumAromaticRings=-0.080
+,,0.0,0.2175695,0,-1.2798867,0.4812240527225625,0.0021102355075965917,p_exact=+0.211; api::has_counterion=+0.139; dmpnn_api_001=+0.106; api::MolLogP=-0.093; api::NumAromaticRings=-0.085
+,,0.0,0.14255662,0,-1.7942159,0.3205252092644104,0.3557405870720276,p_exact=-0.316; api::has_counterion=+0.124; dmpnn_api_029=+0.084; api::MolLogP=-0.082; log_n=+0.077
+,,0.0,0.0912954,0,-2.2979198,-0.5305313621153478,0.008387848318612168,api::has_counterion=+0.106; api::NumAromaticRings=-0.101; exc::FractionCSP3=-0.066; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.055; api::MolLogP=-0.055
+,,0.0,0.17311879,0,-1.563683,0.13009796839116117,0.06521953839899997,p_exact=+0.930; api::NumAromaticRings=-0.104; api::has_counterion=+0.100; log_n=-0.064; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.061
+,,0.0,0.13758808,0,-1.8354688,-0.006696707827520354,0.06977152146630283,p_exact=+0.540; api::has_counterion=+0.118; api::NumAromaticRings=-0.116; log_n=+0.090; api::MolLogP=-0.064
+,,0.0,0.043272473,0,-3.0960019,-1.2201571551491277,0.11684416855082347,p_exact=-0.195; api::has_counterion=+0.097; api::NumAromaticRings=-0.076; log_n=-0.076; exc::qed=-0.072
+,,0.0,0.06307137,0,-2.6983402,-0.7308472818204297,0.20849235593591775,p_exact=-0.357; api::has_counterion=+0.089; api::NumAromaticRings=-0.085; log_n=+0.076; exc::FractionCSP3=-0.053
+,,0.0,0.1377125,0,-1.8344207,0.019640984368215486,0.09506112558830826,p_exact=-0.492; exc::inorganic_heavy_atoms=+0.148; api::NumAromaticRings=-0.090; api::has_counterion=+0.084; exc::num_inorganic_fragments=+0.082
+,,0.0,0.037241146,0,-3.2523887,-1.4542413433194517,0.03914683264490382,dmpnn_api_082=-0.113; api::has_counterion=-0.104; p_exact=-0.094; dmpnn_api_022=-0.081; api::maccs_022 [*1~*~*~1]=-0.080
+,,0.0,0.020859558,0,-3.848863,-2.0096216571108245,0.0802406895383454,p_exact=-0.896; dmpnn_api_082=-0.112; dmpnn_api_022=-0.092; api::has_counterion=-0.085; dmpnn_api_070=-0.071
+,,0.0,0.033620648,0,-3.358416,-1.5196393731108957,0.07977616758429473,p_exact=-0.525; exc::FractionCSP3=+0.122; dmpnn_api_082=-0.095; api::has_counterion=-0.088; dmpnn_api_022=-0.075
+,,0.0,0.091825,0,-2.2915525,-0.5526320230144327,0.02008001915395896,p_exact=+0.919; dmpnn_api_082=-0.125; api::has_counterion=-0.117; dmpnn_api_022=-0.098; dmpnn_api_048=-0.096
+,,0.0,0.0360099,0,-3.287287,-1.5598988076306057,0.03161235056883793,dmpnn_api_082=-0.116; log_n=-0.104; dmpnn_api_070=-0.092; dmpnn_api_022=-0.091; api::has_counterion=-0.072
+,,0.0,0.08500878,0,-2.37616,-0.3863693354483164,0.2307900311593496,p_exact=-0.512; exc::inorganic_heavy_atoms=+0.187; exc::num_inorganic_fragments=+0.089; api::has_counterion=-0.088; dmpnn_api_082=-0.084
+,,0.0,0.15305161,0,-1.7108645,-0.022029467310923506,0.07016546317579175,p_exact=-0.507; exc::FractionCSP3=+0.124; dmpnn_exc_017=+0.088; api::has_counterion=-0.080; dmpnn_api_082=-0.077
+,,0.0,0.055061944,0,-2.8426607,-0.8039510125692313,0.27970911316319036,"p_exact=-1.047; exc::FractionCSP3=+0.119; log_n=+0.101; dmpnn_exc_048=+0.095; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.086"
+,,0.0,0.117137,0,-2.019826,-0.3402146648195121,0.07938926923540546,p_exact=+0.383; dmpnn_api_082=-0.104; dmpnn_api_022=-0.100; api::has_counterion=-0.097; dmpnn_api_048=-0.087
+,,1.0,0.68275696,0,0.76647073,2.9545592417452036,0.42908797166082246,p_exact=+1.234; dmpnn_api_022=+0.150; dmpnn_api_048=+0.147; api::NumAromaticRings=+0.135; api::has_counterion=+0.125
+,,1.0,0.8976154,1,2.171005,3.8823991961235644,0.04760635426095705,p_exact=+1.744; api::has_counterion=+0.120; dmpnn_api_048=+0.113; dmpnn_api_022=+0.111; api::NumAromaticRings=+0.104
+,,0.0,0.17941101,0,-1.5203431,0.0631470544941169,0.17551042002370543,api::qed=+0.111; api::NumAromaticRings=+0.108; api::has_counterion=+0.102; dmpnn_api_048=-0.083; api::TPSA=+0.078
+,,0.0,0.1195661,0,-1.9965456,-0.07663304151334788,0.16091197191438655,p_exact=-0.200; api::qed=+0.130; api::has_counterion=+0.121; api::NumAromaticRings=+0.108; api::TPSA=+0.096
+,,0.0,0.07792109,0,-2.4709342,-0.64317978236715,0.0687538304563362,p_exact=-0.390; api::qed=+0.138; api::has_counterion=+0.131; api::NumAromaticRings=+0.113; api::HeavyAtomCount=+0.087
+,,0.0,0.13793701,0,-1.8325312,0.1235630329041016,0.19709370688481442,api::qed=+0.111; api::has_counterion=+0.110; log_n=-0.086; api::TPSA=+0.084; api::NumAromaticRings=+0.080
+,,0.0,0.06647661,0,-2.6421158,-0.7190945710801403,0.1640207205153188,p_exact=-0.600; api::qed=+0.140; api::has_counterion=+0.122; api::NumAromaticRings=+0.107; api::TPSA=+0.078
+,,0.0,0.25048897,0,-1.0960063,0.7354423343552831,0.0724480687989475,p_exact=+0.712; api::qed=+0.128; api::has_counterion=+0.113; api::NumAromaticRings=+0.109; api::TPSA=+0.090
+,,0.0,0.12954737,0,-1.9049668,-0.0762625557309794,0.06970373569663302,p_exact=-0.742; api::qed=+0.112; api::has_counterion=+0.100; api::TPSA=+0.086; api::NumAromaticRings=+0.086
+,,0.0,0.13986431,0,-1.8164175,0.06516859014958462,0.12258550604313934,p_exact=-0.515; api::qed=+0.101; exc::FractionCSP3=+0.098; api::has_counterion=+0.093; api::NumAromaticRings=+0.079
+,,0.0,0.124597564,0,-1.9495947,-0.4026737161565703,0.21207951983699047,p_exact=-1.340; api::qed=+0.096; dmpnn_exc_048=+0.088; exc::FractionCSP3=+0.086; api::has_counterion=+0.080
+,,0.0,0.05219397,0,-2.899183,-1.2809040447518436,0.1407215496346561,api::MolLogP=-0.110; api::has_counterion=-0.072; api::NumAromaticRings=-0.067; exc::FractionCSP3=-0.059; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.054
+,,0.0,0.02946444,0,-3.494664,-1.5729393367969098,0.16272407720455506,p_exact=+0.163; log_n=-0.129; api::MolLogP=-0.097; api::has_counterion=-0.093; exc::FractionCSP3=-0.072
+,,0.0,0.03555975,0,-3.3003335,-1.5389726239569794,0.0023603361718045335,p_exact=-0.245; api::MolLogP=-0.083; api::has_counterion=-0.080; exc::FractionCSP3=-0.080; log_n=+0.052
+,,0.0,0.06614909,0,-2.6474056,-0.8529010631511121,0.035504021458873325,p_exact=+0.697; exc::FractionCSP3=-0.103; api::MolLogP=-0.097; api::has_counterion=-0.073; exc::qed=-0.053
+,,0.0,0.058462676,0,-2.7791255,-1.1038473750034794,0.08372246274151651,p_exact=+0.308; exc::FractionCSP3=-0.126; api::MolLogP=-0.111; log_n=-0.097; api::has_counterion=-0.091
+,,0.0,0.06770088,0,-2.6225545,-0.557268077686245,0.3062859231682471,p_exact=+0.698; log_n=+0.106; api::MolLogP=-0.089; api::has_counterion=-0.084; dmpnn_exc_120=-0.069
+,,0.0,0.16569385,0,-1.6164587,0.11259257120735988,0.02994931416861668,p_exact=-0.375; exc::FractionCSP3=+0.111; api::MolLogP=-0.086; dmpnn_exc_048=+0.078; dmpnn_exc_017=+0.074
+,,0.0,0.062338,0,-2.7108183,-1.2316972839228426,0.2798795329920565,"p_exact=-1.302; exc::FractionCSP3=+0.119; api::MolLogP=-0.105; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.104; log_n=+0.102"
+,,0.0,0.19755188,0,-1.4016659,0.38561473655036804,0.028280122750319325,p_exact=+0.962; api::maccs_022 [*1~*~*~1]=-0.117; api::RingCount=-0.101; dmpnn_api_082=-0.081; api::has_counterion=+0.074
+,,0.0,0.06858684,0,-2.6086023,-0.7106492593948157,0.13895248621065281,p_exact=+0.386; exc::FractionCSP3=-0.121; api::maccs_022 [*1~*~*~1]=-0.110; log_n=-0.093; dmpnn_api_082=-0.089
+,,0.0,0.0724195,0,-2.550104,-0.5459822137149222,0.2451211493221872,p_exact=+0.653; api::maccs_022 [*1~*~*~1]=-0.099; log_n=+0.088; dmpnn_api_082=-0.086; api::has_counterion=+0.084
+,,0.0,0.04896184,0,-2.966513,-1.0708843031179627,0.13662807557466428,p_exact=-0.338; api::maccs_022 [*1~*~*~1]=-0.115; log_n=+0.097; api::RingCount=-0.089; dmpnn_api_082=-0.077
+,,0.0,0.10147342,0,-2.1809595,-0.383096499346197,0.03886242399364681,p_exact=-0.450; exc::inorganic_heavy_atoms=+0.155; api::maccs_022 [*1~*~*~1]=-0.095; exc::num_inorganic_fragments=+0.077; api::RingCount=-0.076
+,,0.0,0.17038652,0,-1.5828905,0.2712010123130212,0.09509098309244024,p_exact=-0.458; exc::FractionCSP3=+0.120; api::maccs_022 [*1~*~*~1]=-0.078; dmpnn_exc_048=+0.076; dmpnn_exc_017=+0.069
+,,0.0,0.049048364,0,-2.9646564,-1.173323748628199,0.03233206458896376,p_exact=+0.195; dmpnn_api_082=-0.114; dmpnn_api_048=-0.109; log_n=-0.105; api::has_counterion=-0.096
+,,0.0,0.04625309,0,-3.0262702,-1.327321846697481,0.06005223533883841,api::has_counterion=-0.120; dmpnn_api_048=-0.113; dmpnn_api_082=-0.108; api::TPSA=+0.102; api::MolLogP=-0.095
+,,0.0,0.018650912,0,-3.9630332,-2.238457186542614,0.034424527011974515,p_exact=-0.912; dmpnn_api_082=-0.105; api::has_counterion=-0.082; dmpnn_api_048=-0.076; api::qed=+0.074
+,,0.0,0.07278764,0,-2.5446365,-0.66184827430724,0.12378767387391232,p_exact=+0.592; dmpnn_api_082=-0.112; dmpnn_api_070=-0.096; exc::FractionCSP3=+0.087; log_n=-0.085
+,,0.0,0.050579816,0,-2.932299,-1.1242047573854108,0.04909360153182529,p_exact=+0.593; dmpnn_api_082=-0.139; api::qed=+0.110; api::has_counterion=-0.106; dmpnn_api_048=-0.102
+,,0.0,0.14478503,0,-1.7761028,0.177869499025329,0.19497174054144217,p_exact=-0.395; exc::FractionCSP3=+0.123; dmpnn_exc_017=+0.095; dmpnn_api_070=-0.076; api::has_counterion=-0.075
+,,0.0,0.07864665,0,-2.4608786,-0.7469686929402146,0.04509062210891557,api::has_counterion=-0.106; api::MolLogP=-0.060; api::RingCount=-0.051; api::HeavyAtomCount=-0.049; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.048
+,,0.0,0.07975672,0,-2.445657,-0.36507905290499376,0.3215774221621448,p_exact=+0.513; api::has_counterion=-0.099; log_n=-0.071; exc::MolLogP=+0.062; api::MolLogP=-0.055
+,,0.0,0.056116574,0,-2.8225715,-1.0395747482992235,0.023996227958100746,log_n=-0.096; api::has_counterion=-0.093; api::MolLogP=-0.066; api::HeavyAtomCount=-0.060; api::RingCount=-0.059
+,,0.0,0.09870292,0,-2.2117205,-0.47937143026619955,0.026651503432093104,p_exact=+0.674; api::has_counterion=-0.138; log_n=+0.089; api::MolLogP=-0.065; api::HeavyAtomCount=-0.064
+,,0.0,0.19917943,0,-1.3914309,0.522909357908761,0.15533967292646134,p_exact=-0.448; exc::FractionCSP3=+0.125; api::has_counterion=-0.090; dmpnn_exc_048=+0.084; dmpnn_exc_017=+0.071
+,,0.0,0.11378868,0,-2.0526123,-0.17471141371262766,0.11890035119520936,api::has_counterion=+0.086; api::NumHAcceptors=+0.070; api::NumAromaticRings=-0.062; log_n=+0.048; api::RingCount=-0.044
+,,0.0,0.07708945,0,-2.4825659,-0.5111598656540691,0.21240547438804525,p_exact=-0.165; api::has_counterion=+0.092; api::NumHAcceptors=+0.075; api::NumAromaticRings=-0.074; exc::FractionCSP3=-0.073
+,,0.0,0.097382225,0,-2.2266555,-0.31613147019826676,0.1515234732679196,api::has_counterion=+0.096; api::NumHAcceptors=+0.094; api::NumAromaticRings=-0.086; api::HeavyAtomCount=-0.050; api::MolLogP=-0.042
+,,0.0,0.03809358,0,-3.2288713,-1.4124302719140314,0.05744053382632508,p_exact=-0.562; api::NumAromaticRings=-0.084; api::has_counterion=+0.078; api::NumHAcceptors=+0.068; exc::qed=-0.064
+,,0.0,0.14709364,0,-1.7575805,0.0991122315688237,0.09769221051169485,p_exact=+0.614; api::has_counterion=+0.105; api::NumAromaticRings=-0.100; api::NumHAcceptors=+0.075; log_n=+0.070
+,,0.0,0.07672919,0,-2.4876404,-0.6546068637479607,0.0740329773317514,p_exact=-0.327; api::NumAromaticRings=-0.084; api::has_counterion=+0.081; api::NumHAcceptors=+0.074; log_n=+0.068
+,,0.0,0.09268001,0,-2.2813425,-0.7500408892942972,0.2276989226652688,p_exact=-1.340; exc::FractionCSP3=+0.096; dmpnn_exc_048=+0.096; log_n=+0.078; api::NumAromaticRings=-0.073
+,,0.0,0.09769127,0,-2.2231445,-0.49554344811243944,0.03139945664210231,p_exact=-0.196; api::has_counterion=+0.123; api::NumAromaticRings=-0.095; api::MolLogP=-0.090; exc::FractionCSP3=-0.086
+,,0.0,0.051968288,0,-2.9037542,-0.864365477540024,0.28038821699427796,p_exact=-0.812; api::has_counterion=+0.098; api::MolLogP=-0.081; api::NumAromaticRings=-0.081; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.055
+,,0.0,0.19403967,0,-1.4239719,0.32444635556546214,0.010582292811002647,p_exact=+0.713; api::has_counterion=+0.126; api::NumAromaticRings=-0.097; api::MolLogP=-0.075; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.065
+,,0.0,0.16122884,0,-1.6491132,0.20459334634855317,0.09470598482206394,p_exact=+0.524; api::has_counterion=+0.132; api::MolLogP=-0.082; api::NumAromaticRings=-0.080; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.065
+,,0.0,0.20516393,0,-1.3543267,0.43163598734882713,0.026962172575267562,p_exact=+0.625; api::has_counterion=+0.134; api::NumAromaticRings=-0.089; api::MolLogP=-0.087; log_n=+0.066
+,,0.0,0.1016858,0,-2.1786323,-0.09197437608437975,0.32765734350485376,p_exact=-0.316; api::has_counterion=+0.109; log_n=+0.081; api::MolLogP=-0.079; api::NumAromaticRings=-0.074
+,,0.0,0.55619526,0,0.22573465,1.927785692816788,0.056949498051589664,p_exact=+1.411; api::has_counterion=+0.113; api::MolLogP=-0.090; api::NumAromaticRings=-0.081; exc::FractionCSP3=+0.061
+,,0.0,0.11076146,0,-2.0829866,-0.5865487147757541,0.26256266130895733,p_exact=-1.302; exc::FractionCSP3=+0.087; dmpnn_exc_048=+0.085; api::has_counterion=+0.082; log_n=+0.081
+,,1.0,0.8511028,1,1.7432771,3.8130998631816526,0.3108222504954954,p_exact=+0.540; api::FractionCSP3=+0.199; api::has_counterion=+0.170; dmpnn_api_080=+0.153; dmpnn_api_022=+0.152
+,,1.0,0.9381587,1,2.7193487,4.5716643099576855,0.09331510112589836,p_exact=+1.130; api::FractionCSP3=+0.159; api::has_counterion=+0.148; dmpnn_api_022=+0.122; dmpnn_api_080=+0.120
+,,1.0,0.927711,1,2.552048,4.397606105888588,0.08655759819815856,p_exact=+0.641; api::FractionCSP3=+0.145; unseen=+0.131; api::has_counterion=+0.121; log_n=+0.115
+,,1.0,0.94431275,1,2.8307068,4.734900305890186,0.14519293131743183,p_exact=+1.095; api::FractionCSP3=+0.180; api::has_counterion=+0.153; dmpnn_api_080=+0.132; api::maccs_053 [[!#6;!#1;!H0]~*~*~*~[!#6;!#1;!H0]]=-0.126
+,,0.0,0.46276057,0,-0.14923412,1.669245409775968,0.059478986073727924,p_exact=+0.891; api::NumAromaticRings=+0.239; api::has_counterion=+0.111; api::RingCount=-0.092; dmpnn_api_022=+0.082
+,,0.0,0.33028919,0,-0.7068774,1.1173009660635884,0.06517783669576005,p_exact=+0.489; api::NumAromaticRings=+0.254; api::has_counterion=+0.134; dmpnn_api_004=+0.085; api::RingCount=-0.077
+,,0.0,0.29546267,0,-0.8689988,1.0169378383266867,0.12693612409710298,api::NumAromaticRings=+0.238; api::has_counterion=+0.134; p_exact=+0.132; api::RingCount=-0.083; dmpnn_api_022=+0.077
+,,0.0,0.42690912,0,-0.2944731,1.347994588161919,0.11653283998825792,p_exact=+0.988; api::NumAromaticRings=+0.251; api::has_counterion=+0.130; api::RingCount=-0.100; dmpnn_api_022=+0.085
+,,0.0,0.43351737,0,-0.26751465,1.435247236482795,0.05623865724355381,p_exact=+0.566; api::NumAromaticRings=+0.245; api::has_counterion=+0.160; dmpnn_api_022=+0.083; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.072
+,,0.0,0.17548966,0,-1.5472095,0.43567788281496644,0.22388684430178296,p_exact=-0.373; api::NumAromaticRings=+0.233; api::has_counterion=+0.122; dmpnn_api_022=+0.100; api::RingCount=-0.082
+,,0.0,0.24825706,0,-1.1079297,0.5466798149611036,0.10439101824507313,p_exact=-0.593; api::NumAromaticRings=+0.185; api::has_counterion=+0.110; exc::inorganic_heavy_atoms=+0.095; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.068
+,,1.0,0.98983335,1,4.578419,6.518054672303199,0.1806349239969247,p_exact=+1.424; api::MolLogP=+0.490; api::RingCount=+0.224; api::HeavyAtomCount=+0.216; dmpnn_api_080=+0.206
+,,1.0,0.9864042,1,4.284308,6.159695889987548,0.11638739351232807,p_exact=+1.521; api::MolLogP=+0.546; api::HeavyAtomCount=+0.265; api::NumAromaticRings=+0.242; api::RingCount=+0.210
+,,1.0,0.9851804,1,4.196871,6.440875548528917,0.48500420491624574,p_exact=+1.332; api::MolLogP=+0.586; api::HeavyAtomCount=+0.263; api::NumAromaticRings=+0.256; api::RingCount=+0.244
+,,1.0,0.98581296,1,4.24114,6.357509338003545,0.35736890946045374,p_exact=+1.239; api::MolLogP=+0.597; api::HeavyAtomCount=+0.274; api::NumAromaticRings=+0.248; api::RingCount=+0.230
+,,1.0,0.9849053,1,4.178201,5.064487051299291,0.8727146870582532,p_exact=+1.341; api::MolLogP=+0.385; api::HeavyAtomCount=+0.174; dmpnn_api_080=+0.159; api::RingCount=+0.150
+,,1.0,0.97750914,1,3.771897,5.9636394574710785,0.4327418401309906,p_exact=+1.054; api::MolLogP=+0.608; api::HeavyAtomCount=+0.292; dmpnn_api_080=+0.262; api::RingCount=+0.252
+,,0.0,0.42204547,0,-0.31438214,1.5701479605763522,0.12552955666476162,p_exact=+0.243; api::NumAromaticRings=+0.223; api::MolLogP=+0.192; api::RingCount=+0.153; api::HeavyAtomCount=+0.131
+,,0.0,0.37293553,0,-0.51964384,1.405359989425965,0.1660032928202826,api::MolLogP=+0.202; api::NumAromaticRings=+0.198; api::RingCount=+0.162; api::HeavyAtomCount=+0.129; api::FractionCSP3=-0.122
+,,0.0,0.47181052,0,-0.11287767,1.825418315347918,0.17929544251848073,p_exact=+0.420; api::NumAromaticRings=+0.242; api::MolLogP=+0.224; api::RingCount=+0.173; api::HeavyAtomCount=+0.141
+,,0.0,0.2879657,0,-0.9052847,0.8346847574489458,0.01903107955285477,api::NumAromaticRings=+0.199; api::MolLogP=+0.196; api::RingCount=+0.167; api::HeavyAtomCount=+0.127; api::FractionCSP3=-0.124
+,,0.0,0.14308083,0,-1.7899339,0.07197801426890527,0.10291139439585839,p_exact=-0.897; api::NumAromaticRings=+0.193; api::MolLogP=+0.178; api::RingCount=+0.140; api::HeavyAtomCount=+0.128
+,,0.0,0.20337498,0,-1.3653326,0.5020622614324861,0.10839432510741287,p_exact=-0.525; api::NumAromaticRings=+0.193; api::MolLogP=+0.188; api::RingCount=+0.149; api::HeavyAtomCount=+0.125
+,,0.0,0.21152505,0,-1.3157572,0.35107897303087154,0.09216441133039543,api::NumAromaticRings=+0.177; api::MolLogP=+0.162; api::RingCount=+0.133; api::HeavyAtomCount=+0.132; p_exact=-0.123
+,,0.0,0.2715739,0,-0.9866519,0.7476199963186844,0.02472864603055891,p_exact=+0.228; api::MolLogP=+0.205; api::NumAromaticRings=+0.197; api::RingCount=+0.167; api::HeavyAtomCount=+0.138
+,,0.0,0.36452988,0,-0.55575675,1.4787051811538496,0.2754613890968123,api::NumAromaticRings=+0.237; api::MolLogP=+0.224; api::RingCount=+0.172; api::HeavyAtomCount=+0.139; api::FractionCSP3=-0.131
+,,0.0,0.7811662,0,1.2724757,2.947832097754114,0.08364416147745324,p_exact=+1.468; api::NumAromaticRings=+0.232; api::MolLogP=+0.208; api::RingCount=+0.155; api::FractionCSP3=-0.145
+,,0.0,0.22316119,0,-1.2473385,0.697594658553855,0.18593265217568122,p_exact=-0.463; api::NumAromaticRings=+0.241; api::MolLogP=+0.201; api::RingCount=+0.172; api::FractionCSP3=-0.139
+,,0.0,0.3571772,0,-0.5876371,1.1497112457881649,0.021652167545727963,api::NumAromaticRings=+0.238; p_exact=+0.237; api::MolLogP=+0.200; api::RingCount=+0.165; api::HeavyAtomCount=+0.145
+,,0.0,0.43958005,0,-0.2428667,1.916631887554547,0.40049804270209943,p_exact=+0.698; api::NumAromaticRings=+0.237; api::MolLogP=+0.208; api::RingCount=+0.174; api::HeavyAtomCount=+0.158
+,,0.0,0.35538945,0,-0.5954322,1.2203862695627816,0.056817951672614386,api::NumAromaticRings=+0.231; api::MolLogP=+0.191; p_exact=+0.186; api::RingCount=+0.151; api::HeavyAtomCount=+0.139
+,,0.0,0.34339595,0,-0.648197,0.9354792216827148,0.17532432283861699,api::NumAromaticRings=+0.212; api::MolLogP=+0.210; api::RingCount=+0.158; api::FractionCSP3=-0.138; api::HeavyAtomCount=+0.121
+,,0.0,0.5727589,0,0.2931165,2.184077526582742,0.13196047688868084,p_exact=+0.531; api::NumAromaticRings=+0.237; api::MolLogP=+0.212; api::RingCount=+0.197; api::FractionCSP3=-0.150
+,,0.0,0.2909064,0,-0.8909859,0.9687848228054262,0.10077018914987812,p_exact=-0.380; api::NumAromaticRings=+0.214; api::MolLogP=+0.182; api::RingCount=+0.145; api::HeavyAtomCount=+0.125
+,,0.0,0.25633347,0,-1.0651135,0.8397757594429351,0.14588876412738339,p_exact=-0.723; api::MolLogP=+0.181; api::NumAromaticRings=+0.175; api::RingCount=+0.139; api::HeavyAtomCount=+0.115
+,,0.0,0.33213875,0,-0.6985275,1.2171602965967177,0.15668727175159436,p_exact=-0.492; api::NumAromaticRings=+0.186; api::MolLogP=+0.180; api::RingCount=+0.134; api::HeavyAtomCount=+0.115
+,,0.0,0.21643168,0,-1.2865834,0.4486805329012651,0.02373658326389605,p_exact=-0.580; api::NumAromaticRings=+0.168; api::MolLogP=+0.164; api::RingCount=+0.135; api::HeavyAtomCount=+0.108
+,,0.0,0.3691166,0,-0.53600854,1.294315668030474,0.07132366506645416,p_exact=-0.458; api::NumAromaticRings=+0.155; api::MolLogP=+0.138; api::RingCount=+0.108; api::HeavyAtomCount=+0.100
+,,0.0,0.20396061,0,-1.3617218,0.5179002621685644,0.12062147646299803,p_exact=-1.117; api::NumAromaticRings=+0.158; api::MolLogP=+0.157; api::RingCount=+0.118; api::HeavyAtomCount=+0.106
+,,0.0,0.16367763,0,-1.6311152,-0.06389687417107523,0.19178221581536237,p_exact=-0.959; api::qed=+0.142; api::NumAromaticRings=+0.130; api::TPSA=+0.122; api::has_counterion=+0.118
+,,0.0,0.4469531,0,-0.21298915,1.607150585369522,0.06113919706767268,p_exact=+0.370; api::qed=+0.167; api::has_counterion=+0.154; api::NumAromaticRings=+0.149; api::HeavyAtomCount=+0.146
+,,0.0,0.22453001,0,-1.2394599,0.7390036965508304,0.2194630290169559,api::NumAromaticRings=+0.146; api::qed=+0.129; api::HeavyAtomCount=+0.125; api::has_counterion=+0.123; api::TPSA=+0.118
+,,0.0,0.5318368,0,0.1275199,1.8150929850463795,0.07142746030045277,p_exact=+0.594; api::qed=+0.198; api::NumAromaticRings=+0.169; api::has_counterion=+0.166; api::TPSA=+0.159
+,,0.0,0.21330291,0,-1.30513,0.7390371621380133,0.2851666272411628,p_exact=-1.047; api::has_counterion=+0.120; api::qed=+0.116; api::NumAromaticRings=+0.111; api::TPSA=+0.097
+,,0.0,0.208326,0,-1.3350456,0.44345177314610396,0.019496809462022036,p_exact=+1.147; api::maccs_022 [*1~*~*~1]=-0.143; api::RingCount=-0.142; api::MolLogP=+0.131; api::has_counterion=-0.111
+,,0.0,0.46048322,0,-0.15839759,2.0127082308999245,0.4121052762738411,p_exact=+1.346; api::MolLogP=+0.157; api::maccs_022 [*1~*~*~1]=-0.148; api::NumAromaticRings=+0.119; dmpnn_exc_048=+0.116
+,,0.0,0.048663147,0,-2.9729462,-1.2109972456173996,0.0029483815951247827,api::RingCount=-0.156; api::maccs_022 [*1~*~*~1]=-0.135; p_exact=-0.131; api::MolLogP=+0.130; dmpnn_api_082=-0.100
+,,0.0,0.04576103,0,-3.0374813,-1.497017935232568,0.21853716702883297,p_exact=-0.673; api::RingCount=-0.138; api::maccs_022 [*1~*~*~1]=-0.129; api::has_counterion=-0.117; api::MolLogP=+0.115
+,,0.0,0.09842353,0,-2.214865,-0.4412216459035845,0.014642783570292472,p_exact=+0.645; api::RingCount=-0.152; api::maccs_022 [*1~*~*~1]=-0.151; api::MolLogP=+0.142; dmpnn_api_082=-0.128
+,,0.0,0.06407538,0,-2.6814747,-0.8224414600237764,0.10003268586550584,api::MolLogP=+0.141; api::maccs_022 [*1~*~*~1]=-0.141; api::RingCount=-0.125; api::has_counterion=-0.110; api::NumAromaticRings=+0.095
+,,0.0,0.09221618,0,-2.2868707,-0.3412198171554741,0.18665036106718214,p_exact=+0.352; api::maccs_022 [*1~*~*~1]=-0.144; api::MolLogP=+0.141; api::RingCount=-0.125; api::has_counterion=-0.118
+,,0.0,0.07427538,0,-2.5227973,-0.6525171377313138,0.1112796686041353,p_exact=+0.519; api::maccs_022 [*1~*~*~1]=-0.150; api::MolLogP=+0.148; api::has_counterion=-0.135; dmpnn_api_082=-0.122
+,,0.0,0.059978966,0,-2.7519083,-0.8211631563971744,0.1717446061302912,p_exact=+0.327; api::has_counterion=-0.138; api::maccs_022 [*1~*~*~1]=-0.135; api::MolLogP=+0.134; dmpnn_api_082=-0.126
+,,0.0,0.053322252,0,-2.876605,-1.0704304712028163,0.04717402289203232,p_exact=-0.386; api::maccs_022 [*1~*~*~1]=-0.136; api::RingCount=-0.134; api::MolLogP=+0.133; api::has_counterion=-0.110
+,,0.0,0.11565772,0,-2.034209,-0.1712600469735157,0.1039484262320507,p_exact=-0.474; exc::inorganic_heavy_atoms=+0.155; api::MolLogP=+0.125; api::maccs_022 [*1~*~*~1]=-0.121; api::RingCount=-0.117
+,,0.0,0.21076205,0,-1.320338,0.2602239798434024,0.17843854914829693,p_exact=-0.465; api::RingCount=-0.111; api::maccs_022 [*1~*~*~1]=-0.110; exc::FractionCSP3=+0.109; api::has_counterion=-0.108
+,,0.0,0.081426725,0,-2.423118,-0.7085397757647616,0.04442220107298933,p_exact=-1.233; exc::FractionCSP3=+0.113; api::RingCount=-0.109; api::maccs_022 [*1~*~*~1]=-0.108; api::MolLogP=+0.100
+,,1.0,0.4132587,0,-0.3505103,1.6898460012238963,0.2813557606500132,p_exact=-0.373; api::NumAromaticRings=+0.204; dmpnn_api_048=+0.158; dmpnn_api_022=+0.154; api::has_counterion=+0.126
+,,1.0,0.4341351,0,-0.26499945,1.398336769862245,0.09566432066433572,p_exact=-0.507; api::NumAromaticRings=+0.128; dmpnn_api_048=+0.091; api::has_counterion=+0.089; dmpnn_api_022=+0.083
+,,0.0,0.51761574,0,0.07049197,1.9917395988879012,0.1622470895228194,api::NumAromaticRings=+0.212; dmpnn_api_022=+0.142; dmpnn_api_048=+0.142; api::has_counterion=+0.136; dmpnn_api_080=+0.106
+,,0.0,0.7437263,0,1.0654273,2.8011753931131933,0.02325244998067877,p_exact=+0.606; api::NumAromaticRings=+0.194; api::has_counterion=+0.125; dmpnn_api_048=+0.124; dmpnn_api_022=+0.111
+,,0.0,0.7025064,0,0.85926193,3.044592565336942,0.4263300955684177,p_exact=+0.698; api::NumAromaticRings=+0.230; dmpnn_api_022=+0.146; api::has_counterion=+0.143; dmpnn_api_048=+0.132
+,,0.0,0.36691076,0,-0.5454927,1.280370977862248,0.0668631467655989,p_exact=-0.494; api::NumAromaticRings=+0.154; api::has_counterion=+0.118; dmpnn_api_048=+0.118; dmpnn_api_022=+0.102
+,,0.0,0.17757846,0,-1.5328405,0.07642728890703471,0.1497327605314418,p_exact=-0.248; api::has_counterion=+0.111; api::RingCount=-0.064; dmpnn_api_082=+0.063; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.054
+,,1.0,0.9033919,1,2.2354944,4.002662043186294,0.008167128177748673,p_exact=+1.488; api::MolLogP=+0.363; api::NumAromaticRings=+0.214; api::RingCount=+0.201; api::TPSA=-0.134
+,,0.0,0.44846237,0,-0.20688528,1.6246232365270559,0.07250797497233785,api::MolLogP=+0.352; api::NumAromaticRings=+0.199; api::RingCount=+0.185; api::TPSA=-0.133; api::qed=-0.125
+,,0.0,0.86217564,1,1.8334792,3.7364789285047917,0.1439992226942448,p_exact=+1.127; api::MolLogP=+0.354; api::NumAromaticRings=+0.173; api::RingCount=+0.165; api::TPSA=-0.130
+,,0.0,0.7025428,0,0.85943586,2.6948150887474767,0.0763786926254979,p_exact=+0.949; api::MolLogP=+0.424; api::NumAromaticRings=+0.228; api::RingCount=+0.203; api::TPSA=-0.187
+,,0.0,0.4174538,0,-0.3332346,1.4786645844180029,0.052898652811710134,api::MolLogP=+0.341; api::NumAromaticRings=+0.206; p_exact=+0.194; api::RingCount=+0.183; api::qed=-0.140
+,,0.0,0.1831262,0,-1.4953091,0.33245152533338745,0.06876010000990118,p_exact=-0.897; api::MolLogP=+0.329; api::NumAromaticRings=+0.167; api::RingCount=+0.156; api::TPSA=-0.129
+,,0.0,0.60021603,0,0.4063654,2.180489756474769,0.015123822102820927,p_exact=+0.664; api::MolLogP=+0.392; api::NumAromaticRings=+0.206; api::RingCount=+0.190; api::qed=-0.150
+,,0.0,0.5557796,0,0.22405082,1.8538566446424576,0.12919471501101532,p_exact=+0.679; api::MolLogP=+0.295; api::NumAromaticRings=+0.188; api::RingCount=+0.140; api::qed=-0.135
+,,0.0,0.49162874,0,-0.033488333,1.7153083942408034,0.01020381231360945,p_exact=+0.461; api::MolLogP=+0.380; api::NumAromaticRings=+0.226; api::RingCount=+0.190; api::has_counterion=+0.156
+,,0.0,0.3842467,0,-0.47156173,1.5473483264775638,0.25990951660589023,p_exact=-0.512; api::MolLogP=+0.339; api::NumAromaticRings=+0.178; api::RingCount=+0.170; api::TPSA=-0.140
+,,0.0,0.40478557,0,-0.38556415,1.2346299798119018,0.13880641154170537,p_exact=-0.507; api::MolLogP=+0.232; api::NumAromaticRings=+0.132; api::TPSA=-0.110; api::RingCount=+0.108
+,,0.0,0.50168186,0,0.006727338,1.716442250133087,0.04928562748379539,p_exact=+1.005; api::MolLogP=+0.176; api::NumAromaticRings=+0.154; api::NumHAcceptors=+0.147; api::TPSA=-0.140
+,,0.0,0.37059355,0,-0.5296714,1.2173173776071424,0.012011791189396881,p_exact=+0.625; api::NumAromaticRings=+0.158; api::MolLogP=+0.153; api::has_counterion=+0.128; api::TPSA=-0.124
+,,0.0,0.2615383,0,-1.0379884,1.069764763367291,0.34875264788877547,p_exact=+0.285; api::MolLogP=+0.175; api::NumAromaticRings=+0.168; api::NumHAcceptors=+0.132; api::TPSA=-0.129
+,,1.0,0.97939223,1,3.861265,5.69823958652545,0.07797410266924842,p_exact=+1.948; api::MolLogP=+0.422; api::NumAromaticRings=+0.245; api::FractionCSP3=-0.146; dmpnn_api_080=+0.128
+,,1.0,0.98462176,1,4.1593018,5.559569649893936,0.3587326476982273,p_exact=+2.165; api::MolLogP=+0.334; api::NumAromaticRings=+0.191; dmpnn_api_080=+0.134; api::FractionCSP3=-0.131
+,,1.0,0.9020922,1,2.2206905,4.194021473496557,0.21433044490158615,p_exact=+0.690; api::MolLogP=+0.492; api::NumAromaticRings=+0.292; api::FractionCSP3=-0.198; dmpnn_api_080=+0.162
+,,1.0,0.9649212,1,3.314449,5.343741740796537,0.2702921291327183,p_exact=+1.900; api::MolLogP=+0.447; api::NumAromaticRings=+0.278; dmpnn_api_080=+0.142; dmpnn_api_048=+0.142
+,,0.0,0.10967168,0,-2.094099,-0.13241725614017585,0.20268124887996564,p_exact=+0.222; api::has_counterion=-0.105; log_n=-0.089; api::qed=+0.085; api::RingCount=-0.064
+,,0.0,0.1007286,0,-2.189155,-0.2912824252511113,0.13887213674534848,api::has_counterion=-0.113; api::qed=+0.092; api::RingCount=-0.066; exc::FractionCSP3=-0.062; api::MolLogP=-0.059
+,,0.0,0.14856727,0,-1.7458827,0.022712167460918142,0.009594377238750118,api::organic_heavy_atoms=-0.197; api::NumAromaticRings=+0.178; api::HeavyAtomCount=-0.125; p_exact=+0.096; api::MolWt=+0.082
+,,0.0,0.18772624,0,-1.4648526,0.3801985638831498,0.08605059559091344,p_exact=+0.393; api::organic_heavy_atoms=-0.201; api::NumAromaticRings=+0.192; api::HeavyAtomCount=-0.124; api::has_counterion=+0.104
+,,0.0,0.113516524,0,-2.055314,-0.24084037278593057,0.05547315146028531,p_exact=+0.248; api::NumAromaticRings=+0.197; api::organic_heavy_atoms=-0.196; api::HeavyAtomCount=-0.119; api::has_counterion=+0.103
+,,0.0,0.11121874,0,-2.0783522,-0.44460301792938595,0.12525134480316513,p_exact=-0.775; api::organic_heavy_atoms=-0.181; api::NumAromaticRings=+0.160; api::HeavyAtomCount=-0.130; api::TPSA=-0.075
+,,0.0,0.09473144,0,-2.2571857,-0.6031359423350069,0.10495078455912799,p_exact=-0.671; api::organic_heavy_atoms=-0.174; api::NumAromaticRings=+0.147; api::HeavyAtomCount=-0.134; exc::FractionCSP3=+0.105
+,,0.0,0.108700655,0,-2.1040826,0.01700100745950528,0.3620830520609457,p_exact=-1.034; api::organic_heavy_atoms=-0.161; api::NumAromaticRings=+0.142; api::HeavyAtomCount=-0.123; exc::FractionCSP3=+0.113
+,,0.0,0.19056639,0,-1.4463341,0.26647056274370223,0.0461958534245106,api::qed=+0.134; api::NumAromaticRings=-0.122; api::has_counterion=+0.119; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.118; api::maccs_155 [*!@[CH2]!@*]=-0.075
+,,0.0,0.14805628,0,-1.749928,0.16585190614175502,0.15677936395120318,p_exact=-0.151; api::has_counterion=+0.141; api::qed=+0.115; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.112; api::NumAromaticRings=-0.091
+,,0.0,0.113017425,0,-2.0602834,-0.3252405125644485,0.02395762987401895,p_exact=-0.635; api::has_counterion=+0.115; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.106; api::qed=+0.103; api::NumAromaticRings=-0.086
+,,0.0,0.20350789,0,-1.3645124,0.7618192152252157,0.36733111898803306,api::has_counterion=+0.137; api::qed=+0.115; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.111; api::NumAromaticRings=-0.092; dmpnn_api_082=+0.087
+,,0.0,0.3636964,0,-0.55935633,1.0894596658129232,0.11018454214148354,p_exact=+0.654; api::has_counterion=+0.151; api::qed=+0.148; api::NumAromaticRings=-0.126; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.126
+,,0.0,0.13380066,0,-1.867764,-0.2872749189460727,0.1785114626014681,p_exact=-0.447; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.130; api::NumAromaticRings=-0.125; api::qed=+0.124; api::has_counterion=+0.117
+,,0.0,0.22069074,0,-1.2616456,0.6720673690258587,0.17471238474241146,p_exact=-0.533; api::has_counterion=+0.110; exc::inorganic_heavy_atoms=+0.105; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.104; api::qed=+0.104
+,,0.0,0.13850667,0,-1.8277488,-0.024314465353409864,0.04443377034910467,p_exact=-1.249; api::has_counterion=+0.099; exc::FractionCSP3=+0.092; log_n=+0.090; dmpnn_exc_048=+0.086
+,,1.0,0.866961,1,1.874352,3.7594574831200465,0.12610496503838142,"p_exact=+1.659; exc::FractionCSP3=+0.159; dmpnn_exc_029=+0.099; exc::maccs_087 [[F,Cl,Br,I]!@*@*]=+0.095; api::has_counterion=-0.092"
+,,0.0,0.14072216,0,-1.809305,0.07577423454470344,0.12607864738650032,api::has_counterion=-0.123; api::MolLogP=-0.098; api::qed=-0.058; api::TPSA=-0.057; api::HeavyAtomCount=-0.055
+,,0.0,0.13166822,0,-1.8862886,-0.08595330251740751,0.04133480058623018,api::has_counterion=-0.157; api::MolLogP=-0.116; p_exact=+0.103; exc::FractionCSP3=-0.065; api::HeavyAtomCount=-0.051
+,,0.0,0.25343484,0,-1.0803761,0.7276724205990238,0.04904802904323757,p_exact=+1.367; api::has_counterion=-0.160; api::MolLogP=-0.113; exc::MolLogP=-0.078; dmpnn_exc_120=-0.061
+,,0.0,0.09637391,0,-2.2381802,-0.35251682586909716,0.1266627948737007,p_exact=-0.327; api::has_counterion=-0.127; api::MolLogP=-0.097; log_n=+0.062; exc::FractionCSP3=-0.052
+,,0.0,0.1641264,0,-1.6278405,0.012693578670520733,0.11846644215772639,p_exact=-0.557; exc::inorganic_heavy_atoms=+0.129; api::has_counterion=-0.127; api::MolLogP=-0.113; exc::num_inorganic_fragments=+0.071
+,,0.0,0.21451662,0,-1.2979121,0.4654729867279699,0.004384567767398595,api::has_counterion=-0.106; dmpnn_api_022=+0.080; api::RingCount=-0.076; dmpnn_api_070=+0.061; api::qed=+0.060
+,,0.0,0.101168334,0,-2.18431,-0.23522898702555559,0.1900804326064025,p_exact=-0.144; api::has_counterion=-0.122; log_n=-0.092; exc::FractionCSP3=+0.091; dmpnn_api_022=+0.074
+,,0.0,0.090600625,0,-2.3063233,-0.6368599060432842,0.0895371559517315,p_exact=-0.155; api::has_counterion=-0.122; log_n=-0.086; api::RingCount=-0.070; dmpnn_api_110=+0.070
+,,0.0,0.20322172,0,-1.3662789,0.5630642281024477,0.1703425751178287,api::has_counterion=-0.115; dmpnn_api_022=+0.086; dmpnn_api_070=+0.077; dmpnn_api_048=+0.069; api::RingCount=-0.066
+,,0.0,0.14379126,0,-1.7841516,0.005835927562747978,0.030986941890750908,api::has_counterion=-0.141; p_exact=-0.118; dmpnn_api_022=+0.099; log_n=-0.082; api::qed=+0.073
+,,0.0,0.32867324,0,-0.7141919,1.42113168022013,0.37632305404520316,p_exact=+0.698; api::has_counterion=-0.132; dmpnn_api_022=+0.102; api::qed=+0.071; log_n=+0.069
+,,0.0,0.20440161,0,-1.3590076,0.36752801106014366,0.03246493174991505,p_exact=+0.268; api::has_counterion=-0.124; dmpnn_api_022=+0.093; api::RingCount=-0.084; exc::FractionCSP3=-0.079
+,,0.0,0.15169048,0,-1.7214034,-0.17355022091415306,0.21114740032699486,p_exact=-0.447; api::has_counterion=-0.136; api::RingCount=-0.088; dmpnn_api_022=+0.083; log_n=+0.070
+,,0.0,0.2836732,0,-0.9263136,0.966596063369517,0.1339091026723429,p_exact=-0.448; api::has_counterion=-0.100; exc::FractionCSP3=+0.093; dmpnn_exc_048=+0.068; api::RingCount=-0.066
+,,0.0,0.48398376,0,-0.064086854,1.7478989443018955,0.05298525898008766,api::RingCount=+0.244; api::MolLogP=+0.213; api::HeavyAtomCount=+0.180; api::NumAromaticRings=+0.178; p_exact=-0.175
+,,0.0,0.34620392,0,-0.6357675,1.360984422310267,0.2377514020046334,p_exact=-0.574; api::RingCount=+0.238; api::MolLogP=+0.217; api::HeavyAtomCount=+0.161; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.144
+,,0.0,0.34783983,0,-0.6285482,1.3036414631527662,0.17318912827193733,p_exact=-0.600; api::RingCount=+0.246; api::MolLogP=+0.234; api::NumAromaticRings=+0.187; dmpnn_api_048=+0.171
+,,0.0,0.6687838,0,0.70268947,2.4769398289389937,0.015249820298704364,p_exact=+0.712; api::RingCount=+0.265; api::MolLogP=+0.228; api::NumAromaticRings=+0.191; api::HeavyAtomCount=+0.170
+,,0.0,0.49473676,0,-0.02105385,1.8326249430673884,0.0946782539385127,p_exact=-0.544; api::RingCount=+0.233; api::MolLogP=+0.203; api::HeavyAtomCount=+0.160; api::NumAromaticRings=+0.152
+,,0.0,0.33727273,0,-0.6754716,1.268935763110154,0.18540682720088286,p_exact=-0.596; api::RingCount=+0.232; api::MolLogP=+0.200; api::HeavyAtomCount=+0.151; api::NumAromaticRings=+0.151
+,,0.0,0.2857491,0,-0.9161201,0.5802851444196798,0.2625952834176921,p_exact=-1.340; api::RingCount=+0.173; api::MolLogP=+0.139; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.131; api::HeavyAtomCount=+0.127
+,,0.0,0.051861867,0,-2.9059165,-1.1937273596116564,0.04681144698348261,api::maccs_022 [*1~*~*~1]=-0.109; api::has_counterion=-0.080; dmpnn_api_048=-0.076; api::MolLogP=-0.073; dmpnn_api_082=-0.071
+,,0.0,0.037008174,0,-3.2589061,-1.2893682015089087,0.21053738473376704,p_exact=-0.195; api::maccs_022 [*1~*~*~1]=-0.109; log_n=-0.098; api::has_counterion=-0.091; dmpnn_api_082=-0.074
+,,0.0,0.046230163,0,-3.02679,-1.2843092385833668,0.01651987472228278,api::maccs_022 [*1~*~*~1]=-0.114; api::has_counterion=-0.092; dmpnn_api_048=-0.074; dmpnn_api_082=-0.074; dmpnn_api_022=-0.066
+,,0.0,0.02653632,0,-3.6023462,-1.682943765213408,0.1604018768764357,p_exact=-0.348; api::maccs_022 [*1~*~*~1]=-0.113; api::has_counterion=-0.083; dmpnn_api_082=-0.081; dmpnn_api_022=-0.081
+,,0.0,0.014590139,0,-4.212712,-2.5169591369024866,0.06324786561647588,p_exact=-0.696; dmpnn_api_082=-0.118; api::maccs_022 [*1~*~*~1]=-0.100; dmpnn_api_022=-0.094; api::has_counterion=-0.094
+,,0.0,0.031474993,0,-3.426581,-1.3658208655995403,0.30175950053510325,p_exact=+0.466; log_n=-0.115; api::maccs_022 [*1~*~*~1]=-0.098; api::has_counterion=-0.092; dmpnn_api_082=-0.090
+,,0.0,0.03425437,0,-3.3390863,-1.5586605067563126,0.021425247638218625,p_exact=-0.309; api::maccs_022 [*1~*~*~1]=-0.110; log_n=+0.088; dmpnn_api_082=-0.079; api::MolLogP=-0.079
+,,0.0,0.04123775,0,-3.146289,-1.5778079898424324,0.1905194194383797,p_exact=-0.823; api::maccs_022 [*1~*~*~1]=-0.112; exc::FractionCSP3=+0.104; api::has_counterion=-0.102; dmpnn_api_022=-0.086
+,,0.0,0.040359493,0,-3.1687322,-1.294843823925225,0.114887802585395,p_exact=-0.663; exc::FractionCSP3=+0.143; api::maccs_022 [*1~*~*~1]=-0.099; dmpnn_exc_017=+0.093; dmpnn_api_082=-0.088
+,,0.0,0.055309806,0,-2.8379068,-0.9864089101528931,0.09249738753082282,api::maccs_022 [*1~*~*~1]=-0.117; log_n=-0.088; api::has_counterion=+0.082; dmpnn_api_082=-0.082; api::HeavyAtomCount=+0.073
+,,0.0,0.0514817,0,-2.9136746,-0.9607950164474288,0.19387903674470985,api::maccs_022 [*1~*~*~1]=-0.119; api::has_counterion=+0.086; dmpnn_api_022=-0.085; api::HeavyAtomCount=+0.081; dmpnn_api_082=-0.073
+,,0.0,0.073896855,0,-2.5283153,-0.6285252305278172,0.14078953540235872,p_exact=+0.631; api::maccs_022 [*1~*~*~1]=-0.117; log_n=+0.099; dmpnn_api_082=-0.098; api::qed=+0.097
+,,0.0,0.0461835,0,-3.0278487,-1.2298469712899753,0.03900120948089869,p_exact=-0.288; api::maccs_022 [*1~*~*~1]=-0.115; dmpnn_api_082=-0.084; log_n=+0.074; dmpnn_api_070=-0.071
+,,0.0,0.17398359,0,-1.5576537,0.3048761993347809,0.10352932509772028,p_exact=-0.458; exc::FractionCSP3=+0.124; api::maccs_022 [*1~*~*~1]=-0.086; dmpnn_exc_048=+0.075; dmpnn_exc_017=+0.074
+,,0.0,0.0646612,0,-2.6717474,-0.7883616777823037,0.12438522849821387,"p_exact=-1.117; exc::FractionCSP3=+0.120; api::maccs_022 [*1~*~*~1]=-0.096; dmpnn_exc_048=+0.092; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.085"
+,,0.0,0.15984659,0,-1.65937,-0.019153750324353125,0.11878434457789311,api::qed=+0.165; p_exact=-0.153; api::MolLogP=-0.129; api::FractionCSP3=+0.106; api::has_counterion=+0.096
+,,0.0,0.15010075,0,-1.7338111,0.052532030286947404,0.027342630567709136,api::qed=+0.193; api::FractionCSP3=+0.137; api::has_counterion=+0.134; api::MolLogP=-0.108; api::HeavyAtomCount=+0.098
+,,0.0,0.18319665,0,-1.4948382,0.47164785354064975,0.20748555152343773,p_exact=+0.374; api::qed=+0.168; api::FractionCSP3=+0.135; api::has_counterion=+0.126; api::MolLogP=-0.110
+,,0.0,0.098435275,0,-2.2147326,-0.5032045581747335,0.04747245101225772,p_exact=-0.246; api::qed=+0.197; api::FractionCSP3=+0.132; api::MolLogP=-0.129; api::has_counterion=+0.125
+,,0.0,0.050566375,0,-2.9325788,-0.9509860809264834,0.22259218140261794,p_exact=-0.798; api::qed=+0.145; api::has_counterion=+0.121; api::MolLogP=-0.105; api::FractionCSP3=+0.094
+,,0.0,0.17448826,0,-1.554146,0.20455204042288977,0.0003024479499129651,p_exact=+0.490; api::qed=+0.177; api::FractionCSP3=+0.129; api::MolLogP=-0.122; api::has_counterion=+0.122
+,,0.0,0.096002474,0,-2.2424526,-0.14193233412421224,0.3415197475560856,api::qed=+0.179; api::has_counterion=+0.131; api::FractionCSP3=+0.113; api::HeavyAtomCount=+0.104; api::MolLogP=-0.103
+,,0.0,0.06838717,0,-2.611732,-0.8491875122929347,0.0035439540004000847,p_exact=-0.441; api::qed=+0.183; api::MolLogP=-0.141; api::has_counterion=+0.134; api::FractionCSP3=+0.122
+,,0.0,0.22855255,0,-1.2165024,0.4625616508430094,0.07993646088184425,p_exact=+0.929; api::qed=+0.204; api::FractionCSP3=+0.136; api::MolLogP=-0.130; api::has_counterion=+0.122
+,,0.0,0.116577044,0,-2.0252516,-0.07333091721235901,0.19292016997636163,api::qed=+0.232; p_exact=+0.210; api::MolLogP=-0.153; api::has_counterion=+0.145; api::FractionCSP3=+0.141
+,,0.0,0.114942215,0,-2.0412235,-0.2130220651745367,0.06920092104677678,api::qed=+0.183; p_exact=+0.131; api::has_counterion=+0.130; api::FractionCSP3=+0.117; api::MolLogP=-0.109
+,,0.0,0.10363617,0,-2.15746,-0.20458558245567704,0.1938738520536003,p_exact=-0.723; api::qed=+0.144; api::FractionCSP3=+0.116; api::has_counterion=+0.108; api::MolLogP=-0.102
+,,0.0,0.10325752,0,-2.1615427,-0.2485020190111854,0.1540400952466272,p_exact=-1.145; api::qed=+0.118; api::has_counterion=+0.095; exc::FractionCSP3=+0.088; dmpnn_exc_048=+0.086
+,,0.0,0.046394117,0,-3.0230777,-1.2256061293518603,0.03847105723261235,p_exact=+0.096; api::NumAromaticRings=-0.090; api::has_counterion=-0.087; api::MolLogP=-0.076; exc::FractionCSP3=-0.072
+,,0.0,0.06850375,0,-2.6099036,-0.7968923746816519,0.05401065952855344,p_exact=+0.489; log_n=-0.092; exc::FractionCSP3=+0.078; dmpnn_exc_120=+0.076; api::NumAromaticRings=-0.075
+,,0.0,0.04298737,0,-3.1029103,-1.286120240978736,0.05778949946926204,log_n=-0.114; exc::FractionCSP3=+0.098; dmpnn_exc_120=+0.067; api::has_counterion=-0.062; api::NumAromaticRings=-0.061
+,,0.0,0.053181972,0,-2.8793874,-1.2141500746236904,0.09376323571072653,p_exact=+0.678; api::has_counterion=-0.103; api::NumAromaticRings=-0.100; log_n=+0.095; api::MolLogP=-0.083
+,,0.0,0.05349176,0,-2.873252,-1.2191442397084882,0.10489286451012392,p_exact=-0.405; exc::FractionCSP3=+0.106; api::NumAromaticRings=-0.095; api::has_counterion=-0.071; api::MolLogP=-0.069
+,,0.0,0.05672298,0,-2.8111806,-0.7487945474777302,0.30338550432585887,"p_exact=-1.034; exc::FractionCSP3=+0.144; dmpnn_exc_048=+0.112; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.090; log_n=+0.086"
+,,0.0,0.060971677,0,-2.7344363,-1.0155850283349017,0.0401492945397357,dmpnn_api_048=-0.075; api::has_counterion=+0.075; p_exact=-0.065; api::HeavyAtomCount=-0.061; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.060
+,,0.0,0.05282169,0,-2.8865654,-0.9934434983312597,0.13412140874271472,api::has_counterion=+0.096; dmpnn_api_048=-0.069; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.063; api::HeavyAtomCount=-0.062; api::maccs_060 [[#16]=[#8]]=-0.053
+,,0.0,0.089970775,0,-2.3139918,-0.5526023126550458,0.002388932614729722,p_exact=+0.625; api::has_counterion=+0.095; log_n=+0.087; dmpnn_api_048=-0.081; api::maccs_058 [[!#6;!#1]~[#16]~[!#6;!#1]]=-0.069
+,,0.0,0.040550668,0,-3.1638074,-1.080513120432053,0.3242937319086452,p_exact=-0.316; log_n=+0.095; api::has_counterion=+0.075; exc::FractionCSP3=-0.061; dmpnn_api_048=-0.060
+,,0.0,0.052807186,0,-2.8868554,-1.1189241142350363,0.00893070983112576,p_exact=-0.637; api::has_counterion=+0.089; exc::FractionCSP3=+0.084; api::HeavyAtomCount=-0.065; dmpnn_api_048=-0.064
+,,0.0,0.10151304,0,-2.1805248,-0.6146394494671568,0.19311516319701516,p_exact=-0.612; exc::inorganic_heavy_atoms=+0.153; exc::num_inorganic_fragments=+0.079; api::has_counterion=+0.071; log_n=+0.064
+,,0.0,0.06800987,0,-2.6176693,-0.758595103461349,0.10007370070735222,"p_exact=-1.262; exc::FractionCSP3=+0.122; dmpnn_exc_048=+0.104; log_n=+0.101; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.089"
+,,0.0,0.06251525,0,-2.70779,-0.9011065524633362,0.047682805675702156,p_exact=-0.175; api::organic_heavy_atoms=-0.118; exc::FractionCSP3=-0.089; api::has_counterion=-0.086; api::MolLogP=-0.082
+,,0.0,0.097379416,0,-2.2266874,-0.311392590117053,0.15629430143873302,p_exact=+0.168; exc::FractionCSP3=+0.131; api::organic_heavy_atoms=-0.117; log_n=-0.097; api::MolLogP=-0.079
+,,0.0,0.11810094,0,-2.0105379,-0.09160899979638285,0.15992832320166395,p_exact=+0.631; api::organic_heavy_atoms=-0.124; api::has_counterion=-0.103; log_n=+0.092; api::NumAromaticRings=-0.089
+,,0.0,0.06328399,0,-2.694748,-0.9819286301199658,0.04618124509494148,p_exact=-0.288; api::organic_heavy_atoms=-0.128; api::NumAromaticRings=-0.102; api::has_counterion=-0.097; api::MolLogP=-0.096
+,,0.0,0.12718786,0,-1.9260552,-0.08406742213956553,0.08298723102815897,p_exact=-0.544; exc::inorganic_heavy_atoms=+0.147; api::organic_heavy_atoms=-0.103; api::has_counterion=-0.083; api::NumAromaticRings=-0.080
+,,0.0,0.08173335,0,-2.4190257,-0.5222393143108647,0.13778580547062935,"p_exact=-1.117; exc::FractionCSP3=+0.116; api::organic_heavy_atoms=-0.105; dmpnn_exc_048=+0.092; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.083"
+,,0.0,0.07008107,0,-2.5854447,-0.8979861501371127,0.07154200111977893,api::NumAromaticRings=-0.142; api::has_counterion=-0.130; api::MolLogP=+0.129; api::maccs_060 [[#16]=[#8]]=-0.078; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.072
+,,0.0,0.1079586,0,-2.1117647,-0.35348106194659107,0.0007169323079190271,p_exact=+0.908; api::NumAromaticRings=-0.138; api::MolLogP=+0.129; api::has_counterion=-0.103; exc::FractionCSP3=-0.086
+,,0.0,0.124471255,0,-1.9507532,0.02004202195178148,0.21179469414721597,p_exact=+0.855; api::MolLogP=+0.152; api::NumAromaticRings=-0.132; api::has_counterion=-0.120; api::qed=-0.081
+,,0.0,0.10177641,0,-2.1776407,-0.4330081315757829,0.014367994857032773,p_exact=+0.898; api::NumAromaticRings=-0.156; api::MolLogP=+0.124; api::has_counterion=-0.114; exc::MolWt=-0.079
+,,0.0,0.078788124,0,-2.4589279,-0.672868458721871,0.02705887129521889,p_exact=+0.593; api::NumAromaticRings=-0.123; api::MolLogP=+0.114; api::has_counterion=-0.110; log_n=+0.098
+,,0.0,0.10084835,0,-2.1878338,-0.48320594393736205,0.054372697706282835,p_exact=-0.574; exc::inorganic_heavy_atoms=+0.163; api::MolLogP=+0.105; api::has_counterion=-0.098; api::NumAromaticRings=-0.097
+,,0.0,0.04143414,0,-3.141333,-1.0753234710082116,0.307009092392057,p_exact=-0.131; exc::FractionCSP3=-0.086; api::has_counterion=+0.079; api::maccs_041 [[#6]#[#7]]=-0.069; api::MolLogP=-0.067
+,,0.0,0.049387857,0,-2.9574015,-1.196350108683918,0.0020508655897639727,api::has_counterion=+0.093; api::MolLogP=-0.089; api::maccs_041 [[#6]#[#7]]=-0.085; api::HeavyAtomCount=-0.061; dmpnn_api_048=-0.055
+,,0.0,0.079880364,0,-2.4439738,-0.8126341912052002,0.12766095130651856,p_exact=+0.514; api::maccs_041 [[#6]#[#7]]=-0.093; api::MolLogP=-0.083; exc::qed=-0.082; api::has_counterion=+0.076
+,,0.0,0.07628215,0,-2.4939678,-0.6966510526919978,0.03831617905849072,p_exact=+0.530; api::MolLogP=-0.102; api::maccs_041 [[#6]#[#7]]=-0.084; api::has_counterion=+0.083; log_n=-0.065
+,,0.0,0.094589256,0,-2.2588449,-0.30967717898967395,0.19016713367817273,p_exact=+0.971; api::maccs_041 [[#6]#[#7]]=-0.082; api::has_counterion=+0.082; log_n=-0.073; exc::MolLogP=-0.073
+,,0.0,0.08278541,0,-2.4050896,-0.3986662450197815,0.2474228319760683,p_exact=+0.653; api::has_counterion=+0.093; log_n=+0.084; api::maccs_041 [[#6]#[#7]]=-0.081; api::MolLogP=-0.070
+,,0.0,0.03959247,0,-3.1887188,-1.3044836779596964,0.12523457803700744,p_exact=-0.338; log_n=+0.100; api::maccs_041 [[#6]#[#7]]=-0.076; api::has_counterion=+0.072; exc::FractionCSP3=-0.070
+,,0.0,0.0504511,0,-2.9349825,-1.1190250939898556,0.0569569044537479,p_exact=-0.653; exc::FractionCSP3=+0.102; api::maccs_041 [[#6]#[#7]]=-0.079; api::MolLogP=-0.074; api::has_counterion=+0.065
+,,0.0,0.09713964,0,-2.2294183,-0.42053039737908476,0.04988734058173083,p_exact=-0.544; exc::inorganic_heavy_atoms=+0.161; exc::num_inorganic_fragments=+0.081; api::has_counterion=+0.071; api::maccs_041 [[#6]#[#7]]=-0.066
+,,0.0,0.16938773,0,-1.5899727,0.25310871274626323,0.08408090741789409,p_exact=-0.393; exc::FractionCSP3=+0.121; dmpnn_exc_048=+0.074; dmpnn_exc_017=+0.069; api::maccs_041 [[#6]#[#7]]=-0.069
+,,0.0,0.06520301,0,-2.6628237,-1.1534100230318773,0.24958688574855215,"p_exact=-1.340; exc::FractionCSP3=+0.110; dmpnn_exc_048=+0.095; log_n=+0.087; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.084"
+,,0.0,0.06640941,0,-2.6431992,-0.9896001295652395,0.1054014639463432,api::MolLogP=-0.085; api::has_counterion=-0.077; exc::FractionCSP3=-0.050; api::RingCount=-0.049; api::HeavyAtomCount=-0.045
+,,0.0,0.04210093,0,-3.1246727,-1.1954475606710329,0.1702245508401976,p_exact=-0.202; api::has_counterion=-0.091; api::MolLogP=-0.078; exc::FractionCSP3=-0.074; api::HeavyAtomCount=-0.051
+,,0.0,0.08648132,0,-2.3573754,-0.5952923283042201,0.003082515293192145,p_exact=+0.575; api::has_counterion=-0.092; unseen=+0.088; api::MolLogP=-0.070; log_n=-0.049
+,,0.0,0.024728732,0,-3.6747499,-1.70417778618809,0.21157152525905332,p_exact=-0.798; api::has_counterion=-0.070; api::MolLogP=-0.065; dmpnn_exc_018=-0.053; exc::qed=-0.051
+,,0.0,0.038921632,0,-3.2065058,-1.5632810365632694,0.1157758008912726,p_exact=-0.634; exc::FractionCSP3=+0.110; api::has_counterion=-0.088; api::MolLogP=-0.074; api::HeavyAtomCount=-0.045
+,,0.0,0.042003173,0,-3.1270993,-1.1042291200191414,0.26386961579018475,log_n=-0.107; exc::FractionCSP3=+0.089; api::MolLogP=-0.072; api::has_counterion=-0.067; p_exact=+0.067
+,,0.0,0.050376315,0,-2.9365447,-1.1586560454542434,0.018888071519633343,api::MolLogP=-0.088; api::has_counterion=-0.081; api::HeavyAtomCount=-0.053; api::RingCount=-0.045; exc::FractionCSP3=-0.043
+,,0.0,0.056824826,0,-2.8092787,-1.070235288987498,0.019957102189402498,p_exact=+0.691; api::has_counterion=-0.109; api::MolLogP=-0.090; log_n=-0.080; dmpnn_exc_120=-0.062
+,,0.0,0.07368925,0,-2.5313528,-0.71004706202582,0.06230515660210978,p_exact=+0.539; log_n=+0.105; api::has_counterion=-0.101; api::MolLogP=-0.096; exc::MolLogP=-0.066
+,,0.0,0.043946993,0,-3.0798292,-1.2153078815313636,0.10552079469239128,p_exact=-0.380; log_n=+0.112; api::has_counterion=-0.079; api::MolLogP=-0.067; exc::FractionCSP3=-0.065
+,,0.0,0.17219424,0,-1.5701554,0.3342710436555079,0.14542588603221684,p_exact=-0.430; exc::FractionCSP3=+0.120; dmpnn_exc_048=+0.073; api::has_counterion=-0.072; dmpnn_exc_017=+0.069
+,,0.0,0.06566964,0,-2.6551933,-0.7700802897702277,0.12611249930753132,"p_exact=-1.145; exc::FractionCSP3=+0.114; log_n=+0.099; dmpnn_exc_048=+0.096; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.088"
+,,0.0,0.22991385,0,-1.2087977,0.6150350988863191,0.06483225235921952,p_exact=+0.599; api::has_counterion=-0.102; exc::FractionCSP3=+0.098; api::NumAromaticRings=-0.082; dmpnn_exc_110=+0.073
+,,0.0,0.053968433,0,-2.8638766,-1.0618334312777247,0.043042610134628845,log_n=-0.111; exc::FractionCSP3=+0.097; api::NumAromaticRings=-0.076; api::has_counterion=-0.074; dmpnn_exc_120=+0.066
+,,0.0,0.11013081,0,-2.0894058,-0.48612870683059667,0.15572347154006927,p_exact=+1.073; exc::MolLogP=-0.107; api::has_counterion=-0.097; api::NumAromaticRings=-0.087; exc::FractionCSP3=-0.085
+,,0.0,0.07281487,0,-2.544233,-1.0449514307604906,0.2597188868151781,p_exact=-1.340; exc::FractionCSP3=+0.110; dmpnn_exc_048=+0.097; api::has_counterion=-0.092; log_n=+0.085
+,,0.0,0.3257933,0,-0.7272735,1.1417996293096628,0.11007261333752538,api::MolLogP=+0.456; p_exact=-0.161; api::NumAromaticRings=-0.130; api::has_counterion=-0.116; api::TPSA=-0.087
+,,0.0,0.30464044,0,-0.8252968,1.1355802973977691,0.20187657682815852,api::MolLogP=+0.524; api::has_counterion=-0.135; api::NumAromaticRings=-0.133; api::TPSA=-0.122; api::qed=-0.104
+,,0.0,0.3249104,0,-0.731296,0.9283437308562079,0.09936080605861752,api::MolLogP=+0.549; api::NumAromaticRings=-0.159; api::has_counterion=-0.143; p_exact=+0.140; api::TPSA=-0.116
+,,0.0,0.24649757,0,-1.1173801,0.7425496563930596,0.10092925882531056,api::MolLogP=+0.524; p_exact=-0.141; api::NumAromaticRings=-0.140; api::TPSA=-0.121; api::has_counterion=-0.119
+,,0.0,0.25259343,0,-1.0848281,0.6650127256986366,0.009159675729585981,api::MolLogP=+0.503; api::has_counterion=-0.136; api::NumAromaticRings=-0.130; p_exact=-0.118; api::TPSA=-0.100
+,,0.0,0.3093424,0,-0.8031953,1.3031403652934725,0.34733512323185756,api::MolLogP=+0.538; api::NumAromaticRings=-0.135; api::has_counterion=-0.133; api::TPSA=-0.105; dmpnn_api_022=+0.094
+,,0.0,0.3093424,0,-0.8031953,0.9370966672633692,0.018708574798245836,api::MolLogP=+0.491; api::NumAromaticRings=-0.159; api::has_counterion=-0.127; api::TPSA=-0.114; api::HeavyAtomCount=-0.107
+,,0.0,0.32801944,0,-0.7171566,0.8867662671580313,0.1550776835904123,api::MolLogP=+0.607; api::NumAromaticRings=-0.165; api::has_counterion=-0.163; api::TPSA=-0.126; api::HeavyAtomCount=-0.111
+,,0.0,0.5663381,0,0.266926,2.257471097627465,0.23154456726628947,api::MolLogP=+0.595; p_exact=+0.429; api::NumAromaticRings=-0.162; api::has_counterion=-0.156; api::TPSA=-0.118
+,,0.0,0.2249282,0,-1.2371744,0.5927612530247439,0.07093510499160183,api::MolLogP=+0.484; p_exact=-0.175; api::has_counterion=-0.131; api::NumAromaticRings=-0.111; api::TPSA=-0.093
+,,0.0,0.16090101,0,-1.6515393,0.30237901994940675,0.194917805883855,p_exact=-0.574; api::MolLogP=+0.456; api::NumAromaticRings=-0.139; api::has_counterion=-0.132; api::TPSA=-0.089
+,,0.0,0.64181006,0,0.5832292,2.4086446024945505,0.06641487856419159,p_exact=+1.210; api::MolLogP=+0.595; api::NumAromaticRings=-0.158; api::has_counterion=-0.146; api::TPSA=-0.144
+,,0.0,0.25878477,0,-1.0522943,0.786215458675143,0.0795091731984584,api::MolLogP=+0.435; p_exact=+0.242; api::has_counterion=-0.143; api::NumAromaticRings=-0.135; api::TPSA=-0.097
+,,0.0,0.42377645,0,-0.30728966,1.5284214145914516,0.07671053478874779,p_exact=+0.734; api::MolLogP=+0.543; api::NumAromaticRings=-0.169; api::has_counterion=-0.153; api::TPSA=-0.112
+,,0.0,0.52254856,0,0.09025544,1.9116178140489128,0.062361834987786136,p_exact=+0.769; api::MolLogP=+0.595; api::NumAromaticRings=-0.180; api::has_counterion=-0.160; api::TPSA=-0.111
+,,0.0,0.2993295,0,-0.8504928,0.753125118080635,0.15538264625881215,api::MolLogP=+0.481; api::has_counterion=-0.158; api::NumAromaticRings=-0.149; api::TPSA=-0.102; api::maccs_049 [[!+0]]=+0.089
+,,0.0,0.23718943,0,-1.1681507,0.7166867869360678,0.1258369105322592,api::MolLogP=+0.504; p_exact=-0.405; api::NumAromaticRings=-0.136; api::has_counterion=-0.126; api::TPSA=-0.092
+,,0.0,0.3652469,0,-0.5526626,1.403218540861799,0.19688061208982632,api::MolLogP=+0.548; p_exact=+0.516; api::has_counterion=-0.151; api::NumAromaticRings=-0.142; api::TPSA=-0.132
+,,0.0,0.5491474,0,0.19722658,1.8838303666200082,0.07239675711732696,p_exact=+0.926; api::MolLogP=+0.554; api::NumAromaticRings=-0.160; api::has_counterion=-0.149; api::TPSA=-0.117
+,,0.0,0.4773607,0,-0.09061915,1.6597890180082904,0.008592374947489656,p_exact=+0.799; api::MolLogP=+0.532; api::NumAromaticRings=-0.150; api::has_counterion=-0.133; api::TPSA=-0.130
+,,0.0,0.37318036,0,-0.51859695,1.235826291491877,0.004577301094640385,api::MolLogP=+0.489; p_exact=+0.308; api::has_counterion=-0.145; api::NumAromaticRings=-0.129; api::TPSA=-0.101
+,,0.0,0.12972744,0,-1.9033709,0.19608969881720517,0.3404600162763116,p_exact=-0.580; api::MolLogP=+0.500; api::has_counterion=-0.138; api::NumAromaticRings=-0.135; api::TPSA=-0.108
+,,0.0,0.3102999,0,-0.79871756,0.8900492081864647,0.07023377320925672,api::MolLogP=+0.501; p_exact=+0.441; api::NumAromaticRings=-0.171; api::has_counterion=-0.148; api::TPSA=-0.123
+,,0.0,0.40683657,0,-0.37705845,1.345665744480306,0.03627634889203901,p_exact=+0.674; api::MolLogP=+0.554; api::has_counterion=-0.172; api::NumAromaticRings=-0.161; api::TPSA=-0.126
+,,0.0,0.23689106,0,-1.1698005,0.8388263743568298,0.24962635452040405,api::MolLogP=+0.584; api::has_counterion=-0.171; api::NumAromaticRings=-0.169; api::TPSA=-0.122; api::HeavyAtomCount=-0.109
+,,0.0,0.19647716,0,-1.4084594,0.3890949333525931,0.038553818545464136,api::MolLogP=+0.513; p_exact=-0.291; api::has_counterion=-0.135; api::NumAromaticRings=-0.115; api::TPSA=-0.099
+,,0.0,0.22164331,0,-1.2561154,0.7100767952037982,0.2071916919780903,api::MolLogP=+0.532; p_exact=-0.357; api::NumAromaticRings=-0.151; api::has_counterion=-0.135; api::TPSA=-0.098
+,,0.0,0.2597266,0,-1.04739,0.8271792646764298,0.11556870902762606,api::MolLogP=+0.487; p_exact=-0.358; api::NumAromaticRings=-0.139; api::has_counterion=-0.129; api::TPSA=-0.126
+,,0.0,0.21588537,0,-1.2898076,0.5021896211696175,0.032996639449646814,p_exact=-0.653; api::MolLogP=+0.435; api::has_counterion=-0.143; api::NumAromaticRings=-0.130; api::TPSA=-0.092
+,,0.0,0.29204142,0,-0.8854899,0.9209704560357516,0.04745979729475425,p_exact=-0.544; api::MolLogP=+0.418; api::NumAromaticRings=-0.137; api::has_counterion=-0.120; exc::inorganic_heavy_atoms=+0.101
+,,0.0,0.21390338,0,-1.3015554,0.6239608279613178,0.1665156833079975,p_exact=-0.515; api::MolLogP=+0.429; api::NumAromaticRings=-0.143; api::has_counterion=-0.129; api::TPSA=-0.091
+,,0.0,0.1679125,0,-1.6004946,-0.00294290816688747,0.16144882476234645,p_exact=-0.698; api::MolLogP=+0.371; api::has_counterion=-0.138; api::NumAromaticRings=-0.129; api::TPSA=-0.089
+,,0.0,0.1768987,0,-1.537502,0.2678091949188316,0.04631070553894867,p_exact=-1.233; api::MolLogP=+0.347; api::NumAromaticRings=-0.110; api::has_counterion=-0.101; dmpnn_exc_048=+0.086
+,,0.0,0.5070882,0,0.028354585,1.967645881849291,0.18029075689888208,api::MolLogP=+0.483; p_exact=+0.368; api::has_counterion=-0.137; api::NumAromaticRings=-0.127; api::TPSA=-0.121
+,,0.0,0.648401,0,0.61201817,2.2769441494995566,0.09407455825267119,p_exact=+1.103; api::MolLogP=+0.493; api::NumAromaticRings=+0.178; api::qed=-0.142; api::RingCount=+0.140
+,,0.0,0.6129936,0,0.4599133,2.349321998347576,0.13040814517908839,p_exact=+0.587; api::MolLogP=+0.547; api::NumAromaticRings=+0.223; api::RingCount=+0.167; api::qed=-0.147
+,,0.0,0.6299253,0,0.5318963,2.2050211553082137,0.0858756776347489,p_exact=+0.965; api::MolLogP=+0.515; api::NumAromaticRings=+0.208; api::RingCount=+0.156; api::qed=-0.148
+,,0.0,0.40336898,0,-0.39144737,1.7621842861430577,0.39463111164736064,api::MolLogP=+0.578; p_exact=+0.384; api::NumAromaticRings=+0.224; api::RingCount=+0.192; api::qed=-0.161
+,,0.0,0.46386516,0,-0.14479178,1.5783482678874385,0.035860489989911315,p_exact=+0.654; api::MolLogP=+0.496; api::NumAromaticRings=+0.191; api::RingCount=+0.142; api::qed=-0.130
+,,0.0,0.6240902,0,0.5069458,2.2166595909295257,0.04928673771045844,p_exact=+1.207; api::MolLogP=+0.541; api::NumAromaticRings=+0.206; api::qed=-0.178; api::RingCount=+0.156
+,,0.0,0.0750052,0,-2.5122306,-0.5823848305288777,0.17084526438079006,api::NumAromaticRings=-0.101; api::has_counterion=+0.088; log_n=-0.079; api::MolLogP=-0.062; api::HeavyAtomCount=-0.059
+,,0.0,0.09130583,0,-2.2977939,-0.4159357402268289,0.12285758519736545,p_exact=+0.184; api::has_counterion=+0.096; log_n=-0.090; api::NumAromaticRings=-0.080; api::MolLogP=-0.053
+,,0.0,0.037908103,0,-3.2339451,-1.2727522829893558,0.20219230853286074,p_exact=-0.364; api::NumAromaticRings=-0.101; api::has_counterion=+0.099; log_n=-0.074; api::MolLogP=-0.064
+,,0.0,0.052477095,0,-2.8934743,-1.0663995951110272,0.06807420554815247,log_n=-0.100; api::NumAromaticRings=-0.086; exc::FractionCSP3=+0.083; api::has_counterion=+0.067; api::HeavyAtomCount=-0.057
+,,0.0,0.1227744,0,-1.9664156,-0.17508979938674418,0.03232530452560933,p_exact=+0.825; api::NumAromaticRings=-0.113; api::has_counterion=+0.081; api::MolLogP=-0.069; exc::FractionCSP3=-0.069
+,,0.0,0.041544534,0,-3.1385572,-1.296079447006414,0.0834772088773752,p_exact=-0.534; api::NumAromaticRings=-0.107; api::has_counterion=+0.095; exc::FractionCSP3=-0.077; log_n=-0.061
+,,0.0,0.13882817,0,-1.825057,-0.07421433204409114,0.008157842099633106,p_exact=+0.560; api::NumAromaticRings=-0.109; api::has_counterion=+0.102; log_n=+0.076; exc::FractionCSP3=-0.060
+,,0.0,0.062283996,0,-2.7117426,-1.0544732754633919,0.10173117570142898,p_exact=-0.389; api::NumAromaticRings=-0.111; log_n=+0.080; api::has_counterion=+0.075; api::MolLogP=-0.069
+,,0.0,0.2347679,0,-1.181582,0.44745044072112505,0.12996812502899702,p_exact=+0.456; exc::FractionCSP3=+0.113; api::NumAromaticRings=-0.106; api::has_counterion=+0.089; api::MolLogP=-0.055
+,,0.0,0.09469281,0,-2.2576363,-0.33335245598592883,0.1652833129044522,p_exact=-0.395; exc::FractionCSP3=+0.103; api::NumAromaticRings=-0.099; api::has_counterion=+0.087; log_n=-0.069
+,,0.0,0.20594132,0,-1.349566,0.34201994403438013,0.0674146129266795,p_exact=-0.507; exc::FractionCSP3=+0.110; dmpnn_exc_048=+0.079; api::NumAromaticRings=-0.074; api::has_counterion=+0.070
+,,0.0,0.08671944,0,-2.354365,-0.3174461050736186,0.2779184655440572,p_exact=-1.047; exc::FractionCSP3=+0.107; dmpnn_exc_048=+0.100; log_n=+0.091; api::has_counterion=+0.085
+,,0.0,0.07393226,0,-2.5277982,-0.8608386001629408,0.0920409641308364,api::has_counterion=+0.076; api::NumAromaticRings=-0.065; api::RingCount=-0.062; api::maccs_041 [[#6]#[#7]]=-0.057; api::MolLogP=-0.052
+,,0.0,0.049242333,0,-2.9605055,-0.8815496785988154,0.3199552671561894,p_exact=-0.131; exc::FractionCSP3=-0.082; api::has_counterion=+0.082; api::NumAromaticRings=-0.054; log_n=+0.052
+,,0.0,0.04334762,0,-3.0941882,-1.3418224363785156,0.006634762809790029,p_exact=-0.326; api::has_counterion=+0.092; log_n=-0.070; api::NumAromaticRings=-0.069; exc::FractionCSP3=-0.064
+,,0.0,0.09765044,0,-2.2236078,-0.4432770375703661,0.021330201199165177,p_exact=+0.674; log_n=+0.096; api::has_counterion=+0.086; api::NumAromaticRings=-0.072; api::maccs_041 [[#6]#[#7]]=-0.065
+,,0.0,0.04860405,0,-2.9742234,-1.0378586525143056,0.17736418302646584,p_exact=-0.379; log_n=+0.100; api::has_counterion=+0.074; api::NumAromaticRings=-0.072; api::RingCount=-0.069
+,,0.0,0.057063337,0,-2.8048372,-1.003648075773102,0.042188611314910585,p_exact=-0.768; exc::FractionCSP3=+0.094; api::has_counterion=+0.077; exc::num_inorganic_fragments=+0.063; api::maccs_041 [[#6]#[#7]]=-0.053
+,,0.0,0.053311013,0,-2.8768277,-0.9333493775085443,0.1844777995391853,"p_exact=-0.651; exc::FractionCSP3=+0.126; dmpnn_exc_017=+0.082; api::has_counterion=+0.069; exc::maccs_009 [[Fe,Co,Ni,Ru,Rh,Pd,Os,Ir,Pt]]=-0.056"
+,,0.0,0.06760543,0,-2.6240678,-0.7113694572329817,0.1536977863430682,"p_exact=-1.145; exc::FractionCSP3=+0.103; log_n=+0.099; dmpnn_exc_048=+0.094; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.081"
+,,0.0,0.1578161,0,-1.6745679,0.11879867958329055,0.03436607765457955,p_exact=+0.495; exc::FractionCSP3=+0.083; log_n=-0.075; api::has_counterion=+0.067; dmpnn_exc_048=+0.066
+,,0.0,0.094242424,0,-2.2629013,-0.4281747908212944,0.07572597555138616,p_exact=-0.164; exc::FractionCSP3=+0.133; log_n=-0.092; api::has_counterion=-0.084; api::NumAromaticRings=-0.077
+,,0.0,0.07230386,0,-2.5518267,-0.7499568480222362,0.04286932766746121,api::has_counterion=-0.080; api::NumAromaticRings=-0.071; api::NumHDonors=+0.071; api::TPSA=-0.054; api::MolLogP=-0.051
+,,0.0,0.023849206,0,-3.7118661,-2.0784436510422903,0.12557805045635284,p_exact=-0.397; api::has_counterion=-0.104; api::NumAromaticRings=-0.085; api::NumHDonors=+0.075; api::MolLogP=-0.074
+,,0.0,0.082886145,0,-2.4037638,-0.8515011526591434,0.20673792138167757,p_exact=+0.672; exc::FractionCSP3=-0.096; api::NumAromaticRings=-0.091; api::has_counterion=-0.082; api::TPSA=-0.072
+,,0.0,0.02980131,0,-3.4829485,-1.5336197584368612,0.1903282434247111,p_exact=-0.503; api::has_counterion=-0.087; exc::FractionCSP3=-0.079; api::NumAromaticRings=-0.078; api::TPSA=-0.071
+,,0.0,0.07003028,0,-2.5862243,-0.8375872454900231,0.010363467719026964,p_exact=+0.593; log_n=+0.096; api::has_counterion=-0.092; exc::MolLogP=-0.075; api::NumHDonors=+0.071
+,,0.0,0.045674,0,-3.0394762,-1.1674173651323456,0.1130582513227325,p_exact=+0.240; exc::FractionCSP3=-0.113; api::has_counterion=-0.075; api::NumHDonors=+0.074; dmpnn_exc_120=-0.065
+,,0.0,0.061284482,0,-2.7289858,-1.122179933535881,0.15219468687755588,p_exact=-0.793; exc::FractionCSP3=+0.101; api::has_counterion=-0.086; exc::num_inorganic_fragments=+0.063; api::HeavyAtomCount=-0.062
+,,0.0,0.07150125,0,-2.5638542,-0.5336089080342592,0.27124476971537437,p_exact=-0.512; exc::FractionCSP3=+0.134; exc::qed=-0.091; dmpnn_exc_017=+0.080; api::has_counterion=-0.073
+,,0.0,0.19483165,0,-1.4189155,0.3238680460538854,0.016216983548165365,p_exact=-0.375; exc::FractionCSP3=+0.106; dmpnn_exc_048=+0.078; dmpnn_exc_017=+0.065; api::has_counterion=-0.063
+,,0.0,0.07640887,0,-2.4921708,-1.0058758690361116,0.2727055981163118,"p_exact=-1.302; exc::FractionCSP3=+0.115; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.099; log_n=+0.095; dmpnn_exc_048=+0.095"
+,,0.0,0.056564454,0,-2.8141472,-0.9105610659116676,0.14458562827168198,api::NumAromaticRings=-0.085; api::has_counterion=-0.073; api::HeavyAtomCount=-0.057; exc::MolLogP=+0.051; log_n=+0.050
+,,0.0,0.04929594,0,-2.959361,-1.0462055334291087,0.1541550031462089,exc::FractionCSP3=-0.075; api::has_counterion=-0.073; api::NumAromaticRings=-0.067; api::maccs_041 [[#6]#[#7]]=-0.053; api::HeavyAtomCount=-0.045
+,,0.0,0.035528537,0,-3.301244,-1.3236058177946388,0.21863766288773423,p_exact=-0.165; exc::FractionCSP3=-0.085; api::NumAromaticRings=-0.077; api::has_counterion=-0.072; api::HeavyAtomCount=-0.051
+,,0.0,0.061791044,0,-2.7202141,-0.9173018408330135,0.04391174788158603,p_exact=+0.746; exc::FractionCSP3=-0.100; api::NumAromaticRings=-0.091; api::has_counterion=-0.079; api::HeavyAtomCount=-0.059
+,,0.0,0.029783344,0,-3.48357,-1.6631173157804149,0.061452243316875155,p_exact=-0.307; api::NumAromaticRings=-0.098; api::has_counterion=-0.090; log_n=-0.083; api::HeavyAtomCount=-0.056
+,,0.0,0.05521293,0,-2.8397624,-0.9941625052650411,0.08659940421982215,p_exact=+0.614; api::NumAromaticRings=-0.099; log_n=+0.092; api::has_counterion=-0.086; exc::MolLogP=-0.067
+,,0.0,0.03693651,0,-3.2609189,-1.4266781813656548,0.07524013452179634,p_exact=-0.326; api::NumAromaticRings=-0.079; log_n=+0.079; api::has_counterion=-0.073; exc::FractionCSP3=-0.066
+,,0.0,0.045600686,0,-3.0411594,-1.4388511793437218,0.1566923277201866,p_exact=-0.775; exc::FractionCSP3=+0.108; api::NumAromaticRings=-0.094; api::has_counterion=-0.092; exc::num_inorganic_fragments=+0.065
+,,0.0,0.15994674,0,-1.6586244,-0.017881668161378594,0.11825779731176933,p_exact=-0.452; exc::FractionCSP3=+0.123; api::NumAromaticRings=-0.091; dmpnn_exc_048=+0.084; dmpnn_exc_017=+0.073
+,,0.0,0.059449866,0,-2.7613316,-0.7066791376559245,0.2956518807919517,"p_exact=-1.034; exc::FractionCSP3=+0.144; dmpnn_exc_048=+0.115; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.090; log_n=+0.085"
+,,0.0,0.05456226,0,-2.8523057,-1.1168771984079937,0.023572087476597225,p_exact=-0.246; api::NumHAcceptors=+0.118; api::NumAromaticRings=-0.107; api::MolLogP=+0.103; api::TPSA=-0.100
+,,0.0,0.047638834,0,-2.995296,-1.0684039486790653,0.167891512975598,p_exact=-0.524; exc::FractionCSP3=+0.111; api::NumHAcceptors=+0.100; api::NumAromaticRings=-0.088; api::HeavyAtomCount=-0.087
+,,0.0,0.02368489,0,-3.7189481,-2.0738939566569057,0.11394637059733537,p_exact=-0.696; api::NumAromaticRings=-0.110; api::HeavyAtomCount=-0.094; api::TPSA=-0.092; api::MolLogP=+0.092
+,,0.0,0.08437312,0,-2.38436,-0.3003668493419454,0.3249926858753396,p_exact=+0.698; api::NumAromaticRings=-0.108; log_n=+0.102; api::NumHAcceptors=+0.096; api::MolLogP=+0.094
+,,0.0,0.06675631,0,-2.6376176,-0.8607485101031451,0.01786853816040468,p_exact=-0.637; api::NumAromaticRings=-0.112; api::NumHAcceptors=+0.108; api::MolLogP=+0.102; api::TPSA=-0.099
+,,0.0,0.117350385,0,-2.017764,-0.5152003389548683,0.25643678724283214,p_exact=-0.612; exc::inorganic_heavy_atoms=+0.152; api::NumAromaticRings=-0.110; api::NumHAcceptors=+0.101; api::TPSA=-0.095
+,,0.0,0.059673265,0,-2.7573433,-0.8291105361649871,0.16923221629167795,p_exact=-0.663; exc::FractionCSP3=+0.131; api::NumHAcceptors=+0.101; api::NumAromaticRings=-0.099; api::HeavyAtomCount=-0.091
+,,0.0,0.18850528,0,-1.4597518,0.353114225647157,0.05386553027362195,p_exact=-0.458; exc::FractionCSP3=+0.112; dmpnn_exc_048=+0.075; api::NumHAcceptors=+0.072; api::NumAromaticRings=-0.069
+,,0.0,0.07568774,0,-2.5024338,-0.6071124354374996,0.13632080163830596,"p_exact=-1.196; exc::FractionCSP3=+0.118; dmpnn_exc_048=+0.097; api::NumAromaticRings=-0.091; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.084"
+,,0.0,0.05888804,0,-2.771424,-0.8792788105516752,0.13314470476814888,dmpnn_api_082=-0.109; api::NumAromaticRings=+0.108; api::maccs_022 [*1~*~*~1]=-0.102; api::RingCount=-0.093; api::has_counterion=-0.084
+,,0.0,0.036001913,0,-3.2875173,-1.5134962731971815,0.015020496211998413,dmpnn_api_082=-0.116; api::has_counterion=-0.096; p_exact=-0.094; api::maccs_022 [*1~*~*~1]=-0.094; api::RingCount=-0.093
+,,0.0,0.035733562,0,-3.2952774,-1.450634998853208,0.08564181846856922,p_exact=-0.600; exc::FractionCSP3=+0.133; dmpnn_api_082=-0.101; api::maccs_022 [*1~*~*~1]=-0.083; api::has_counterion=-0.079
+,,0.0,0.044531807,0,-3.0659978,-1.2868378890948449,0.02015941009949085,dmpnn_api_082=-0.117; api::maccs_022 [*1~*~*~1]=-0.102; api::NumAromaticRings=+0.094; api::has_counterion=-0.091; api::RingCount=-0.087
+,,0.0,0.06544071,0,-2.6589305,-0.9629695742907753,0.06303957398559934,p_exact=+0.679; dmpnn_api_082=-0.145; api::has_counterion=-0.114; api::maccs_022 [*1~*~*~1]=-0.101; api::NumAromaticRings=+0.098
+,,0.0,0.038990043,0,-3.2046785,-1.5184790201040559,0.07280102442229319,p_exact=-0.381; dmpnn_api_082=-0.113; api::NumAromaticRings=+0.099; api::maccs_022 [*1~*~*~1]=-0.097; api::RingCount=-0.094
+,,0.0,0.089460045,0,-2.3202457,-0.34699374762298163,0.21425145539520685,p_exact=-0.512; exc::inorganic_heavy_atoms=+0.178; dmpnn_api_082=-0.087; api::maccs_022 [*1~*~*~1]=-0.087; exc::num_inorganic_fragments=+0.084
+,,0.0,0.061684266,0,-2.7220576,-0.9858722681164866,0.02281522694827398,p_exact=-1.232; exc::FractionCSP3=+0.131; dmpnn_api_082=-0.097; dmpnn_exc_048=+0.096; log_n=+0.089
+,,0.0,0.084771805,0,-2.3792105,-0.58594738155948,0.0342625507677905,p_exact=+0.697; api::NumAromaticRings=-0.112; api::has_counterion=+0.096; exc::FractionCSP3=-0.090; api::MolLogP=-0.065
+,,0.0,0.09529262,0,-2.2506592,-0.5084976680501201,0.016838980458567576,p_exact=+0.625; api::NumAromaticRings=-0.133; api::has_counterion=+0.100; log_n=+0.089; dmpnn_api_048=-0.073
+,,0.0,0.04730736,0,-3.0026264,-0.9403959622097348,0.3032299170779851,p_exact=-0.316; api::NumAromaticRings=-0.102; log_n=+0.095; api::has_counterion=+0.080; exc::FractionCSP3=-0.059
+,,0.0,0.05780305,0,-2.7911727,-0.989353505343139,0.04281869772082558,p_exact=-0.637; api::NumAromaticRings=-0.102; api::has_counterion=+0.089; exc::FractionCSP3=+0.084; exc::num_inorganic_fragments=+0.060
+,,0.0,0.17646033,0,-1.5405157,-0.0397043965439533,0.25818927508399225,p_exact=-0.523; exc::FractionCSP3=+0.104; api::NumAromaticRings=-0.104; dmpnn_exc_048=+0.071; dmpnn_exc_017=+0.070
+,,0.0,0.06821252,0,-2.6144767,-0.7440057567543741,0.11147038422157785,p_exact=-1.262; exc::FractionCSP3=+0.123; log_n=+0.103; dmpnn_exc_048=+0.101; api::NumAromaticRings=-0.094
+,,0.0,0.112553656,0,-2.064918,-0.06991762085439446,0.23599988059519061,p_exact=+1.234; api::has_counterion=+0.072; log_n=-0.068; exc::qed=-0.063; api::NumAromaticRings=-0.057
+,,0.0,0.06721409,0,-2.630293,-0.6149496537576548,0.25634269891873673,p_exact=+0.771; exc::FractionCSP3=-0.077; api::has_counterion=+0.072; api::NumAromaticRings=-0.068; api::MolLogP=-0.060
+,,0.0,0.046539392,0,-3.019799,-1.2239404801946159,0.03685797409005209,log_n=-0.097; api::NumAromaticRings=-0.076; api::has_counterion=+0.065; api::HeavyAtomCount=-0.057; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.057
+,,0.0,0.023320016,0,-3.734847,-1.9240861154223803,0.05176041358457795,p_exact=-0.434; exc::FractionCSP3=-0.084; api::NumAromaticRings=-0.079; api::MolLogP=-0.065; log_n=-0.064
+,,0.0,0.0588598,0,-2.7719338,-0.9417777254366723,0.0711555288052712,p_exact=+0.312; exc::FractionCSP3=-0.114; log_n=-0.101; api::NumAromaticRings=-0.089; api::has_counterion=+0.073
+,,0.0,0.066608734,0,-2.6399887,-0.9495427974350841,0.06855467640236945,p_exact=+0.560; log_n=+0.089; api::NumAromaticRings=-0.083; api::has_counterion=+0.078; dmpnn_exc_120=-0.067
+,,0.0,0.03761378,0,-3.2420454,-1.6054386282853164,0.1223937655381242,p_exact=-0.389; log_n=+0.088; api::NumAromaticRings=-0.087; api::MolLogP=-0.081; exc::FractionCSP3=-0.066
+,,0.0,0.06784576,0,-2.6202614,-0.9890964255531521,0.1278355345924589,exc::FractionCSP3=+0.108; api::NumAromaticRings=-0.092; log_n=-0.092; api::has_counterion=+0.073; api::MolLogP=-0.064
+,,0.0,0.045238532,0,-3.0495124,-1.1241605597893467,0.1663512867530117,p_exact=-0.623; exc::FractionCSP3=+0.142; dmpnn_exc_017=+0.084; api::NumAromaticRings=-0.075; api::has_counterion=+0.061
+,,0.0,0.16321887,0,-1.6344705,0.05882303994211929,0.06570703703847158,p_exact=-0.507; exc::FractionCSP3=+0.127; dmpnn_exc_048=+0.080; dmpnn_exc_017=+0.075; api::has_counterion=+0.057
+,,0.0,0.06160031,0,-2.723509,-0.696995485578592,0.2675130478991914,"p_exact=-1.047; exc::FractionCSP3=+0.124; dmpnn_exc_048=+0.102; log_n=+0.099; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.088"
+,,0.0,0.041927338,0,-3.1289856,-1.4663673069275043,0.09638220332032654,api::NumAromaticRings=-0.092; api::has_counterion=-0.080; api::maccs_022 [*1~*~*~1]=-0.079; exc::FractionCSP3=-0.074; api::HeavyAtomCount=-0.056
+,,0.0,0.03127494,0,-3.4331636,-1.4008816354059115,0.2732814676977262,p_exact=-0.131; exc::FractionCSP3=-0.093; api::NumAromaticRings=-0.080; api::has_counterion=-0.067; api::maccs_022 [*1~*~*~1]=-0.066
+,,0.0,0.036387656,0,-3.2764595,-1.5252013686562775,0.007742452945828315,api::NumAromaticRings=-0.092; api::maccs_022 [*1~*~*~1]=-0.077; api::has_counterion=-0.067; api::HeavyAtomCount=-0.060; exc::FractionCSP3=-0.047
+,,0.0,0.05738765,0,-2.798826,-1.0403768283041364,0.0005513888510115805,p_exact=+0.673; log_n=+0.109; api::NumAromaticRings=-0.101; api::has_counterion=-0.095; api::maccs_022 [*1~*~*~1]=-0.071
+,,0.0,0.03294279,0,-3.3794851,-1.5229775199922342,0.09750707053816132,p_exact=+0.185; exc::FractionCSP3=-0.098; api::NumAromaticRings=-0.092; api::has_counterion=-0.078; api::maccs_022 [*1~*~*~1]=-0.067
+,,0.0,0.030979931,0,-3.4429457,-1.5782456585365139,0.1056995204490816,p_exact=-0.380; log_n=+0.119; exc::FractionCSP3=-0.074; api::maccs_022 [*1~*~*~1]=-0.072; api::NumAromaticRings=-0.067
+,,0.0,0.039932918,0,-3.1798022,-1.2412079653341948,0.1795936742226898,"p_exact=-0.651; exc::FractionCSP3=+0.148; dmpnn_exc_017=+0.086; api::NumAromaticRings=-0.074; exc::maccs_009 [[Fe,Co,Ni,Ru,Rh,Pd,Os,Ir,Pt]]=-0.066"
+,,0.0,0.15265383,0,-1.7139366,0.15446032879595578,0.1093963563228113,p_exact=-0.407; exc::FractionCSP3=+0.125; dmpnn_exc_048=+0.082; dmpnn_exc_017=+0.079; api::NumAromaticRings=-0.073
+,,0.0,0.055036664,0,-2.8431466,-1.0853409913823597,0.0011949685857288728,"p_exact=-1.120; exc::FractionCSP3=+0.133; dmpnn_exc_048=+0.096; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.092; api::NumAromaticRings=-0.084"
+,,0.0,0.20704947,0,-1.342803,0.5121166065079275,0.09591906813207296,p_exact=+0.489; api::NumAromaticRings=-0.124; exc::FractionCSP3=+0.109; dmpnn_exc_110=+0.082; api::has_counterion=+0.079
+,,0.0,0.14921778,0,-1.7407494,0.08991971614530941,0.07166853549650565,p_exact=+0.195; api::NumAromaticRings=-0.108; exc::FractionCSP3=+0.103; log_n=-0.078; api::has_counterion=+0.078
+,,0.0,0.14369074,0,-1.7849684,-0.10881370067448198,0.08284586429447716,p_exact=+0.660; api::NumAromaticRings=-0.126; exc::FractionCSP3=+0.093; log_n=-0.081; api::has_counterion=+0.074
+,,0.0,0.04146017,0,-3.140678,-1.4709890997944148,0.08931171064951737,p_exact=-0.196; api::NumAromaticRings=-0.129; exc::FractionCSP3=-0.099; api::has_counterion=+0.084; api::MolLogP=-0.061
+,,0.0,0.03993421,0,-3.1797686,-1.239338596390038,0.1814294261471936,p_exact=-0.560; exc::FractionCSP3=+0.133; api::NumAromaticRings=-0.114; api::has_counterion=+0.068; api::MolLogP=-0.054
+,,0.0,0.074018426,0,-2.5265403,-0.7318845903071738,0.03565514930159086,p_exact=+0.713; api::NumAromaticRings=-0.109; api::has_counterion=+0.078; exc::FractionCSP3=-0.069; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.049
+,,0.0,0.051837403,0,-2.906414,-1.0677214983322236,0.07969199387053516,api::NumAromaticRings=-0.108; log_n=-0.095; api::has_counterion=+0.080; api::MolLogP=-0.065; exc::qed=-0.057
+,,0.0,0.07424758,0,-2.5232017,-0.7730177941007503,0.008816629855144864,p_exact=+0.625; api::NumAromaticRings=-0.130; log_n=+0.092; api::has_counterion=+0.090; exc::FractionCSP3=-0.066
+,,0.0,0.04176537,0,-3.1330252,-1.0810568639869267,0.2929677656059688,p_exact=-0.316; api::NumAromaticRings=-0.096; log_n=+0.095; api::has_counterion=+0.071; exc::FractionCSP3=-0.065
+,,0.0,0.09782378,0,-2.2216423,-0.4417430360100806,0.0208986799933375,p_exact=-0.456; exc::inorganic_heavy_atoms=+0.164; api::NumAromaticRings=-0.097; exc::num_inorganic_fragments=+0.080; api::has_counterion=+0.077
+,,0.0,0.04992926,0,-2.9459293,-1.3971626168726545,0.21023386778818187,p_exact=-0.751; exc::FractionCSP3=+0.130; api::NumAromaticRings=-0.116; dmpnn_exc_017=+0.079; api::MolLogP=-0.067
+,,0.0,0.17376411,0,-1.5591817,0.38229757259355013,0.1824787230299516,p_exact=-0.448; exc::FractionCSP3=+0.133; api::NumAromaticRings=-0.086; dmpnn_exc_048=+0.080; dmpnn_exc_017=+0.075
+,,0.0,0.066106446,0,-2.6480963,-0.8146794061361848,0.07441637709745752,"p_exact=-1.249; exc::FractionCSP3=+0.120; log_n=+0.111; dmpnn_exc_048=+0.094; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.084"
+,,1.0,0.6313078,0,0.5378311,2.410476680408456,0.11364501298520757,"p_exact=+1.493; exc::num_inorganic_fragments=+0.268; exc::num_fragments=+0.191; exc::inorganic_heavy_atoms=+0.166; exc::maccs_018 [[#5,#13,#31,#49,#81]]=+0.094"
+,,0.0,0.060933042,0,-2.7351112,-0.8818752184076775,0.09423547838492485,api::NumAromaticRings=-0.111; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.085; api::TPSA=-0.072; api::has_counterion=+0.069; api::NumHAcceptors=+0.060
+,,0.0,0.046563014,0,-3.0192668,-1.1751443974646336,0.08512190655147966,api::NumAromaticRings=-0.112; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.087; api::has_counterion=+0.067; api::RingCount=-0.057; api::TPSA=-0.055
+,,0.0,0.06146133,0,-2.725916,-0.9085518403612244,0.058363528672589204,p_exact=+0.614; api::NumAromaticRings=-0.128; log_n=+0.088; api::has_counterion=+0.080; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.078
+,,0.0,0.0365488,0,-3.2718735,-1.5227217180611214,0.009848783719690779,p_exact=+0.222; api::NumAromaticRings=-0.112; exc::FractionCSP3=-0.098; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.085; api::has_counterion=+0.075
+,,0.0,0.039340448,0,-3.1953669,-1.5545938036063245,0.1182274839499522,p_exact=-0.389; api::NumAromaticRings=-0.126; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.088; log_n=+0.086; api::RingCount=-0.071
+,,0.0,0.084173165,0,-2.3869512,-0.6941179377749083,0.06616726943994733,api::NumAromaticRings=-0.131; exc::FractionCSP3=+0.104; api::has_counterion=+0.086; log_n=-0.085; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.083
+,,0.0,0.09244428,0,-2.284149,-0.3235362826520098,0.2016121090716232,p_exact=-0.512; exc::inorganic_heavy_atoms=+0.173; api::NumAromaticRings=-0.106; exc::num_inorganic_fragments=+0.088; dmpnn_exc_048=+0.074
+,,0.0,0.04479461,0,-3.0598385,-1.3485717502095245,0.047733756587698295,p_exact=-0.725; exc::FractionCSP3=+0.141; api::NumAromaticRings=-0.093; dmpnn_exc_017=+0.081; api::maccs_023 [[#7]~[#6](~[#8])~[#8]]=-0.071
+,,0.0,0.060914464,0,-2.735436,-0.704232883141555,0.2722025397557841,"p_exact=-1.047; exc::FractionCSP3=+0.120; dmpnn_exc_048=+0.105; log_n=+0.098; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.086"
+,,1.0,0.3879824,0,-0.45580107,1.2260664079862464,0.07713306205693593,p_exact=+0.383; api::MolLogP=+0.202; api::NumAromaticRings=+0.160; api::NumHDonors=+0.153; api::has_counterion=+0.110
+,,1.0,0.5242595,0,0.097114384,2.2369549416436185,0.3808400176896085,p_exact=+0.463; api::MolLogP=+0.220; api::NumAromaticRings=+0.173; api::NumHDonors=+0.171; api::has_counterion=+0.109
+,,1.0,0.8581632,1,1.800117,3.41290465980763,0.1462128958106561,p_exact=+1.819; api::MolLogP=+0.181; api::NumHDonors=+0.160; api::NumAromaticRings=+0.138; api::RingCount=-0.130
+,,1.0,0.22275539,0,-1.2496808,0.4103057314689581,0.09901405078812209,p_exact=+0.646; api::MolLogP=+0.274; api::NumHDonors=+0.224; api::NumAromaticRings=+0.199; api::RingCount=-0.169
+,,1.0,0.20626703,0,-1.3475754,0.5990349170966313,0.18760980341865263,p_exact=+0.532; api::MolLogP=+0.255; api::NumAromaticRings=+0.227; api::NumHDonors=+0.222; api::TPSA=-0.138
+,,1.0,0.88108206,1,2.0027175,3.9885120918611845,0.2267940571169218,p_exact=+2.128; api::MolLogP=+0.174; api::NumHDonors=+0.142; api::NumAromaticRings=+0.141; api::has_counterion=+0.099
+,,1.0,0.53335166,0,0.13360494,2.141449565320557,0.2488440817886053,p_exact=+1.127; api::qed=+0.223; api::FractionCSP3=+0.183; api::has_counterion=+0.134; dmpnn_api_022=+0.094
+,,0.0,0.32599875,0,-0.72633827,1.1120816749218096,0.07941940246850154,p_exact=+0.423; api::qed=+0.221; api::FractionCSP3=+0.147; api::has_counterion=+0.122; exc::MolWt=-0.114
+,,0.0,0.48687246,0,-0.05252236,1.718393718466011,0.011915539964881816,p_exact=+0.712; api::qed=+0.219; api::FractionCSP3=+0.155; api::has_counterion=+0.116; dmpnn_api_001=+0.108
+,,0.0,0.33116743,0,-0.70290977,1.1865839777809906,0.13049320562904354,api::qed=+0.254; p_exact=+0.216; api::FractionCSP3=+0.166; api::has_counterion=+0.135; dmpnn_api_001=+0.111
+,,0.0,0.49992907,0,-0.0002836585,1.8078690321868875,0.049152150911710546,p_exact=+0.558; api::qed=+0.236; api::FractionCSP3=+0.160; api::has_counterion=+0.124; unseen=+0.114
+,,0.0,0.31021005,0,-0.7991374,0.8562188196169644,0.10364430666095914,p_exact=+0.660; api::NumAromaticRings=+0.147; api::MolLogP=+0.145; api::TPSA=-0.110; api::RingCount=-0.104
+,,0.0,0.09427811,0,-2.2624831,-0.49928302484203874,0.004199555342897732,p_exact=-0.196; api::MolLogP=+0.171; api::NumAromaticRings=+0.140; api::has_counterion=+0.108; api::TPSA=-0.107
+,,0.0,0.04737276,0,-3.0011764,-0.9614086895704951,0.28076712791912906,p_exact=-0.812; api::MolLogP=+0.134; api::NumAromaticRings=+0.116; api::TPSA=-0.115; api::NumHAcceptors=+0.095
+,,0.0,0.07431742,0,-2.522186,-0.8783124228520569,0.11512692175342387,p_exact=-0.651; api::MolLogP=+0.131; api::NumAromaticRings=+0.122; api::TPSA=-0.116; api::RingCount=-0.105
+,,0.0,0.08091005,0,-2.430046,-0.577416944693455,0.09362859706985072,p_exact=+0.210; api::MolLogP=+0.124; api::TPSA=-0.109; api::NumAromaticRings=+0.104; api::NumHAcceptors=+0.104
+,,0.0,0.07989897,0,-2.4437206,-0.7205790928427367,0.03585905347506113,api::NumAromaticRings=+0.171; api::MolLogP=+0.156; api::has_counterion=+0.118; api::TPSA=-0.117; api::RingCount=-0.097
+,,0.0,0.0907514,0,-2.3044946,-0.17739788524944944,0.3680961943403944,p_exact=-0.316; api::MolLogP=+0.173; api::NumAromaticRings=+0.151; api::NumHDonors=+0.110; api::TPSA=-0.104
+,,0.0,0.16363765,0,-1.6314075,0.13252408886673434,0.004931048400425686,p_exact=-0.456; exc::inorganic_heavy_atoms=+0.126; api::MolLogP=+0.117; api::RingCount=-0.108; api::NumAromaticRings=+0.102
+,,0.0,0.08625635,0,-2.3602264,-0.8241626389344785,0.2229367859681699,p_exact=-0.751; api::MolLogP=+0.142; api::NumAromaticRings=+0.118; api::TPSA=-0.114; api::RingCount=-0.107
+,,0.0,0.10498367,0,-2.143037,-0.2619894315064052,0.12204710947870234,p_exact=-1.262; api::NumAromaticRings=+0.118; api::MolLogP=+0.114; exc::FractionCSP3=+0.105; dmpnn_exc_048=+0.097
+,,0.0,0.05397837,0,-2.863682,-1.0270853874208314,0.0775961044309752,p_exact=-0.541; api::has_counterion=+0.113; exc::FractionCSP3=-0.087; api::MolLogP=-0.082; dmpnn_api_022=+0.060
+,,0.0,0.16887732,0,-1.5936048,0.38922838390100695,0.22383264720667095,p_exact=+0.641; api::has_counterion=+0.132; dmpnn_api_001=+0.110; api::MolLogP=-0.094; unseen=+0.094
+,,0.0,0.3293248,0,-0.7112404,1.112734645708478,0.06497451673356336,p_exact=+1.458; api::has_counterion=+0.125; dmpnn_api_022=+0.082; dmpnn_api_001=+0.081; exc::FractionCSP3=-0.081
+,,0.0,0.09365288,0,-2.2698271,-0.4692239452690135,0.04160264240798828,p_exact=+0.194; log_n=-0.109; api::MolLogP=-0.100; api::has_counterion=+0.091; exc::FractionCSP3=-0.084
+,,1.0,0.2543619,0,-1.0754822,0.7716969960761937,0.08817870555647933,p_exact=+0.489; api::MolLogP=+0.129; api::NumHDonors=+0.125; exc::FractionCSP3=+0.115; api::NumAromaticRings=+0.104
+,,0.0,0.11381658,0,-2.0523357,-0.2344260214266191,0.05890917792945993,api::MolLogP=+0.177; api::NumHDonors=+0.165; api::NumAromaticRings=+0.124; api::RingCount=-0.109; api::has_counterion=-0.103
+,,0.0,0.03895545,0,-3.2056022,-1.5829626572121323,0.13636102795492988,p_exact=-0.958; api::NumHDonors=+0.116; api::has_counterion=-0.111; api::MolLogP=+0.104; api::NumAromaticRings=+0.094
+,,0.0,0.13799027,0,-1.8320835,-0.12736666680352848,0.05428374291436833,p_exact=+0.672; api::MolLogP=+0.156; api::NumHDonors=+0.132; api::NumAromaticRings=+0.127; api::TPSA=-0.101
+,,0.0,0.09392297,0,-2.2666492,-0.2942044146264071,0.2134442918097501,p_exact=+0.473; api::NumHDonors=+0.159; api::MolLogP=+0.156; api::NumAromaticRings=+0.147; api::has_counterion=-0.124
+,,0.0,0.14150125,0,-1.8028767,-0.15235351323592844,0.10847734212386784,p_exact=-0.593; exc::inorganic_heavy_atoms=+0.138; api::MolLogP=+0.124; api::NumHDonors=+0.119; api::NumAromaticRings=+0.107
+,,0.0,0.2116391,0,-1.3150735,0.6337813295988235,0.18985427996198267,p_exact=-0.395; exc::FractionCSP3=+0.103; api::NumHDonors=+0.100; api::NumAromaticRings=+0.088; api::MolLogP=+0.085
+,,0.0,0.5939451,0,0.38029844,2.1145872967662918,0.024711678701390127,p_exact=+0.797; api::NumAromaticRings=+0.178; api::has_counterion=+0.126; api::TPSA=-0.116; dmpnn_api_082=+0.091
+,,0.0,0.19919991,0,-1.3913023,0.7403012659062362,0.3726030733098007,p_exact=-0.319; api::NumAromaticRings=+0.190; api::has_counterion=+0.136; api::TPSA=-0.125; dmpnn_api_022=+0.090
+,,0.0,0.19550782,0,-1.4146109,0.37195256138833743,0.02756288434060794,p_exact=-0.442; api::NumAromaticRings=+0.149; api::has_counterion=+0.135; api::TPSA=-0.130; dmpnn_api_022=+0.080
+,,0.0,0.4560186,0,-0.17638141,1.527958517304739,0.054660613306680705,"p_exact=+0.674; api::NumAromaticRings=+0.174; api::TPSA=-0.134; api::has_counterion=+0.121; api::maccs_018 [[#5,#13,#31,#49,#81]]=+0.080"
+,,0.0,0.23822667,0,-1.1624265,0.8370777090793518,0.24050364100989374,p_exact=-0.379; api::NumAromaticRings=+0.190; api::TPSA=-0.131; api::has_counterion=+0.121; dmpnn_api_022=+0.090
+,,0.0,0.2267587,0,-1.2267048,0.6005655127945013,0.06826980890656187,p_exact=-0.768; api::NumAromaticRings=+0.149; api::has_counterion=+0.111; api::TPSA=-0.101; dmpnn_api_082=+0.079
+,,0.0,0.3121803,0,-0.7899458,1.0893898422695738,0.12033508372083723,p_exact=-0.518; api::NumAromaticRings=+0.118; api::has_counterion=+0.105; api::TPSA=-0.099; exc::inorganic_heavy_atoms=+0.091
+,,0.0,0.23264794,0,-1.1934195,0.7063047298045952,0.14072364650686575,p_exact=-0.534; api::NumAromaticRings=+0.139; api::TPSA=-0.128; api::has_counterion=+0.105; api::qed=-0.073
+,,0.0,0.1857508,0,-1.4778605,0.2920485791621117,0.010908490127077508,p_exact=-1.120; api::NumAromaticRings=+0.113; api::TPSA=-0.091; api::has_counterion=+0.078; dmpnn_exc_048=+0.072
+,,0.0,0.13794574,0,-1.8324578,-0.02457266205854744,0.04888457899980225,api::NumAromaticRings=-0.134; api::has_counterion=+0.114; api::MolLogP=-0.059; exc::FractionCSP3=-0.056; api::maccs_074 [[CH3]~*~[CH3]]=+0.048
+,,0.0,0.122989155,0,-1.9644232,-0.08321255893800406,0.12221008090879781,api::NumAromaticRings=-0.122; api::has_counterion=+0.114; api::MolLogP=-0.056; api::maccs_138 [[!#6;!#1]~[CH2]~*]=+0.044; api::maccs_115 [[CH3]~*~[CH2]~*]=+0.043
+,,0.0,0.14872754,0,-1.7446163,-0.08565779624081127,0.10004206595516685,p_exact=+0.216; api::NumAromaticRings=-0.136; api::has_counterion=+0.105; log_n=-0.095; api::MolLogP=-0.080
+,,0.0,0.1786911,0,-1.5252407,0.1374999762453758,0.09625990382054228,p_exact=+0.565; api::NumAromaticRings=-0.154; api::has_counterion=+0.145; exc::FractionCSP3=-0.071; exc::MolLogP=-0.068
+,,0.0,0.09817457,0,-2.2176738,-0.2593238183048053,0.19934942044946702,p_exact=+0.199; api::NumAromaticRings=-0.144; api::has_counterion=+0.120; exc::FractionCSP3=-0.076; api::MolLogP=-0.065
+,,0.0,0.31769732,0,-0.7643744,0.9781324817346684,0.016493682701671952,p_exact=+1.081; api::has_counterion=+0.124; api::NumAromaticRings=-0.121; exc::FractionCSP3=-0.054; api::MolLogP=-0.052
+,,0.0,0.09837888,0,-2.2153683,-0.2862453332608551,0.17012239783350536,p_exact=-0.329; api::has_counterion=+0.121; api::NumAromaticRings=-0.108; log_n=+0.083; api::MolLogP=-0.062
+,,0.0,0.110936485,0,-2.0812109,-0.40189454548446824,0.0796842335948198,p_exact=-0.793; api::NumAromaticRings=-0.107; api::has_counterion=+0.104; exc::FractionCSP3=+0.082; api::MolLogP=-0.061
+,,0.0,0.17562197,0,-1.5462954,0.5129118867711914,0.3002067514257325,p_exact=-0.471; exc::inorganic_heavy_atoms=+0.142; api::has_counterion=+0.098; api::NumAromaticRings=-0.096; exc::num_inorganic_fragments=+0.080
+,,0.0,0.11836636,0,-2.007992,-0.23547302601703624,0.013518463393364044,p_exact=-0.493; api::NumAromaticRings=-0.111; api::has_counterion=+0.105; exc::FractionCSP3=+0.091; exc::qed=-0.071
+,,0.0,0.093119845,0,-2.276123,-0.7552942850696452,0.23817177797430844,p_exact=-0.751; api::NumAromaticRings=-0.114; exc::FractionCSP3=+0.109; api::has_counterion=+0.089; dmpnn_exc_017=+0.065
+,,0.0,0.11093745,0,-2.081201,-0.23840870386664148,0.08379183286126368,p_exact=-1.262; exc::FractionCSP3=+0.110; api::NumAromaticRings=-0.106; dmpnn_exc_048=+0.100; api::has_counterion=+0.093
+,,0.0,0.080014266,0,-2.4421532,-0.5424222883918783,0.14073038723678355,api::has_counterion=+0.089; api::NumAromaticRings=-0.072; api::maccs_037 [[#7]~[#6](~[#8])~[#7]]=-0.068; api::MolLogP=-0.068; log_n=+0.055
+,,0.0,0.10176456,0,-2.1777704,-0.1858516146282064,0.23291822179757493,p_exact=+0.771; api::has_counterion=+0.098; api::NumAromaticRings=-0.086; api::MolLogP=-0.081; exc::FractionCSP3=-0.073
+,,0.0,0.10273076,0,-2.1672444,-0.3284357569379457,0.07980813763908046,p_exact=+0.619; api::has_counterion=+0.096; api::NumAromaticRings=-0.093; log_n=-0.074; api::MolLogP=-0.073
+,,0.0,0.122688666,0,-1.967212,-0.1223544087853776,0.08585701318117511,p_exact=+0.711; api::NumAromaticRings=-0.108; api::has_counterion=+0.093; api::MolLogP=-0.082; log_n=+0.071
+,,0.0,0.05216658,0,-2.8997366,-1.0842030989993168,0.056533004058544556,p_exact=-0.386; api::NumAromaticRings=-0.101; api::has_counterion=+0.084; log_n=+0.073; api::MolLogP=-0.070
+,,0.0,0.19154541,0,-1.4399996,0.4439553584788166,0.12495439908245443,p_exact=-0.393; exc::FractionCSP3=+0.115; dmpnn_exc_048=+0.079; api::has_counterion=+0.071; api::NumAromaticRings=-0.069
+,,0.0,0.5732692,0,0.29520196,1.9031048689873264,0.1510976280181362,p_exact=+1.290; exc::FractionCSP3=+0.143; exc::formal_charge_total=+0.129; dmpnn_exc_110=+0.101; api::has_counterion=-0.097
+,,0.0,0.048684996,0,-2.9724743,-1.3721582393929346,0.15868444254845215,api::NumAromaticRings=-0.108; exc::FractionCSP3=-0.083; api::has_counterion=-0.069; api::HeavyAtomCount=-0.058; api::MolLogP=-0.052
+,,0.0,0.035593007,0,-3.2993643,-1.415855893295307,0.12450789530942963,p_exact=-0.202; api::NumAromaticRings=-0.095; exc::FractionCSP3=-0.080; api::has_counterion=-0.072; api::HeavyAtomCount=-0.059
+,,0.0,0.03477153,0,-3.3235657,-1.5875480878256143,0.02298290609343656,p_exact=-0.651; exc::FractionCSP3=+0.141; api::NumAromaticRings=-0.073; api::has_counterion=-0.069; api::qed=-0.047
+,,0.0,0.02078493,0,-3.852523,-1.975350731904841,0.11817181677069621,log_n=-0.107; exc::FractionCSP3=-0.089; api::NumAromaticRings=-0.084; dmpnn_exc_120=-0.081; api::has_counterion=-0.068
+,,0.0,0.03727055,0,-3.251569,-1.6253090589647583,0.13274056607535378,p_exact=-0.407; log_n=+0.095; api::NumAromaticRings=-0.085; api::has_counterion=-0.075; exc::FractionCSP3=-0.070
+,,0.0,0.07622931,0,-2.4947178,-0.47582871500863,0.2598885815917118,exc::FractionCSP3=+0.123; log_n=-0.091; api::NumAromaticRings=-0.077; api::has_counterion=-0.070; dmpnn_exc_116=+0.054
+,,0.0,0.086249754,0,-2.36031,-0.5932461057377957,0.008063432149777672,p_exact=-0.456; exc::inorganic_heavy_atoms=+0.179; exc::num_inorganic_fragments=+0.081; api::NumAromaticRings=-0.077; dmpnn_exc_048=+0.066
+,,0.0,0.044075143,0,-3.0767834,-1.5342978491437713,0.2165149702680389,p_exact=-0.750; exc::FractionCSP3=+0.136; api::NumAromaticRings=-0.086; dmpnn_exc_017=+0.081; api::has_counterion=-0.078
+,,0.0,0.059068594,0,-2.7681708,-0.8672088220597469,0.14196147174823626,"p_exact=-1.262; exc::FractionCSP3=+0.143; dmpnn_exc_048=+0.108; log_n=+0.106; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.095"
+,,0.0,0.2285685,0,-1.216412,0.6043739889371724,0.061785397361549865,api::MolLogP=+0.578; api::num_fragments=-0.436; api::num_inorganic_fragments=+0.266; dmpnn_api_059=+0.199; api::num_metal_atoms=+0.183
+,,0.0,0.094637595,0,-2.2582805,-0.3310211525740949,0.16825882331701836,p_exact=-0.891; api::MolLogP=+0.532; api::num_fragments=-0.345; api::num_inorganic_fragments=+0.280; dmpnn_api_059=+0.211
+,,0.0,0.4533393,0,-0.18718737,1.6344194540547115,0.06260628791320144,api::MolLogP=+0.597; p_exact=+0.514; api::num_fragments=-0.373; api::num_inorganic_fragments=+0.276; dmpnn_api_059=+0.258
+,,0.0,0.30335557,0,-0.8313695,0.9184387207038047,0.00919229984215475,p_exact=+0.712; api::MolLogP=+0.560; api::num_fragments=-0.477; api::num_inorganic_fragments=+0.314; api::num_metal_atoms=+0.262
+,,0.0,0.5696583,0,0.2804572,2.164377411917516,0.12491967351801048,p_exact=+1.102; api::MolLogP=+0.577; api::num_fragments=-0.455; api::num_inorganic_fragments=+0.293; dmpnn_api_059=+0.274
+,,0.0,0.18673667,0,-1.4713554,0.4865726061953223,0.19892750464808096,api::MolLogP=+0.589; api::num_fragments=-0.416; api::num_inorganic_fragments=+0.312; dmpnn_api_059=+0.257; api::num_metal_atoms=+0.231
+,,0.0,0.72851837,0,0.9871183,2.617264583405988,0.12885426014946244,p_exact=+1.327; api::MolLogP=+0.660; api::num_fragments=-0.476; dmpnn_api_059=+0.252; api::num_inorganic_fragments=+0.172
+,,0.0,0.17153586,0,-1.5747812,0.14003160920560803,0.044187751145954524,api::MolLogP=+0.604; api::num_fragments=-0.446; p_exact=-0.381; api::num_inorganic_fragments=+0.277; dmpnn_api_059=+0.210
+,,0.0,0.3170198,0,-0.76750165,1.212148931116043,0.22065004357713303,api::MolLogP=+0.495; p_exact=-0.437; api::num_fragments=-0.303; dmpnn_api_059=+0.174; api::TPSA=-0.153
+,,0.0,0.16757266,0,-1.6029289,0.14325558551459844,0.012816077388233538,p_exact=+0.762; exc::FractionCSP3=+0.091; api::NumAromaticRings=-0.085; api::has_counterion=+0.084; dmpnn_api_022=-0.063
+,,0.0,0.18132146,0,-1.5074201,0.3229654471573186,0.07138497039645442,p_exact=+0.587; api::has_counterion=+0.097; api::NumAromaticRings=-0.087; exc::FractionCSP3=+0.087; dmpnn_exc_048=+0.066
+,,0.0,0.15583414,0,-1.6895568,0.03870258746982297,0.030741115227930882,p_exact=+0.965; api::NumAromaticRings=-0.094; api::has_counterion=+0.088; log_n=-0.060; api::HeavyAtomCount=-0.057
+,,0.0,0.027821554,0,-3.5537283,-1.5028745408430002,0.29185326143361134,p_exact=-0.319; api::NumAromaticRings=-0.092; api::has_counterion=+0.087; log_n=-0.070; api::MolLogP=-0.050
+,,0.0,0.049073093,0,-2.9641263,-1.2055619403017706,0.00043613158595023904,exc::FractionCSP3=-0.104; log_n=-0.097; api::NumAromaticRings=-0.094; api::has_counterion=+0.094; p_exact=-0.067
+,,0.0,0.03410379,0,-3.343648,-1.78066334166776,0.19601592459927852,p_exact=-0.605; api::NumAromaticRings=-0.100; api::has_counterion=+0.079; exc::FractionCSP3=-0.079; api::HeavyAtomCount=-0.064
+,,0.0,0.09008281,0,-2.3126242,-0.4829091766286316,0.0707144996714173,p_exact=+0.539; api::NumAromaticRings=-0.103; log_n=+0.101; api::has_counterion=+0.096; exc::MolLogP=-0.065
+,,0.0,0.05656849,0,-2.8140717,-0.9205242344272291,0.13454688106654533,p_exact=+0.184; log_n=-0.098; api::has_counterion=+0.091; exc::FractionCSP3=-0.090; api::NumAromaticRings=-0.075
+,,0.0,0.036807332,0,-3.2645564,-1.3298736823780515,0.17568218577075223,log_n=-0.106; exc::MolWt=-0.100; api::NumAromaticRings=-0.086; api::has_counterion=+0.073; dmpnn_api_022=-0.066
+,,0.0,0.05447855,0,-2.8539295,-0.9738339730758223,0.12109500679783469,p_exact=-0.338; log_n=+0.095; api::NumAromaticRings=-0.093; api::has_counterion=+0.076; exc::FractionCSP3=-0.065
+,,0.0,0.21051192,0,-1.3218424,0.4757240245158219,0.03856591675825349,p_exact=+0.599; exc::FractionCSP3=+0.120; api::NumAromaticRings=-0.095; log_n=-0.063; api::has_counterion=+0.059
+,,0.0,0.07445411,0,-2.520201,-0.6400596376393127,0.12114079036972036,"p_exact=-1.157; exc::FractionCSP3=+0.120; dmpnn_exc_048=+0.095; api::NumAromaticRings=-0.084; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.082"
+,,0.0,0.0950442,0,-2.253544,-0.4386704098627196,0.055873142535962206,p_exact=+0.195; api::NumHDonors=+0.130; api::has_counterion=-0.094; log_n=-0.090; api::NumAromaticRings=-0.084
+,,0.0,0.08997103,0,-2.3139887,-0.6504692820080783,0.09548113617983134,api::NumHDonors=+0.130; api::has_counterion=-0.111; api::NumAromaticRings=-0.102; api::TPSA=-0.084; api::HeavyAtomCount=-0.077
+,,0.0,0.061806854,0,-2.7199416,-1.0680290630982159,0.10708798681952914,p_exact=-0.196; api::NumHDonors=+0.108; api::NumAromaticRings=-0.107; exc::FractionCSP3=-0.089; api::has_counterion=-0.087
+,,0.0,0.03340535,0,-3.3650632,-1.3738535390077196,0.2322091116728222,p_exact=-0.812; api::NumHDonors=+0.106; api::NumAromaticRings=-0.090; api::has_counterion=-0.087; api::TPSA=-0.082
+,,0.0,0.086232565,0,-2.3605282,-0.6440147726671376,0.04248708177968652,p_exact=+0.140; api::NumHDonors=+0.119; api::has_counterion=-0.094; exc::qed=-0.093; log_n=-0.090
+,,0.0,0.03653709,0,-3.272206,-1.388145421085455,0.1250601071738222,api::NumHDonors=+0.133; log_n=-0.095; api::has_counterion=-0.089; api::NumAromaticRings=-0.083; api::TPSA=-0.080
+,,0.0,0.09360739,0,-2.2703633,-0.5264650726718705,0.015102281610468893,p_exact=+0.625; api::NumHDonors=+0.114; api::has_counterion=-0.108; api::NumAromaticRings=-0.091; log_n=+0.086
+,,0.0,0.06724774,0,-2.6297562,-0.5572944897385527,0.31346118271628143,p_exact=-0.316; api::NumHDonors=+0.121; log_n=+0.088; api::has_counterion=-0.084; api::NumAromaticRings=-0.080
+,,0.0,0.07889336,0,-2.4574788,-0.5977469460410447,0.10073127585226604,"p_exact=-1.042; exc::FractionCSP3=+0.096; api::NumHDonors=+0.093; dmpnn_exc_048=+0.091; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.080"
+,,0.0,0.05020223,0,-2.9401896,-1.2510832455921885,0.06989418538100711,p_exact=+0.804; api::maccs_022 [*1~*~*~1]=-0.088; exc::FractionCSP3=-0.088; api::MolLogP=-0.088; api::NumAromaticRings=-0.085
+,,0.0,0.048913952,0,-2.967542,-1.1055654959634966,0.1029758973165329,p_exact=+0.539; log_n=+0.116; api::maccs_022 [*1~*~*~1]=-0.083; api::has_counterion=-0.076; api::NumAromaticRings=-0.074
+,,0.0,0.14300826,0,-1.7905259,0.013940007173615598,0.04546538063247785,p_exact=-0.458; exc::FractionCSP3=+0.128; dmpnn_exc_017=+0.081; dmpnn_exc_048=+0.081; api::maccs_022 [*1~*~*~1]=-0.070

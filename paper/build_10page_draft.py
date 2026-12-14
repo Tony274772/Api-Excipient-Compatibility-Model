@@ -535,7 +535,7 @@ table(doc, "Table 1. Composition of the source corpus (Hang et al., 2024) as "
        ["SMILES carrying a stereocentre mark", "1 of 838"]],
       widths=[3.6, 2.4])
 
-h2(doc, "2.2. Provenance of the labels and structural audit")
+h2(doc, "2.2. Provenance of the labels")
 body(doc,
     "We did not collect any of these data. The corpus was compiled by Hang et "
     "al. (Hang et al., 2024) from Patel et al. (Patel et al., 2023) and the "
@@ -553,24 +553,6 @@ body(doc,
     "defined by the absence of a published problem rather than by a measured "
     "outcome is a form of publication bias, and Section 3.2 quantifies what it "
     "leaves for a model to learn.")
-body(doc,
-    "Before any model was trained we audited the file against a frozen PubChem "
-    "snapshot of all 850 CIDs with RDKit (Landrum). There are no duplicate rows and no "
-    "duplicate (drug, excipient) CID pairs, but there are duplicates at the "
-    "level of structure: 26 groups covering 53 rows carry identical SMILES "
-    "under different CIDs, because every string in the file is a connectivity "
-    "SMILES and only one of 838 marks a stereocentre. Mannitol and sorbitol are "
-    "therefore the same input; so are β-lactose, α-D-lactose, maltose "
-    "and cellobiose. Ten pairs are identical at the parent level but carry "
-    "opposite labels. Two high-frequency excipients are encoded wrongly: "
-    "povidone (86 rows) is given as a PubChem record that writes the polymer "
-    "ends as phosphorus atoms, and hydroxypropyl cellulose (55 rows) resolves "
-    "through a synonym to an unrelated aniline. A further 838 rows represent a "
-    "polymer by a monomer or short oligomer, inherent to any SMILES-level "
-    "treatment of polymeric excipients rather than an error in the file. We "
-    "report these findings and model the corpus as released "
-    "(Tables S1–S4).")
-
 figure(doc, "fig01_corpus.png",
        "Fig. 1. Composition of the 3,544-pair corpus. (a) pairs per molecule, "
        "showing how few rows most excipients carry; (b) the twenty most "

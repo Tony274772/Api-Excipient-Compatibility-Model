@@ -1,0 +1,23 @@
+api_name,exc_name,label,probability,prediction,logit,shap_sum,additivity_residual,top_features
+,,1.0,0.83182055,1,1.5985849,3.3114422514997375,0.046143178645526195,p_exact=+0.608; api::qed=+0.178; api::has_counterion=+0.135; api::maccs_115 [[CH3]~*~[CH2]~*]=-0.126; unseen=+0.121
+,,1.0,0.8658964,1,1.8651531,4.030464617618849,0.4063110035746593,p_exact=+1.387; api::qed=+0.121; dmpnn_exc_048=+0.109; api::has_counterion=+0.101; exc::FractionCSP3=+0.099
+,,1.0,0.94146645,1,2.7778373,4.424226919212101,0.11261089702630223,p_exact=+1.276; api::NumAromaticRings=+0.141; api::has_counterion=+0.113; api::MolLogP=+0.111; api::HeavyAtomCount=+0.099
+,,1.0,0.79042035,0,1.327461,3.0173442034582854,0.06911734057857988,p_exact=+1.624; api::MolLogP=+0.237; api::NumHDonors=+0.189; api::NumAromaticRings=+0.164; api::RingCount=-0.143
+,,1.0,0.73170763,0,1.0033035,2.8988855625064334,0.13658149489473903,p_exact=+0.962; api::NumAromaticRings=+0.241; api::RingCount=+0.187; api::TPSA=+0.147; api::has_counterion=+0.135
+,,1.0,0.7973894,0,1.3700571,3.295491897416015,0.1664342516182855,p_exact=+1.254; api::MolLogP=+0.344; api::RingCount=+0.233; api::HeavyAtomCount=+0.180; api::NumAromaticRings=+0.177
+,,1.0,0.55657935,0,0.22729081,2.168837642371269,0.18254629343709539,api::MolLogP=+0.353; api::RingCount=+0.223; api::HeavyAtomCount=+0.171; api::NumAromaticRings=+0.151; api::has_counterion=+0.138
+,,1.0,0.4971493,0,-0.011402786,1.8046832749129478,0.057085520911330345,p_exact=+1.110; api::MolLogP=+0.305; api::has_counterion=-0.135; api::HeavyAtomCount=+0.120; api::FractionCSP3=+0.110
+,,1.0,0.8751416,1,1.9472055,3.670556739553267,0.03564934374446249,p_exact=+1.767; api::MolLogP=+0.261; api::has_counterion=-0.146; api::HeavyAtomCount=+0.121; api::FractionCSP3=+0.112
+,,1.0,0.9522652,1,2.9931831,4.985447015722411,0.23326333995641946,p_exact=+1.001; api::FractionCSP3=+0.162; dmpnn_api_080=+0.161; api::has_counterion=+0.152; dmpnn_api_048=+0.123
+,,0.0,0.28984636,0,-0.89613026,0.9285579684283832,0.06568769245410955,p_exact=+0.560; api::MolLogP=+0.347; api::NumAromaticRings=+0.291; api::RingCount=+0.246; api::HeavyAtomCount=+0.179
+,,0.0,0.7345075,0,1.0176136,2.534318050402599,0.2422961387453504,p_exact=+0.254; api::qed=+0.220; api::FractionCSP3=+0.185; api::HeavyAtomCount=+0.162; api::maccs_052 [[#7]~[#7]]=+0.148
+,,0.0,0.32731745,0,-0.72034305,1.050684233525157,0.01202674708640572,api::NumAromaticRings=+0.200; api::RingCount=+0.135; api::HeavyAtomCount=+0.124; api::FractionCSP3=-0.118; api::has_counterion=+0.118
+,,0.0,0.21095337,0,-1.3191884,0.6189233974697177,0.17911121408959074,p_exact=-0.437; exc::FractionCSP3=+0.123; dmpnn_exc_048=+0.079; api::has_counterion=+0.076; dmpnn_exc_017=+0.068
+,,0.0,0.0390119,0,-3.2040954,-1.464319033581995,0.019224209744714837,p_exact=-0.585; api::qed=+0.128; api::has_counterion=+0.101; api::FractionCSP3=+0.099; api::TPSA=+0.088
+,,0.0,0.5028604,0,0.011441767,1.9449827728304876,0.17454046583509575,p_exact=+0.494; api::MolLogP=+0.318; api::NumAromaticRings=+0.229; api::HeavyAtomCount=+0.177; api::has_counterion=+0.170
+,,0.0,0.07737778,0,-2.4785202,-0.9143438840818618,0.19482426890852178,"p_exact=-1.310; exc::FractionCSP3=+0.101; dmpnn_exc_048=+0.099; api::qed=+0.097; exc::maccs_005 [[Sc,Ti,Y,Zr,Hf]]=-0.087"
+,,0.0,0.28709534,0,-0.90953344,1.2273803820389506,0.37791328332602947,p_exact=-0.335; api::NumAromaticRings=+0.324; api::MolLogP=+0.182; dmpnn_api_059=+0.170; api::has_counterion=+0.141
+,,0.0,0.79461956,0,1.3529992,3.148940342379875,0.03694059224254609,p_exact=+0.645; api::NumAromaticRings=+0.201; api::MolLogP=+0.165; api::RingCount=+0.126; unseen=+0.124
+,,0.0,0.6323493,0,0.54230875,1.9686364254303435,0.33267286211772173,p_exact=-0.244; api::has_counterion=+0.128; api::MolLogP=-0.117; dmpnn_api_022=+0.114; dmpnn_api_048=+0.112
+,,0.0,0.3451121,0,-0.6405949,1.3133716844369823,0.1949660443117076,dmpnn_api_022=+0.139; api::has_counterion=+0.129; api::NumAromaticRings=-0.083; dmpnn_api_110=+0.078; api::qed=+0.070
+,,0.0,0.23068269,0,-1.2044604,0.7113467290739343,0.15680657175581914,p_exact=+0.725; api::qed=+0.159; api::has_counterion=+0.146; api::TPSA=+0.114; log_n=+0.081
