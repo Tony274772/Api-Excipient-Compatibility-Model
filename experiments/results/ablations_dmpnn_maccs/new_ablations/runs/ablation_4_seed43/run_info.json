@@ -1,0 +1,108 @@
+{
+  "model": "dmpnn__x_maccs",
+  "ablation": "ablation_4",
+  "parts": [
+    "no_bilinear",
+    "no_mech",
+    "no_family",
+    "no_salt",
+    "no_desc"
+  ],
+  "description": "ablation_4: ablation_3 + no_desc (12 RDKit descriptors removed)",
+  "build_settings": {
+    "prior_lookup": "no_family"
+  },
+  "weight_paired_with_full": true,
+  "reference": "full",
+  "seed_run": "ablation_4_seed43",
+  "seed": 43,
+  "device": "cuda",
+  "smoke": false,
+  "secondary": "maccs",
+  "pooling": "cls",
+  "secondary_shuffle_sha1": "",
+  "parameters_total": 10065595,
+  "parameters_trainable": 1351355,
+  "parameters_full_trainable": 1366011,
+  "parameters_cut": 14656,
+  "epochs_trained": 3,
+  "best_epoch": 0,
+  "max_epochs": 40,
+  "threshold_from_val": 0.742,
+  "tnr_floor": 0.97,
+  "val_pr_auc": 0.7021325075139857,
+  "val_mcc": 0.6877412488255652,
+  "head_layout": {
+    "ablation_head": true,
+    "prior_cols": [
+      "p_exact",
+      "p_delta",
+      "p_family",
+      "log_n",
+      "unseen"
+    ],
+    "use_prior_trust": true,
+    "use_gate": false,
+    "use_bilinear": false,
+    "mech_cols": [],
+    "api_flags": 18,
+    "exc_flags": 18
+  },
+  "api_tower_layout": {
+    "mix_in": 176,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": false,
+    "segments": [
+      [
+        "struct",
+        128
+      ],
+      [
+        "secondary",
+        32
+      ],
+      [
+        "flags",
+        16
+      ]
+    ],
+    "flags": 18,
+    "use_desc": false
+  },
+  "exc_tower_layout": {
+    "mix_in": 176,
+    "has_struct": true,
+    "has_secondary": true,
+    "use_salt_context": false,
+    "segments": [
+      [
+        "struct",
+        128
+      ],
+      [
+        "secondary",
+        32
+      ],
+      [
+        "flags",
+        16
+      ]
+    ],
+    "flags": 18,
+    "use_desc": false
+  },
+  "parent_report": null,
+  "data": {
+    "train": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/train.csv",
+    "val": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/splits/api_cluster/val.csv",
+    "heldout": "/home/jovyan/generics/temp/Api-Excipient-Compatibility-Model/final_project/data/heldout/held_out_test_set.csv",
+    "rows": {
+      "train": 2770,
+      "val": 774,
+      "heldout": 22
+    }
+  },
+  "minutes": 2.54,
+  "finished": "2026-12-15T10:06:19"
+}
