@@ -26,6 +26,7 @@ PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(o
 if PROJECT_ROOT not in sys.path:
     sys.path.insert(0, PROJECT_ROOT)
 
+from experiments.ablations_dmpnn_maccs import variants as base_V  # noqa: E402
 from experiments.ablations_dmpnn_maccs.new_ablations import variants as V  # noqa: E402
 from experiments.encoder_comparison.towers import ComparisonTower  # noqa: E402
 from src.config import Config  # noqa: E402
@@ -121,11 +122,12 @@ def load_ensemble_bundle(bundle_path: str, encoder, device: str = "cpu") -> tupl
 
 
 def _resolve_roots(ablation: str):
-    if ablation == "full":
-        return (BASE_RESULTS_ROOT, os.path.join(BASE_RESULTS_ROOT, "runs"),
-                os.path.join(BASE_RESULTS_ROOT, "_heldout_sealed"), BASE_CKPT_ROOT)
-    return (NEW_RESULTS_ROOT, os.path.join(NEW_RESULTS_ROOT, "runs"),
-            os.path.join(NEW_RESULTS_ROOT, "_heldout_sealed"), NEW_CKPT_ROOT)
+    new_probe = os.path.join(NEW_RESULTS_ROOT, "runs", f"{ablation}_seed{SEEDS[0]}")
+    if os.path.exists(new_probe):
+        return (NEW_RESULTS_ROOT, os.path.join(NEW_RESULTS_ROOT, "runs"),
+                os.path.join(NEW_RESULTS_ROOT, "_heldout_sealed"), NEW_CKPT_ROOT)
+    return (BASE_RESULTS_ROOT, os.path.join(BASE_RESULTS_ROOT, "runs"),
+            os.path.join(BASE_RESULTS_ROOT, "_heldout_sealed"), BASE_CKPT_ROOT)
 
 
 def _load_split_table(runs_or_sealed_root: str, ablation: str, seeds: list[int], split: str) -> pd.DataFrame:
@@ -236,6 +238,7 @@ def build_ensemble(ablation: str, seeds: list[int] = None, reveal_heldout: bool 
             with open(prior_path) as pf:
                 prior_tables[s] = json.load(pf)
 
+    mech_count = 13 if V.build_settings(ablation).get("mech_set") == "v2" else 5
     bundle_path = os.path.join(ens_ckpt_dir, "ensemble_model.pt")
     bundle = {
         "model_cell": "dmpnn__x_maccs",
@@ -246,7 +249,7 @@ def build_ensemble(ablation: str, seeds: list[int] = None, reveal_heldout: bool 
         "threshold": ens_thr,
         "tnr_floor": cfg.pgb_tnr_floor,
         "secondary_dim": 167,
-        "mech_count": 5,
+        "mech_count": mech_count,
         "member_states": member_states,
         "member_thresholds": per_seed_thresholds,
         "pgb_norm_stats": norm_stats,
@@ -295,9 +298,46 @@ def build_ensemble(ablation: str, seeds: list[int] = None, reveal_heldout: bool 
 def main():
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--ablation", default=V.PLAN[0])
+    p.add_argument("--all-base", action="store_true",
+                   help="build 5-seed ensembles for all 25 base ablations in ablations_dmpnn_maccs")
     p.add_argument("--seeds", type=int, nargs="+", default=SEEDS)
     p.add_argument("--reveal-heldout", action="store_true")
     args = p.parse_args()
+
+    if args.all_base:
+        summary_rows = []
+        for a in base_V.PLAN:
+            res = build_ensemble(a, seeds=args.seeds, reveal_heldout=args.reveal_heldout)
+            vm = res["val_metrics"]
+            hm = res["heldout_metrics"] or {}
+            summary_rows.append({
+                "ablation": a,
+                "threshold": vm["threshold"],
+                "val_mcc": vm["mcc"],
+                "val_pr_auc": vm["pr_auc"],
+                "val_roc_auc": vm["roc_auc"],
+                "val_f1": vm["f1"],
+                "val_precision": vm["precision"],
+                "val_recall": vm["recall"],
+                "val_accuracy": vm["accuracy"],
+                "val_tnr": vm["tnr"],
+                "val_correct": vm["correct"],
+                "ho_correct": hm.get("correct"),
+                "ho_tp": hm.get("tp"),
+                "ho_tn": hm.get("tn"),
+                "ho_fp": hm.get("fp"),
+                "ho_fn": hm.get("fn"),
+                "ho_mcc": hm.get("mcc"),
+                "ho_pr_auc": hm.get("pr_auc"),
+                "ho_roc_auc": hm.get("roc_auc"),
+                "ho_f1": hm.get("f1"),
+            })
+        df = pd.DataFrame(summary_rows).sort_values("val_mcc", ascending=False)
+        out_dir = os.path.join(BASE_RESULTS_ROOT, "multi_seed")
+        os.makedirs(out_dir, exist_ok=True)
+        df.to_csv(os.path.join(out_dir, "ensemble_summary_mcc_primary.csv"), index=False)
+        return
+
     build_ensemble(args.ablation, seeds=args.seeds, reveal_heldout=args.reveal_heldout)
 
 
